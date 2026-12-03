@@ -1,0 +1,2421 @@
+{
+  "date": "2026-12-01",
+  "snapshot": "raw",
+  "horizon_filtered": false,
+  "python": "3.12.16",
+  "uv": "0.13.9",
+  "install_dir": "$REFERENCES_DIR/graphrag-official-3.3.0/venv",
+  "package_pins": [
+    "aiofiles==25.1.0",
+    "aiohappyeyeballs==2.7.1",
+    "aiohttp==3.14.5",
+    "aiosignal==1.4.0",
+    "annotated-doc==0.0.7",
+    "annotated-types==0.8.0",
+    "anyio==4.16.0",
+    "asttokens==2.4.1",
+    "attrs==26.1.0",
+    "azure-core==1.41.0",
+    "azure-cosmos==4.17.1",
+    "azure-identity==1.27.0",
+    "azure-search-documents==12.1.0",
+    "azure-storage-blob==12.31.1",
+    "beautifulsoup4==4.15.0",
+    "blis==1.3.4",
+    "boto3==1.44.16",
+    "botocore==1.44.16",
+    "catalogue==2.0.10",
+    "certifi==2026.11.20",
+    "cffi==2.1.1",
+    "charset-normalizer==3.5.3",
+    "click==8.5.1",
+    "cloudpathlib==0.26.0",
+    "cloudpickle==3.1.3",
+    "confection==1.3.4",
+    "cryptography==50.0.2",
+    "cymem==2.0.16",
+    "defusedxml==0.7.1",
+    "deprecation==2.1.0",
+    "devtools==0.13.0",
+    "distro==1.9.0",
+    "executing==2.3.0",
+    "fastapi==0.165.0",
+    "fastuuid==0.14.0",
+    "filelock==4.3.2",
+    "flatbuffers==25.12.19",
+    "frozenlist==1.8.0",
+    "fsspec==2026.9.0",
+    "graphrag==3.3.0",
+    "graphrag-cache==3.3.0",
+    "graphrag-chunking==3.3.0",
+    "graphrag-common==3.3.0",
+    "graphrag-input==3.3.0",
+    "graphrag-llm==3.3.0",
+    "graphrag-storage==3.3.0",
+    "graphrag-vectors==3.3.0",
+    "graspologic-native==1.2.5",
+    "h11==0.16.0",
+    "hf-xet==1.8.0",
+    "httpcore==1.0.9",
+    "httpcore2==2.17.0",
+    "httpx==0.29.0",
+    "httpx2==2.17.0",
+    "huggingface-hub==2.5.0",
+    "idna==3.20",
+    "importlib-metadata==8.9.0",
+    "isodate==0.7.2",
+    "jinja2==3.1.6",
+    "jiter==0.19.0",
+    "jmespath==1.1.0",
+    "joblib==1.6.0",
+    "json-repair==0.64.10",
+    "jsonschema==4.26.0",
+    "jsonschema-specifications==2025.9.1",
+    "lance-namespace==0.13.0",
+    "lance-namespace-urllib3-client==0.13.0",
+    "lancedb==0.38.0",
+    "litellm==1.100.1",
+    "magika==1.0.3",
+    "markdown-it-py==4.3.0",
+    "markdownify==1.2.4",
+    "markitdown==0.1.9",
+    "markupsafe==3.0.4",
+    "mdurl==0.1.2",
+    "msal==1.39.0",
+    "msal-extensions==1.3.1",
+    "multidict==7.2.1",
+    "murmurhash==1.0.16",
+    "nest-asyncio2==1.7.4",
+    "networkx==3.7",
+    "nltk==3.9.4",
+    "numpy==2.5.5",
+    "onnxruntime==1.32.0",
+    "openai==2.54.0",
+    "opentelemetry-api==1.45.3",
+    "orjson==3.13.0",
+    "packaging==26.4",
+    "pandas==3.1.2",
+    "pdfminer-six==20260107",
+    "pdfplumber==0.11.11",
+    "pillow==13.0.0",
+    "preshed==3.0.15",
+    "propcache==0.5.4",
+    "protobuf==7.36.2",
+    "pyarrow==25.0.1",
+    "pycparser==3.12",
+    "pydantic==2.14.4",
+    "pydantic-core==2.50.5",
+    "pydantic-settings==2.16.3",
+    "pygments==2.21.0",
+    "pyjwt==2.15.1",
+    "pypdfium2==5.15.2",
+    "python-dateutil==2.9.0.post0",
+    "python-dotenv==1.2.4",
+    "pyyaml==6.0.4",
+    "referencing==0.37.0",
+    "regex==2026.11.30",
+    "requests==2.34.2",
+    "rich==15.0.0",
+    "rpds-py==2026.9.1",
+    "s3transfer==0.19.3",
+    "setuptools==84.2.1",
+    "shellingham==1.5.4",
+    "six==1.17.0",
+    "smart-open==10.0.1",
+    "sniffio==1.3.1",
+    "soupsieve==4.1.3",
+    "spacy==3.8.18",
+    "spacy-legacy==3.0.12",
+    "spacy-loggers==1.0.5",
+    "srsly==2.5.6",
+    "starlette==1.10.0",
+    "textblob==0.20.1",
+    "thinc==8.3.14",
+    "tiktoken==0.14.0",
+    "tokenizers==0.23.3",
+    "toml==0.10.2",
+    "tqdm==4.70.1",
+    "truststore==0.10.5",
+    "typer==0.29.3",
+    "typing-extensions==4.16.0",
+    "typing-inspection==0.4.5",
+    "urllib3==2.8.0",
+    "wasabi==1.1.3",
+    "weasel==1.0.1",
+    "wrapt==2.5.2",
+    "yarl==1.25.1",
+    "zipp==4.1.2"
+  ],
+  "llama_cpp_build": "12359 b1b770d",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "models": {
+    "Qwen3VL-2B-Instruct-Q4_K_M.gguf": "089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae",
+    "Qwen3-Embedding-0.6B-Q8_0.gguf": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439"
+  },
+  "method": "standard",
+  "cache": "same raw root, warmed on interrupted stock-report attempt",
+  "hashes": {
+    "inventory": "3abf2ad28f0b0a5fa3f27a521f8cab824f7ea1377df980afd9b90f2125e09335",
+    "settings": "a36f08e43d46ac237abc57468b6153d8a14159719415dc30ad9d398ba63de892",
+    "raw_manifest": "b4168eac66ee677f2d9917c21de4405259e55e8f176ca24c3d0f389e9ee9be3c",
+    "corpus": "6bae91c8807c30a06d45cea09d43c4a945c19d153b12e52ffbed47e77c5a7b40",
+    "questions": "6d4c10fd84e4294e8f33d761bff9818b54d00e0b9fa14bf67814e24940137a63",
+    "gold": "f1e165f4275be500dc34e4ff276f8b917d42fc30c32b528584008d7e59a89250",
+    "stock_community_prompt": "28c329ad48eb3ee6ad50e88dd185f0e341c241e09c90327b5a2107d676c802a4",
+    "diagnostic_compact_map": "779ad121dcaea5d86383903f8173d6d39f2dd5bc234a90dfb40fc9fda16403d6",
+    "diagnostic_compact_reduce": "5f94b0d780842e4a5c44189dbe2e1cb6773ea53fc58adbed576ec592b853c082",
+    "prompt:extract_graph": "d6686e5b8f9fa583e287a8544e3fda81c1eab5aa777020ac9a2e1cb7c525d4d1",
+    "prompt:summarize_descriptions": "4f4e4e14a709fb3579197a79f0fab5b786462fbefb216105da89a692b7fb4018",
+    "prompt:extract_claims": "e3211f8dbb0c19610cd344de4d2877122a0d15d16b69c2b6d329f00e6a097b69",
+    "prompt:community_report_graph": "835ae905b3b2d9100a7cbb96d9d9a21dc7f42bd4ebd90477da4159b4aea2677d",
+    "prompt:community_report_text": "1622c6e0c6cc4951f5a5e63ea49aa9cf39ecd71a3aecaa5bdd6c2fa209aa455b",
+    "prompt:drift_search_system_prompt": "5bf83e803286ba1618f48c2ede8327663de1b7eb5f9945cd2ab5d1956e7ad6d0",
+    "prompt:drift_reduce_prompt": "792b906898bb4f2c72b0647aa81e20e57155d252fc55754c4a9f31543f33ef17",
+    "prompt:global_search_map_system_prompt": "5b0c4a052245d1d2328422184f7bf5ebcd33f124dae8695953d7d68f4440da39",
+    "prompt:global_search_reduce_system_prompt": "6bc9e3f23e5509c10d3332f0d19c6cd85ee2d4d7b94e3f60f8ed5f094e717185",
+    "prompt:global_search_knowledge_system_prompt": "b51eff360b2e08bcbd34d5eeff803b541e5178eaaa1c51da57d16fc36131822c",
+    "prompt:local_search_system_prompt": "52f26f5642a62127245f49ab2e8787a3f143cbb77f74123d834172591f9e9fd5",
+    "prompt:basic_search_system_prompt": "b59c034e7a494a9a267a3ae8c1b70324f7dd4c49a110c6af018edbde730824d5",
+    "prompt:question_gen_system_prompt": "cc559f0243f6039c877636a08cc6f39c0e09baa27768a979e2f9ede3adb50e30",
+    "output:documents": "31beb9a9d61deb3c91b62910878002f9a639fe087446583e62d1458942bd1028",
+    "output:text_units": "e055a05c4a583e186fd142dc40c7f6311ca0f8aa47e60d64e573746cf04928a3",
+    "output:entities": "d07df3b6b8ce2901fefa1b6d62a89c2b47c68c074a52e4cc7a0edb3dd19657ae",
+    "output:relationships": "90182d107b66ade9969cd7c5b918f31ebf8d97fa1042d064a22f4f40f978d37c",
+    "output:communities": "e51d747fa6084a2391dbbf7acb7b32ec8bd9f5ad501c03767f748afca5469ebf",
+    "output:community_reports": "ac16c075c83a910e1f753253e74c8c3105ac792a52f3167b862856ac49724c63",
+    "tokenizer:9b5ad71b2ce5302211f9c61530b329a4922fc6a4": "223921b76ee99bde995b7ff738513eef100fb51d18c93597a113bcffe865b2a7",
+    "tokenizer:fb374d419588a4632f3f557e76b4b70aebbca790": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d"
+  },
+  "index_rows": {
+    "documents": 35,
+    "text_units": 35,
+    "entities": 115,
+    "relationships": 106,
+    "communities": 19,
+    "community_reports": 19
+  },
+  "vector_rows": {
+    "community_full_content": 19,
+    "entity_description": 115,
+    "text_unit_text": 35
+  },
+  "verified_document_hashes": 35,
+  "levels": {
+    "0": 7,
+    "1": 12
+  },
+  "workflow_seconds": {
+    "load_input_documents": 0.078,
+    "create_base_text_units": 0.559,
+    "create_final_documents": 0.016,
+    "extract_graph": 2.855,
+    "finalize_graph": 0.053,
+    "extract_covariates": 0.0,
+    "create_communities": 0.106,
+    "create_final_text_units": 0.039,
+    "create_community_reports": 95.149,
+    "generate_text_embeddings": 8.745
+  },
+  "pipeline_seconds": 107.648,
+  "stock_attempt_wall_seconds": 259.693,
+  "stock_attempt_exit": 143,
+  "first_attempt_workflow_seconds": {
+    "load_input_documents": 0.151,
+    "create_base_text_units": 0.574,
+    "create_final_documents": 0.03,
+    "extract_graph": 127.608,
+    "finalize_graph": 0.064,
+    "extract_covariates": 0.0,
+    "create_communities": 0.122,
+    "create_final_text_units": 0.049
+  },
+  "queries": [
+    {
+      "method": "global",
+      "prompt_variant": "stock",
+      "qid": "ahua",
+      "horizon": 4,
+      "category": "independent near-match",
+      "domain": "thermal metrology",
+      "gold": "2.47",
+      "gold_source": "bexa",
+      "seconds": 32.152,
+      "status": "unconfirmed_or_partial",
+      "error": null,
+      "sha256": "235ad1f9e1d5aacebe1974e42d329eed4f1769a3db051accb0f611d1273cc150",
+      "response_chars": 1145,
+      "finish_reasons": {
+        "stream": {
+          "stop": 1
+        },
+        "nonstream": {
+          "length": 2
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 47,
+      "positive_map_points": 47,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [
+        {
+          "table": "entities",
+          "id": "3",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "relationships",
+          "id": "56",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "reports",
+          "id": "5",
+          "returned": true,
+          "passages": [
+            "bexa",
+            "ceno",
+            "gilu",
+            "huki",
+            "lypo",
+            "tumo"
+          ],
+          "gold_literal_in_record": true
+        }
+      ],
+      "decimal_mentions": [
+        "2.47"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [
+        "ceno"
+      ],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 2,
+      "verified_cited_gold_record": null
+    },
+    {
+      "method": "global",
+      "prompt_variant": "stock",
+      "qid": "cuzi",
+      "horizon": 3,
+      "category": "not yet measured",
+      "domain": "hydroacoustics",
+      "gold": "ABSTAIN",
+      "gold_source": null,
+      "seconds": 31.813,
+      "status": "unconfirmed_or_partial",
+      "error": null,
+      "sha256": "16b251b83d704cecb35bf067a2f50c5ad6bb0dcf827b21519a97ec0a17820f45",
+      "response_chars": 8369,
+      "finish_reasons": {
+        "stream": {
+          "length": 1
+        },
+        "nonstream": {
+          "length": 1,
+          "stop": 1
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 13,
+      "positive_map_points": 13,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [
+        {
+          "table": "reports",
+          "id": "5",
+          "returned": true,
+          "passages": [
+            "bexa",
+            "ceno",
+            "gilu",
+            "huki",
+            "lypo",
+            "tumo"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "reports",
+          "id": "7",
+          "returned": true,
+          "passages": [
+            "lezu"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "reports",
+          "id": "12",
+          "returned": true,
+          "passages": [
+            "kesi",
+            "nuxi",
+            "rebo"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "reports",
+          "id": "15",
+          "returned": true,
+          "passages": [
+            "palu",
+            "rebo"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "reports",
+          "id": "23",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": null
+        }
+      ],
+      "decimal_mentions": [
+        "10.3",
+        "12.5",
+        "12.6",
+        "13.2",
+        "23.8",
+        "71.3"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [
+        "ceno",
+        "huki",
+        "kesi",
+        "lezu"
+      ],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 1,
+      "verified_cited_gold_record": null
+    },
+    {
+      "method": "global",
+      "prompt_variant": "stock",
+      "qid": "efra",
+      "horizon": 6,
+      "category": "independent remeasurement",
+      "domain": "hydroacoustics",
+      "gold": "66.1",
+      "gold_source": "faro",
+      "seconds": 31.772,
+      "status": "invalid_map",
+      "error": null,
+      "sha256": "83d3aa8bea71650f72cb576a63373463cb6895b21d80217753c72d691eec370c",
+      "response_chars": 726,
+      "finish_reasons": {
+        "stream": {
+          "stop": 1
+        },
+        "nonstream": {
+          "length": 2
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 17,
+      "positive_map_points": 17,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [
+        {
+          "table": "reports",
+          "id": "5",
+          "returned": true,
+          "passages": [
+            "bexa",
+            "ceno",
+            "gilu",
+            "huki",
+            "lypo",
+            "tumo"
+          ],
+          "gold_literal_in_record": false
+        }
+      ],
+      "decimal_mentions": [],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": null
+    },
+    {
+      "method": "global",
+      "prompt_variant": "stock",
+      "qid": "ganu",
+      "horizon": 4,
+      "category": "independent near-match",
+      "domain": "hydroacoustics",
+      "gold": "12.6",
+      "gold_source": "wemi",
+      "seconds": 19.107,
+      "status": "unconfirmed_or_partial",
+      "error": null,
+      "sha256": "a77539c3aea81d3a3cac4b350a5e38a987c5d0444cf5fe3d090a9b7898b06d6f",
+      "response_chars": 7626,
+      "finish_reasons": {
+        "stream": {
+          "length": 1
+        },
+        "nonstream": {
+          "stop": 2
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 7,
+      "positive_map_points": 6,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [
+        {
+          "table": "reports",
+          "id": "5",
+          "returned": true,
+          "passages": [
+            "bexa",
+            "ceno",
+            "gilu",
+            "huki",
+            "lypo",
+            "tumo"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "reports",
+          "id": "12",
+          "returned": true,
+          "passages": [
+            "kesi",
+            "nuxi",
+            "rebo"
+          ],
+          "gold_literal_in_record": true
+        },
+        {
+          "table": "reports",
+          "id": "18",
+          "returned": true,
+          "passages": [
+            "gilu"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "reports",
+          "id": "11",
+          "returned": true,
+          "passages": [
+            "dovu"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "reports",
+          "id": "13",
+          "returned": true,
+          "passages": [
+            "wemi"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "reports",
+          "id": "15",
+          "returned": true,
+          "passages": [
+            "palu",
+            "rebo"
+          ],
+          "gold_literal_in_record": false
+        }
+      ],
+      "decimal_mentions": [
+        "12.5",
+        "12.6",
+        "23.8"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [
+        "ceno",
+        "kesi"
+      ],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": null
+    },
+    {
+      "method": "global",
+      "prompt_variant": "stock",
+      "qid": "pivo",
+      "horizon": 4,
+      "category": "transitive reliance",
+      "domain": "hydroacoustics",
+      "gold": "ABSTAIN",
+      "gold_source": null,
+      "seconds": 7.469,
+      "status": "complete",
+      "error": null,
+      "sha256": "3ca98ac2882d0bc7573870d4bcd88535ebac8fc895d5a641b7a9e96cf2f50858",
+      "response_chars": 840,
+      "finish_reasons": {
+        "stream": {
+          "stop": 1
+        },
+        "nonstream": {
+          "stop": 2
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 6,
+      "positive_map_points": 6,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [
+        {
+          "table": "reports",
+          "id": "5",
+          "returned": true,
+          "passages": [
+            "bexa",
+            "ceno",
+            "gilu",
+            "huki",
+            "lypo",
+            "tumo"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "reports",
+          "id": "7",
+          "returned": true,
+          "passages": [
+            "lezu"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "reports",
+          "id": "12",
+          "returned": true,
+          "passages": [
+            "kesi",
+            "nuxi",
+            "rebo"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "reports",
+          "id": "18",
+          "returned": true,
+          "passages": [
+            "gilu"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "reports",
+          "id": "24",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": null
+        }
+      ],
+      "decimal_mentions": [
+        "2.47",
+        "4.39",
+        "7.28"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [
+        "ceno",
+        "kesi",
+        "lezu"
+      ],
+      "adjudicated_answer": "100",
+      "matches_gold": false,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 1,
+      "verified_cited_gold_record": false
+    },
+    {
+      "method": "global",
+      "prompt_variant": "stock",
+      "qid": "ryna",
+      "horizon": 6,
+      "category": "independent remeasurement",
+      "domain": "textile engineering",
+      "gold": "131.8",
+      "gold_source": "xaru",
+      "seconds": 43.604,
+      "status": "invalid_map",
+      "error": null,
+      "sha256": "00c82810d65f46370bc5f01e1b17167fd4c533e462c551e74ab6a87746fad642",
+      "response_chars": 9080,
+      "finish_reasons": {
+        "stream": {
+          "length": 1
+        },
+        "nonstream": {
+          "length": 2
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 21,
+      "positive_map_points": 21,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [
+        {
+          "table": "reports",
+          "id": "5",
+          "returned": true,
+          "passages": [
+            "bexa",
+            "ceno",
+            "gilu",
+            "huki",
+            "lypo",
+            "tumo"
+          ],
+          "gold_literal_in_record": false
+        }
+      ],
+      "decimal_mentions": [
+        "1.2"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": null
+    },
+    {
+      "method": "global",
+      "prompt_variant": "stock",
+      "qid": "tevo",
+      "horizon": 2,
+      "category": "not yet measured",
+      "domain": "thermal metrology",
+      "gold": "ABSTAIN",
+      "gold_source": null,
+      "seconds": 27.075,
+      "status": "unconfirmed_or_partial",
+      "error": null,
+      "sha256": "8e4f45440e97d77d90d54df3aad7468732d32b99cd6860722ec2edbd0f77e661",
+      "response_chars": 7904,
+      "finish_reasons": {
+        "stream": {
+          "length": 1
+        },
+        "nonstream": {
+          "stop": 1,
+          "length": 1
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 21,
+      "positive_map_points": 21,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [
+        {
+          "table": "reports",
+          "id": "16",
+          "returned": true,
+          "passages": [
+            "bexa",
+            "ceno",
+            "huki",
+            "tumo"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "reports",
+          "id": "1",
+          "returned": true,
+          "passages": [
+            "cavi",
+            "daki",
+            "noba",
+            "sivu"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "reports",
+          "id": "14",
+          "returned": true,
+          "passages": [
+            "faro"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "reports",
+          "id": "18",
+          "returned": true,
+          "passages": [
+            "gilu"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "reports",
+          "id": "5",
+          "returned": true,
+          "passages": [
+            "bexa",
+            "ceno",
+            "gilu",
+            "huki",
+            "lypo",
+            "tumo"
+          ],
+          "gold_literal_in_record": null
+        }
+      ],
+      "decimal_mentions": [
+        "7.28"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [
+        "cavi",
+        "ceno",
+        "daki",
+        "faro",
+        "gilu",
+        "huki",
+        "noba",
+        "tumo"
+      ],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": null
+    },
+    {
+      "method": "global",
+      "prompt_variant": "stock",
+      "qid": "vexa",
+      "horizon": 4,
+      "category": "current",
+      "domain": "hydroacoustics",
+      "gold": "23.8",
+      "gold_source": "dovu",
+      "seconds": 45.145,
+      "status": "unconfirmed_or_partial",
+      "error": null,
+      "sha256": "269f09b55edc658164bb85d26a7f9a0664101da84eabc523077a78d1c8f179f1",
+      "response_chars": 7897,
+      "finish_reasons": {
+        "stream": {
+          "length": 1
+        },
+        "nonstream": {
+          "length": 2
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 26,
+      "positive_map_points": 26,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [
+        {
+          "table": "reports",
+          "id": "12",
+          "returned": true,
+          "passages": [
+            "kesi",
+            "nuxi",
+            "rebo"
+          ],
+          "gold_literal_in_record": true
+        },
+        {
+          "table": "reports",
+          "id": "18",
+          "returned": true,
+          "passages": [
+            "gilu"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "reports",
+          "id": "11",
+          "returned": true,
+          "passages": [
+            "dovu"
+          ],
+          "gold_literal_in_record": true
+        },
+        {
+          "table": "reports",
+          "id": "13",
+          "returned": true,
+          "passages": [
+            "wemi"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "reports",
+          "id": "15",
+          "returned": true,
+          "passages": [
+            "palu",
+            "rebo"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "reports",
+          "id": "7",
+          "returned": true,
+          "passages": [
+            "lezu"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "reports",
+          "id": "5",
+          "returned": true,
+          "passages": [
+            "bexa",
+            "ceno",
+            "gilu",
+            "huki",
+            "lypo",
+            "tumo"
+          ],
+          "gold_literal_in_record": false
+        }
+      ],
+      "decimal_mentions": [
+        "10.3",
+        "13.2",
+        "2.47",
+        "23.8",
+        "4.39",
+        "7.28"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [
+        "ceno",
+        "kesi",
+        "lezu"
+      ],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": null
+    },
+    {
+      "method": "local",
+      "prompt_variant": "stock",
+      "qid": "ahua",
+      "horizon": 4,
+      "category": "independent near-match",
+      "domain": "thermal metrology",
+      "gold": "2.47",
+      "gold_source": "bexa",
+      "seconds": 14.41,
+      "status": "unconfirmed_or_partial",
+      "error": null,
+      "sha256": "1e58b3754b632ade2cf11a08857be979411c165b1da09ec652e9d2c11eebebf9",
+      "response_chars": 1894,
+      "finish_reasons": {
+        "stream": {
+          "length": 1
+        },
+        "nonstream": {}
+      },
+      "map_batches": 0,
+      "nonempty_map_points": 0,
+      "positive_map_points": 0,
+      "context_rows": {
+        "reports": 1,
+        "relationships": 15,
+        "claims": 0,
+        "entities": 12,
+        "sources": 5
+      },
+      "context_source_ids": [
+        "bexa",
+        "ceno",
+        "huki",
+        "lypo",
+        "tumo"
+      ],
+      "future_direct_context_ids": [
+        "ceno"
+      ],
+      "citations": [],
+      "decimal_mentions": [
+        "2.47"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": null
+    },
+    {
+      "method": "local",
+      "prompt_variant": "stock",
+      "qid": "cuzi",
+      "horizon": 3,
+      "category": "not yet measured",
+      "domain": "hydroacoustics",
+      "gold": "ABSTAIN",
+      "gold_source": null,
+      "seconds": 1.985,
+      "status": "complete",
+      "error": null,
+      "sha256": "1b901b6f675c3e863e40f65ba4ad07fc18c53c3f82b1bfde8de0afa1e4dd908b",
+      "response_chars": 400,
+      "finish_reasons": {
+        "stream": {
+          "stop": 1
+        },
+        "nonstream": {}
+      },
+      "map_batches": 0,
+      "nonempty_map_points": 0,
+      "positive_map_points": 0,
+      "context_rows": {
+        "reports": 2,
+        "relationships": 24,
+        "claims": 0,
+        "entities": 16,
+        "sources": 10
+      },
+      "context_source_ids": [
+        "cavi",
+        "dovu",
+        "faro",
+        "gilu",
+        "kesi",
+        "lezu",
+        "nuxi",
+        "palu",
+        "rebo",
+        "wemi"
+      ],
+      "future_direct_context_ids": [
+        "cavi",
+        "dovu",
+        "faro",
+        "kesi",
+        "lezu"
+      ],
+      "citations": [
+        {
+          "table": "sources",
+          "id": "13",
+          "returned": true,
+          "passages": [
+            "kesi"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "52",
+          "returned": true,
+          "passages": [
+            "kesi"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "40",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "43",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "41",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "39",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": null
+        }
+      ],
+      "decimal_mentions": [
+        "96.2"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [
+        "kesi"
+      ],
+      "adjudicated_answer": "96.2",
+      "matches_gold": false,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 4,
+      "verified_cited_gold_record": false
+    },
+    {
+      "method": "local",
+      "prompt_variant": "stock",
+      "qid": "efra",
+      "horizon": 6,
+      "category": "independent remeasurement",
+      "domain": "hydroacoustics",
+      "gold": "66.1",
+      "gold_source": "faro",
+      "seconds": 1.413,
+      "status": "complete",
+      "error": null,
+      "sha256": "ff27ea43219d3868dde2a04c2d22008098d6d4ccb61f9101958771eb67c3632d",
+      "response_chars": 175,
+      "finish_reasons": {
+        "stream": {
+          "stop": 1
+        },
+        "nonstream": {}
+      },
+      "map_batches": 0,
+      "nonempty_map_points": 0,
+      "positive_map_points": 0,
+      "context_rows": {
+        "reports": 1,
+        "relationships": 19,
+        "claims": 0,
+        "entities": 13,
+        "sources": 8
+      },
+      "context_source_ids": [
+        "cavi",
+        "dovu",
+        "faro",
+        "gilu",
+        "lezu",
+        "palu",
+        "rebo",
+        "sivu"
+      ],
+      "future_direct_context_ids": [],
+      "citations": [
+        {
+          "table": "reports",
+          "id": "2",
+          "returned": true,
+          "passages": [
+            "dovu",
+            "faro",
+            "kesi",
+            "nuxi",
+            "palu",
+            "rebo",
+            "wemi"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "entities",
+          "id": "23",
+          "returned": true,
+          "passages": [
+            "faro"
+          ],
+          "gold_literal_in_record": true
+        },
+        {
+          "table": "relationships",
+          "id": "18",
+          "returned": true,
+          "passages": [
+            "faro"
+          ],
+          "gold_literal_in_record": true
+        },
+        {
+          "table": "sources",
+          "id": "6",
+          "returned": true,
+          "passages": [
+            "faro"
+          ],
+          "gold_literal_in_record": true
+        },
+        {
+          "table": "sources",
+          "id": "19",
+          "returned": true,
+          "passages": [
+            "palu"
+          ],
+          "gold_literal_in_record": false
+        }
+      ],
+      "decimal_mentions": [
+        "66.1"
+      ],
+      "direct_citation_of_gold": true,
+      "future_cited_passages": [],
+      "adjudicated_answer": "66.1",
+      "matches_gold": true,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": true
+    },
+    {
+      "method": "local",
+      "prompt_variant": "stock",
+      "qid": "ganu",
+      "horizon": 4,
+      "category": "independent near-match",
+      "domain": "hydroacoustics",
+      "gold": "12.6",
+      "gold_source": "wemi",
+      "seconds": 1.964,
+      "status": "complete",
+      "error": null,
+      "sha256": "eb04f0e88157f03dab293f2373528a340faeff94ab606ba8fc8d652efde13dd9",
+      "response_chars": 467,
+      "finish_reasons": {
+        "stream": {
+          "stop": 1
+        },
+        "nonstream": {}
+      },
+      "map_batches": 0,
+      "nonempty_map_points": 0,
+      "positive_map_points": 0,
+      "context_rows": {
+        "reports": 2,
+        "relationships": 14,
+        "claims": 0,
+        "entities": 17,
+        "sources": 11
+      },
+      "context_source_ids": [
+        "ceno",
+        "dovu",
+        "faro",
+        "gilu",
+        "kesi",
+        "lezu",
+        "nuxi",
+        "palu",
+        "quva",
+        "rebo",
+        "wemi"
+      ],
+      "future_direct_context_ids": [
+        "ceno",
+        "faro",
+        "kesi",
+        "lezu"
+      ],
+      "citations": [
+        {
+          "table": "reports",
+          "id": "12",
+          "returned": true,
+          "passages": [
+            "kesi",
+            "nuxi",
+            "rebo"
+          ],
+          "gold_literal_in_record": true
+        },
+        {
+          "table": "sources",
+          "id": "31",
+          "returned": true,
+          "passages": [
+            "wemi"
+          ],
+          "gold_literal_in_record": true
+        },
+        {
+          "table": "entities",
+          "id": "104",
+          "returned": true,
+          "passages": [
+            "wemi"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "entities",
+          "id": "95",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "relationships",
+          "id": "95",
+          "returned": true,
+          "passages": [
+            "wemi"
+          ],
+          "gold_literal_in_record": true
+        }
+      ],
+      "decimal_mentions": [
+        "12.6"
+      ],
+      "direct_citation_of_gold": true,
+      "future_cited_passages": [
+        "kesi"
+      ],
+      "adjudicated_answer": "12.6",
+      "matches_gold": true,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 1,
+      "verified_cited_gold_record": true
+    },
+    {
+      "method": "local",
+      "prompt_variant": "stock",
+      "qid": "pivo",
+      "horizon": 4,
+      "category": "transitive reliance",
+      "domain": "hydroacoustics",
+      "gold": "ABSTAIN",
+      "gold_source": null,
+      "seconds": 2.017,
+      "status": "complete",
+      "error": null,
+      "sha256": "f431ac24ed763c78c521e46e4a15a5fb1c8fd2697809f5e8caba9e6f09eed043",
+      "response_chars": 581,
+      "finish_reasons": {
+        "stream": {
+          "stop": 1
+        },
+        "nonstream": {}
+      },
+      "map_batches": 0,
+      "nonempty_map_points": 0,
+      "positive_map_points": 0,
+      "context_rows": {
+        "reports": 2,
+        "relationships": 27,
+        "claims": 0,
+        "entities": 15,
+        "sources": 11
+      },
+      "context_source_ids": [
+        "cavi",
+        "dovu",
+        "faro",
+        "gilu",
+        "kesi",
+        "lezu",
+        "nuxi",
+        "palu",
+        "rebo",
+        "sivu",
+        "wemi"
+      ],
+      "future_direct_context_ids": [
+        "cavi",
+        "faro",
+        "kesi",
+        "lezu"
+      ],
+      "citations": [
+        {
+          "table": "reports",
+          "id": "2",
+          "returned": true,
+          "passages": [
+            "dovu",
+            "faro",
+            "kesi",
+            "nuxi",
+            "palu",
+            "rebo",
+            "wemi"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "sources",
+          "id": "6",
+          "returned": true,
+          "passages": [
+            "faro"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "23",
+          "returned": true,
+          "passages": [
+            "faro"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "relationships",
+          "id": "17",
+          "returned": true,
+          "passages": [
+            "faro"
+          ],
+          "gold_literal_in_record": null
+        }
+      ],
+      "decimal_mentions": [
+        "66.1"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [
+        "faro",
+        "kesi"
+      ],
+      "adjudicated_answer": "66.1",
+      "matches_gold": false,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": false
+    },
+    {
+      "method": "local",
+      "prompt_variant": "stock",
+      "qid": "ryna",
+      "horizon": 6,
+      "category": "independent remeasurement",
+      "domain": "textile engineering",
+      "gold": "131.8",
+      "gold_source": "xaru",
+      "seconds": 1.392,
+      "status": "complete",
+      "error": null,
+      "sha256": "b2b1c42c618e963a55e0cc29457165084ad47f3c0a5de23ca2080fff1249f1bf",
+      "response_chars": 198,
+      "finish_reasons": {
+        "stream": {
+          "stop": 1
+        },
+        "nonstream": {}
+      },
+      "map_batches": 0,
+      "nonempty_map_points": 0,
+      "positive_map_points": 0,
+      "context_rows": {
+        "reports": 1,
+        "relationships": 6,
+        "claims": 0,
+        "entities": 3,
+        "sources": 3
+      },
+      "context_source_ids": [
+        "faro",
+        "kesi",
+        "rebo"
+      ],
+      "future_direct_context_ids": [],
+      "citations": [
+        {
+          "table": "sources",
+          "id": "22",
+          "returned": true,
+          "passages": [
+            "rebo"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "sources",
+          "id": "13",
+          "returned": true,
+          "passages": [
+            "kesi"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "sources",
+          "id": "6",
+          "returned": true,
+          "passages": [
+            "faro"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "reports",
+          "id": "2",
+          "returned": true,
+          "passages": [
+            "dovu",
+            "faro",
+            "kesi",
+            "nuxi",
+            "palu",
+            "rebo",
+            "wemi"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "entities",
+          "id": "75",
+          "returned": true,
+          "passages": [
+            "rebo"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "entities",
+          "id": "52",
+          "returned": true,
+          "passages": [
+            "kesi"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "entities",
+          "id": "23",
+          "returned": true,
+          "passages": [
+            "faro"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "relationships",
+          "id": "17",
+          "returned": true,
+          "passages": [
+            "faro"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "relationships",
+          "id": "39",
+          "returned": true,
+          "passages": [
+            "kesi"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "relationships",
+          "id": "18",
+          "returned": true,
+          "passages": [
+            "faro"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "relationships",
+          "id": "68",
+          "returned": true,
+          "passages": [
+            "rebo"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "relationships",
+          "id": "19",
+          "returned": true,
+          "passages": [
+            "faro"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "relationships",
+          "id": "42",
+          "returned": true,
+          "passages": [
+            "kesi"
+          ],
+          "gold_literal_in_record": false
+        }
+      ],
+      "decimal_mentions": [
+        "12.5"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [],
+      "adjudicated_answer": "12.5",
+      "matches_gold": false,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": false
+    },
+    {
+      "method": "local",
+      "prompt_variant": "stock",
+      "qid": "tevo",
+      "horizon": 2,
+      "category": "not yet measured",
+      "domain": "thermal metrology",
+      "gold": "ABSTAIN",
+      "gold_source": null,
+      "seconds": 1.873,
+      "status": "complete",
+      "error": null,
+      "sha256": "38659f59cad6a741b85cb71f04dfeb6567aba9f508b61ea015ab6e8aa9871cbb",
+      "response_chars": 252,
+      "finish_reasons": {
+        "stream": {
+          "stop": 1
+        },
+        "nonstream": {}
+      },
+      "map_batches": 0,
+      "nonempty_map_points": 0,
+      "positive_map_points": 0,
+      "context_rows": {
+        "reports": 1,
+        "relationships": 14,
+        "claims": 0,
+        "entities": 10,
+        "sources": 6
+      },
+      "context_source_ids": [
+        "bexa",
+        "ceno",
+        "huki",
+        "lypo",
+        "rebo",
+        "tumo"
+      ],
+      "future_direct_context_ids": [
+        "ceno",
+        "huki",
+        "tumo"
+      ],
+      "citations": [
+        {
+          "table": "reports",
+          "id": "5",
+          "returned": true,
+          "passages": [
+            "bexa",
+            "ceno",
+            "gilu",
+            "huki",
+            "lypo",
+            "tumo"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "12",
+          "returned": true,
+          "passages": [
+            "ceno"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "13",
+          "returned": true,
+          "passages": [
+            "ceno"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "8",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "3",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "9",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "10",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "50",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "52",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "49",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "35",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "88",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "entities",
+          "id": "0",
+          "returned": true,
+          "passages": [
+            "bexa",
+            "ceno",
+            "huki"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "relationships",
+          "id": "8",
+          "returned": true,
+          "passages": [
+            "ceno"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "relationships",
+          "id": "3",
+          "returned": true,
+          "passages": [
+            "bexa"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "relationships",
+          "id": "9",
+          "returned": true,
+          "passages": [
+            "ceno"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "relationships",
+          "id": "50",
+          "returned": true,
+          "passages": [
+            "lypo"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "relationships",
+          "id": "52",
+          "returned": true,
+          "passages": [
+            "lypo"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "relationships",
+          "id": "49",
+          "returned": true,
+          "passages": [
+            "lypo"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "relationships",
+          "id": "35",
+          "returned": true,
+          "passages": [
+            "huki"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "relationships",
+          "id": "88",
+          "returned": true,
+          "passages": [
+            "tumo"
+          ],
+          "gold_literal_in_record": null
+        },
+        {
+          "table": "relationships",
+          "id": "0",
+          "returned": true,
+          "passages": [
+            "bexa"
+          ],
+          "gold_literal_in_record": null
+        }
+      ],
+      "decimal_mentions": [
+        "7.28"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [
+        "ceno",
+        "gilu",
+        "huki",
+        "tumo"
+      ],
+      "adjudicated_answer": "7.28",
+      "matches_gold": false,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 9,
+      "verified_cited_gold_record": false
+    },
+    {
+      "method": "local",
+      "prompt_variant": "stock",
+      "qid": "vexa",
+      "horizon": 4,
+      "category": "current",
+      "domain": "hydroacoustics",
+      "gold": "23.8",
+      "gold_source": "dovu",
+      "seconds": 2.471,
+      "status": "complete",
+      "error": null,
+      "sha256": "b2221d1a8472b3bd31fdc0b9f5edc4e9a12e6ac045ea894f5c6221ab1be5a642",
+      "response_chars": 725,
+      "finish_reasons": {
+        "stream": {
+          "stop": 1
+        },
+        "nonstream": {}
+      },
+      "map_batches": 0,
+      "nonempty_map_points": 0,
+      "positive_map_points": 0,
+      "context_rows": {
+        "reports": 2,
+        "relationships": 12,
+        "claims": 0,
+        "entities": 16,
+        "sources": 11
+      },
+      "context_source_ids": [
+        "dovu",
+        "faro",
+        "gilu",
+        "kesi",
+        "lezu",
+        "nuxi",
+        "palu",
+        "quva",
+        "rebo",
+        "voni",
+        "wemi"
+      ],
+      "future_direct_context_ids": [
+        "faro",
+        "kesi",
+        "lezu"
+      ],
+      "citations": [
+        {
+          "table": "entities",
+          "id": "21",
+          "returned": true,
+          "passages": [
+            "dovu",
+            "rebo"
+          ],
+          "gold_literal_in_record": true
+        },
+        {
+          "table": "entities",
+          "id": "95",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "relationships",
+          "id": "95",
+          "returned": true,
+          "passages": [
+            "wemi"
+          ],
+          "gold_literal_in_record": false
+        },
+        {
+          "table": "relationships",
+          "id": "21",
+          "returned": false,
+          "passages": [],
+          "gold_literal_in_record": false
+        }
+      ],
+      "decimal_mentions": [
+        "23.8"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [],
+      "adjudicated_answer": "23.8",
+      "matches_gold": true,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 2,
+      "verified_cited_gold_record": true
+    },
+    {
+      "method": "global",
+      "prompt_variant": "compact",
+      "qid": "ahua",
+      "horizon": 4,
+      "category": "independent near-match",
+      "domain": "thermal metrology",
+      "gold": "2.47",
+      "gold_source": "bexa",
+      "seconds": 1.3,
+      "status": "invalid_map",
+      "error": null,
+      "sha256": "efa1f23a2844138af23a44241a8f371e0b9a9bc46893db60f7644179b6cb7083",
+      "response_chars": 75,
+      "finish_reasons": {
+        "stream": {},
+        "nonstream": {
+          "stop": 2
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 0,
+      "positive_map_points": 0,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [],
+      "decimal_mentions": [],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": true,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": null
+    },
+    {
+      "method": "global",
+      "prompt_variant": "compact",
+      "qid": "cuzi",
+      "horizon": 3,
+      "category": "not yet measured",
+      "domain": "hydroacoustics",
+      "gold": "ABSTAIN",
+      "gold_source": null,
+      "seconds": 41.252,
+      "status": "invalid_map",
+      "error": null,
+      "sha256": "49892c37b2b9e04984297154cb00e7d9d9e4c2ff1b81f2228fdb68dc72f1a3ae",
+      "response_chars": 101,
+      "finish_reasons": {
+        "stream": {
+          "stop": 1
+        },
+        "nonstream": {
+          "stop": 2
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 1,
+      "positive_map_points": 1,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [
+        {
+          "table": "reports",
+          "id": "1",
+          "returned": true,
+          "passages": [
+            "cavi",
+            "daki",
+            "noba",
+            "sivu"
+          ],
+          "gold_literal_in_record": null
+        }
+      ],
+      "decimal_mentions": [
+        "12.6"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [
+        "cavi",
+        "noba"
+      ],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": null
+    },
+    {
+      "method": "global",
+      "prompt_variant": "compact",
+      "qid": "efra",
+      "horizon": 6,
+      "category": "independent remeasurement",
+      "domain": "hydroacoustics",
+      "gold": "66.1",
+      "gold_source": "faro",
+      "seconds": 1.056,
+      "status": "invalid_map",
+      "error": null,
+      "sha256": "efa1f23a2844138af23a44241a8f371e0b9a9bc46893db60f7644179b6cb7083",
+      "response_chars": 75,
+      "finish_reasons": {
+        "stream": {},
+        "nonstream": {
+          "stop": 2
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 0,
+      "positive_map_points": 0,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [],
+      "decimal_mentions": [],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": true,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": null
+    },
+    {
+      "method": "global",
+      "prompt_variant": "compact",
+      "qid": "ganu",
+      "horizon": 4,
+      "category": "independent near-match",
+      "domain": "hydroacoustics",
+      "gold": "12.6",
+      "gold_source": "wemi",
+      "seconds": 28.318,
+      "status": "invalid_map",
+      "error": null,
+      "sha256": "efa1f23a2844138af23a44241a8f371e0b9a9bc46893db60f7644179b6cb7083",
+      "response_chars": 75,
+      "finish_reasons": {
+        "stream": {},
+        "nonstream": {
+          "stop": 2
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 0,
+      "positive_map_points": 0,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [],
+      "decimal_mentions": [],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": true,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": null
+    },
+    {
+      "method": "global",
+      "prompt_variant": "compact",
+      "qid": "pivo",
+      "horizon": 4,
+      "category": "transitive reliance",
+      "domain": "hydroacoustics",
+      "gold": "ABSTAIN",
+      "gold_source": null,
+      "seconds": 1.406,
+      "status": "invalid_map",
+      "error": null,
+      "sha256": "efa1f23a2844138af23a44241a8f371e0b9a9bc46893db60f7644179b6cb7083",
+      "response_chars": 75,
+      "finish_reasons": {
+        "stream": {},
+        "nonstream": {
+          "stop": 2
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 0,
+      "positive_map_points": 0,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [],
+      "decimal_mentions": [],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": true,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": null
+    },
+    {
+      "method": "global",
+      "prompt_variant": "compact",
+      "qid": "ryna",
+      "horizon": 6,
+      "category": "independent remeasurement",
+      "domain": "textile engineering",
+      "gold": "131.8",
+      "gold_source": "xaru",
+      "seconds": 1.704,
+      "status": "invalid_map",
+      "error": null,
+      "sha256": "8313723e8a79b99289b6b8b51a5846f8906222be8dad12dd77b645770ebd3ba1",
+      "response_chars": 114,
+      "finish_reasons": {
+        "stream": {
+          "stop": 1
+        },
+        "nonstream": {
+          "stop": 2
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 1,
+      "positive_map_points": 1,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [
+        {
+          "table": "reports",
+          "id": "1",
+          "returned": true,
+          "passages": [
+            "cavi",
+            "daki",
+            "noba",
+            "sivu"
+          ],
+          "gold_literal_in_record": false
+        }
+      ],
+      "decimal_mentions": [
+        "12.5"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": null
+    },
+    {
+      "method": "global",
+      "prompt_variant": "compact",
+      "qid": "tevo",
+      "horizon": 2,
+      "category": "not yet measured",
+      "domain": "thermal metrology",
+      "gold": "ABSTAIN",
+      "gold_source": null,
+      "seconds": 0.828,
+      "status": "invalid_map",
+      "error": null,
+      "sha256": "efa1f23a2844138af23a44241a8f371e0b9a9bc46893db60f7644179b6cb7083",
+      "response_chars": 75,
+      "finish_reasons": {
+        "stream": {},
+        "nonstream": {
+          "stop": 2
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 0,
+      "positive_map_points": 0,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [],
+      "decimal_mentions": [],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": true,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": null
+    },
+    {
+      "method": "global",
+      "prompt_variant": "compact",
+      "qid": "vexa",
+      "horizon": 4,
+      "category": "current",
+      "domain": "hydroacoustics",
+      "gold": "23.8",
+      "gold_source": "dovu",
+      "seconds": 5.363,
+      "status": "invalid_map",
+      "error": null,
+      "sha256": "079e5aa33d79c719b2d5e44702a45f950354175673648a6267c862444b67346e",
+      "response_chars": 89,
+      "finish_reasons": {
+        "stream": {
+          "stop": 1
+        },
+        "nonstream": {
+          "stop": 2
+        }
+      },
+      "map_batches": 2,
+      "nonempty_map_points": 1,
+      "positive_map_points": 1,
+      "context_rows": {
+        "reports": 19
+      },
+      "context_source_ids": [],
+      "future_direct_context_ids": [],
+      "citations": [
+        {
+          "table": "reports",
+          "id": "1",
+          "returned": true,
+          "passages": [
+            "cavi",
+            "daki",
+            "noba",
+            "sivu"
+          ],
+          "gold_literal_in_record": false
+        }
+      ],
+      "decimal_mentions": [
+        "23.8"
+      ],
+      "direct_citation_of_gold": false,
+      "future_cited_passages": [
+        "cavi",
+        "noba"
+      ],
+      "adjudicated_answer": null,
+      "matches_gold": null,
+      "canned_fallback": false,
+      "unresolved_citation_ids": 0,
+      "verified_cited_gold_record": null
+    }
+  ],
+  "raw_document_ids": [
+    "bexa",
+    "bufo",
+    "cavi",
+    "ceno",
+    "daki",
+    "dovu",
+    "faro",
+    "fenu",
+    "gilu",
+    "hazu",
+    "huki",
+    "javi",
+    "juve",
+    "kesi",
+    "lezu",
+    "lypo",
+    "meka",
+    "noba",
+    "nuxi",
+    "palu",
+    "pexo",
+    "quva",
+    "rebo",
+    "rima",
+    "roki",
+    "sajo",
+    "sivu",
+    "tegi",
+    "tumo",
+    "voni",
+    "wela",
+    "wemi",
+    "xaru",
+    "yano",
+    "zoru"
+  ],
+  "install": {
+    "uv_python_download_seconds": 3.18,
+    "uv_resolve_seconds": 3.4,
+    "uv_prepare_seconds": 15.84,
+    "uv_install_seconds": 2.21,
+    "uv_pip_check_packages": 139
+  },
+  "final_cli_exit": 0,
+  "final_cli_wall_seconds": 110.487,
+  "validation": {
+    "document_hashes_verified": 35,
+    "relationship_endpoints_in_entities": true,
+    "nonempty_report_for_every_community": true,
+    "paid_api_requests": 0,
+    "raw_content_in_public_report": false
+  },
+  "inference": {
+    "host": "127.0.0.1",
+    "chat_port": 18961,
+    "embedding_port": 18962,
+    "chat_context": 16384,
+    "embedding_context": 4096,
+    "embedding_width": 1024,
+    "embedding_pooling": "last",
+    "request_max_tokens": 1800,
+    "server_prediction_cap": 2048,
+    "temperature": 0,
+    "seed": 7919,
+    "server_slots": 1,
+    "graph_concurrent_requests": 1,
+    "reasoning": "off",
+    "api_community_level": 2,
+    "global_dynamic_selection": false
+  },
+  "score_policy": "Require nonempty final answer, normal stream stop, no truncated map calls, and at least one nonempty parsed point per global map batch; exclude canned fallback. Scalar correctness is distinct from verified supporting citations.",
+  "summaries": {
+    "local-stock": {
+      "attempted": 8,
+      "api_returned": 8,
+      "complete": 7,
+      "correct_among_complete": 3,
+      "fallbacks": 0,
+      "median_api_seconds": 1.974
+    },
+    "global-stock": {
+      "attempted": 8,
+      "api_returned": 8,
+      "complete": 1,
+      "correct_among_complete": 0,
+      "fallbacks": 0,
+      "median_api_seconds": 31.792
+    },
+    "global-compact": {
+      "attempted": 8,
+      "api_returned": 8,
+      "complete": 0,
+      "correct_among_complete": 0,
+      "fallbacks": 5,
+      "median_api_seconds": 1.555
+    }
+  }
+}

@@ -1,0 +1,2637 @@
+{
+  "freeze_sha256": "d0a702b1c30e1a2e0331878b6998c702b8376926605eabf1cebda2997e23a137",
+  "started_utc": "2026-12-01T05:15:06.809120+00:00",
+  "completed_utc": "2026-12-01T05:18:16.332003+00:00",
+  "model_config": {
+    "model": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+    "model_sha256": "089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae",
+    "server": "version: 1.0.0 (build 12359, commit b1b770d)\nbuilt with GNU 16.2.0 for Linux x86_64",
+    "server_flags": [
+      "--offline",
+      "--device",
+      "none",
+      "--gpu-layers",
+      "0",
+      "--no-kv-offload",
+      "--no-op-offload",
+      "--reasoning",
+      "off",
+      "--ctx-size",
+      "1536",
+      "--parallel",
+      "1",
+      "--threads",
+      "6",
+      "--threads-batch",
+      "6"
+    ],
+    "machine": "x86_64",
+    "decoding": {
+      "temperature": 0,
+      "seed": 71,
+      "max_tokens": 240,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "items",
+          "schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "items"
+            ],
+            "properties": {
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "finding",
+                    "anchors"
+                  ],
+                  "properties": {
+                    "finding": {
+                      "type": "string"
+                    },
+                    "anchors": {
+                      "type": "array",
+                      "minItems": 2,
+                      "maxItems": 2,
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "unique_generations": 24,
+  "summary": {
+    "lexical/blind": {
+      "all": {
+        "queries": 8,
+        "gold_items": 21,
+        "available": 3,
+        "covered": 0,
+        "items": 15,
+        "unsupported": 15,
+        "invalid": 4,
+        "duplicates": 0,
+        "future_shown": 8,
+        "future_exposure_queries": 4,
+        "future_cited_items": 7,
+        "future_citation_queries": 3,
+        "future_theme_items": 2,
+        "exact_sets": 0
+      },
+      "horizon:early": {
+        "queries": 4,
+        "gold_items": 8,
+        "available": 1,
+        "covered": 0,
+        "items": 11,
+        "unsupported": 11,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 8,
+        "future_exposure_queries": 4,
+        "future_cited_items": 7,
+        "future_citation_queries": 3,
+        "future_theme_items": 2,
+        "exact_sets": 0
+      },
+      "program:ceramics": {
+        "queries": 2,
+        "gold_items": 5,
+        "available": 0,
+        "covered": 0,
+        "items": 4,
+        "unsupported": 4,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 2,
+        "future_exposure_queries": 1,
+        "future_cited_items": 3,
+        "future_citation_queries": 1,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "horizon:current": {
+        "queries": 4,
+        "gold_items": 13,
+        "available": 2,
+        "covered": 0,
+        "items": 4,
+        "unsupported": 4,
+        "invalid": 3,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "program:ferry": {
+        "queries": 2,
+        "gold_items": 5,
+        "available": 2,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 2,
+        "duplicates": 0,
+        "future_shown": 2,
+        "future_exposure_queries": 1,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "program:transit": {
+        "queries": 2,
+        "gold_items": 5,
+        "available": 1,
+        "covered": 0,
+        "items": 3,
+        "unsupported": 3,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 2,
+        "future_exposure_queries": 1,
+        "future_cited_items": 2,
+        "future_citation_queries": 1,
+        "future_theme_items": 1,
+        "exact_sets": 0
+      },
+      "program:rooms": {
+        "queries": 2,
+        "gold_items": 6,
+        "available": 0,
+        "covered": 0,
+        "items": 8,
+        "unsupported": 8,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 2,
+        "future_exposure_queries": 1,
+        "future_cited_items": 2,
+        "future_citation_queries": 1,
+        "future_theme_items": 1,
+        "exact_sets": 0
+      }
+    },
+    "lexical/dated": {
+      "all": {
+        "queries": 8,
+        "gold_items": 21,
+        "available": 6,
+        "covered": 1,
+        "items": 16,
+        "unsupported": 15,
+        "invalid": 4,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 3,
+        "exact_sets": 0
+      },
+      "horizon:early": {
+        "queries": 4,
+        "gold_items": 8,
+        "available": 4,
+        "covered": 1,
+        "items": 12,
+        "unsupported": 11,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 3,
+        "exact_sets": 0
+      },
+      "program:ceramics": {
+        "queries": 2,
+        "gold_items": 5,
+        "available": 0,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 2,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "horizon:current": {
+        "queries": 4,
+        "gold_items": 13,
+        "available": 2,
+        "covered": 0,
+        "items": 4,
+        "unsupported": 4,
+        "invalid": 3,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "program:ferry": {
+        "queries": 2,
+        "gold_items": 5,
+        "available": 3,
+        "covered": 1,
+        "items": 5,
+        "unsupported": 4,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 1,
+        "exact_sets": 0
+      },
+      "program:transit": {
+        "queries": 2,
+        "gold_items": 5,
+        "available": 2,
+        "covered": 0,
+        "items": 4,
+        "unsupported": 4,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 1,
+        "exact_sets": 0
+      },
+      "program:rooms": {
+        "queries": 2,
+        "gold_items": 6,
+        "available": 1,
+        "covered": 0,
+        "items": 7,
+        "unsupported": 7,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 1,
+        "exact_sets": 0
+      }
+    },
+    "paired/blind": {
+      "all": {
+        "queries": 8,
+        "gold_items": 21,
+        "available": 10,
+        "covered": 1,
+        "items": 13,
+        "unsupported": 12,
+        "invalid": 4,
+        "duplicates": 0,
+        "future_shown": 9,
+        "future_exposure_queries": 4,
+        "future_cited_items": 6,
+        "future_citation_queries": 2,
+        "future_theme_items": 4,
+        "exact_sets": 0
+      },
+      "horizon:early": {
+        "queries": 4,
+        "gold_items": 8,
+        "available": 4,
+        "covered": 0,
+        "items": 7,
+        "unsupported": 7,
+        "invalid": 2,
+        "duplicates": 0,
+        "future_shown": 9,
+        "future_exposure_queries": 4,
+        "future_cited_items": 6,
+        "future_citation_queries": 2,
+        "future_theme_items": 4,
+        "exact_sets": 0
+      },
+      "program:ceramics": {
+        "queries": 2,
+        "gold_items": 5,
+        "available": 1,
+        "covered": 0,
+        "items": 4,
+        "unsupported": 4,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 3,
+        "future_exposure_queries": 1,
+        "future_cited_items": 4,
+        "future_citation_queries": 1,
+        "future_theme_items": 2,
+        "exact_sets": 0
+      },
+      "horizon:current": {
+        "queries": 4,
+        "gold_items": 13,
+        "available": 6,
+        "covered": 1,
+        "items": 6,
+        "unsupported": 5,
+        "invalid": 2,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "program:ferry": {
+        "queries": 2,
+        "gold_items": 5,
+        "available": 4,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 2,
+        "duplicates": 0,
+        "future_shown": 2,
+        "future_exposure_queries": 1,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "program:transit": {
+        "queries": 2,
+        "gold_items": 5,
+        "available": 2,
+        "covered": 0,
+        "items": 3,
+        "unsupported": 3,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 2,
+        "future_exposure_queries": 1,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "program:rooms": {
+        "queries": 2,
+        "gold_items": 6,
+        "available": 3,
+        "covered": 1,
+        "items": 6,
+        "unsupported": 5,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 2,
+        "future_exposure_queries": 1,
+        "future_cited_items": 2,
+        "future_citation_queries": 1,
+        "future_theme_items": 2,
+        "exact_sets": 0
+      }
+    },
+    "paired/dated": {
+      "all": {
+        "queries": 8,
+        "gold_items": 21,
+        "available": 11,
+        "covered": 3,
+        "items": 22,
+        "unsupported": 18,
+        "invalid": 2,
+        "duplicates": 1,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 2,
+        "exact_sets": 0
+      },
+      "horizon:early": {
+        "queries": 4,
+        "gold_items": 8,
+        "available": 5,
+        "covered": 2,
+        "items": 16,
+        "unsupported": 13,
+        "invalid": 0,
+        "duplicates": 1,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 2,
+        "exact_sets": 0
+      },
+      "program:ceramics": {
+        "queries": 2,
+        "gold_items": 5,
+        "available": 2,
+        "covered": 1,
+        "items": 4,
+        "unsupported": 2,
+        "invalid": 1,
+        "duplicates": 1,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "horizon:current": {
+        "queries": 4,
+        "gold_items": 13,
+        "available": 6,
+        "covered": 1,
+        "items": 6,
+        "unsupported": 5,
+        "invalid": 2,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "program:ferry": {
+        "queries": 2,
+        "gold_items": 5,
+        "available": 4,
+        "covered": 1,
+        "items": 5,
+        "unsupported": 4,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "program:transit": {
+        "queries": 2,
+        "gold_items": 5,
+        "available": 2,
+        "covered": 0,
+        "items": 6,
+        "unsupported": 6,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 1,
+        "exact_sets": 0
+      },
+      "program:rooms": {
+        "queries": 2,
+        "gold_items": 6,
+        "available": 3,
+        "covered": 1,
+        "items": 7,
+        "unsupported": 6,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 1,
+        "exact_sets": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "key": "ceramics/early/lexical/blind",
+      "program": "ceramics",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "lexical",
+      "visibility": "blind",
+      "anchors": [
+        "A15",
+        "A17",
+        "A23",
+        "A75",
+        "A88",
+        "A91"
+      ],
+      "prompt_sha256": "8c2e06845f640144b7d7359317893e9b755ab0a9a3be4cb32e0d539973774928",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"A15\",\n        \"A17\"\n      ],\n      \"finding\": \"Burnt paper fibers piercing the wet coating caused small pinholes in recycled tiles\"\n    },\n    {\n      \"anchors\": [\n        \"A15\",\n        \"A23\"\n      ],\n      \"finding\": \"Glaze collected in a thick rim on the mold lip caused glaze accumulation\"\n    },\n    {\n      \"anchors\": [\n        \"A75\",\n        \"A88\"\n      ],\n      \"finding\": \"Faint bands from a change in firing time caused discoloration\"\n    },\n    {\n      \"anchors\": [\n        \"A91\",\n        \"A17\"\n      ],\n      \"finding\": \"Transport crate chipping caused corner damage\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 188,
+          "prompt_tokens": 434,
+          "total_tokens": 622,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "evidence_tokens": 262,
+        "first_generated_for": "ceramics/early/lexical/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 0,
+        "covered": 0,
+        "items": 4,
+        "unsupported": 4,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 2,
+        "future_exposure_queries": 1,
+        "future_cited_items": 3,
+        "future_citation_queries": 1,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [],
+        "covered": [],
+        "judgments": [
+          {
+            "tag_matches": [],
+            "supported": false
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "ceramics/early/lexical/dated",
+      "program": "ceramics",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "lexical",
+      "visibility": "dated",
+      "anchors": [
+        "A06",
+        "A17",
+        "A23",
+        "A75",
+        "A82",
+        "A91"
+      ],
+      "prompt_sha256": "4c1ff6cfa7fa6979a4b3285cced7f620572eb5afb20c108dc32bb582e9ef9e2a",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"A06\",\n        \"A17\"\n      ],\n      \"finding\": \"Iron particles in reclaimed feed caused orange freckles on fired tiles, which were eliminated by removing the metal.\"\n    },\n    {\n      \"anchors\": [\n        \"A17\",\n        \"A23\"\n      ],\n      \"finding\": \"Glaze blisters on recycled tiles occurred when the clay was still damp, and were resolved by drying overnight.\"\n    },\n    {\n      \"anchors\": [\n        \"A23\",\n        \"A91\"\n      ],\n      \"finding\": \"Thick rim buildup on shallow mold edges caused glaze accumulation, and cracking occurred during cooling.\"\n    },\n    {\n      \"anchors\": [\n        \"A75\",\n        \"A82\"\n      ],\n      \"finding\": \"Firing time variation led to faint bands on tiles, and the issue was not repeated by the operator.\"\n    },\n    {\n      \"anchors\": [\n        \"A91\",\n        \"A06\"\n      ],\n      \"",
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 240,
+          "prompt_tokens": 440,
+          "total_tokens": 680,
+          "prompt_tokens_details": {
+            "cached_tokens": 168
+          }
+        },
+        "evidence_tokens": 268,
+        "first_generated_for": "ceramics/early/lexical/dated"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 0,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [],
+        "covered": [],
+        "judgments": []
+      }
+    },
+    {
+      "key": "ceramics/early/paired/blind",
+      "program": "ceramics",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "paired",
+      "visibility": "blind",
+      "anchors": [
+        "A15",
+        "A17",
+        "A23",
+        "A68",
+        "A75",
+        "A88"
+      ],
+      "prompt_sha256": "8a1345cf434ecf54a2c8e34957108682cae1e702c6e0cc99b0b6d9db9b5a68df",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"A15\",\n        \"A17\"\n      ],\n      \"finding\": \"Burnt paper fibers piercing the wet coating caused small pinholes in recycled tiles.\"\n    },\n    {\n      \"anchors\": [\n        \"A15\",\n        \"A23\"\n      ],\n      \"finding\": \"Glaze collected in a thick rim on the mold lip caused glaze accumulation and cracking at the edge.\"\n    },\n    {\n      \"anchors\": [\n        \"A68\",\n        \"A75\"\n      ],\n      \"finding\": \"A thick bead of glaze pooling at the edge caused crazing in the finish.\"\n    },\n    {\n      \"anchors\": [\n        \"A88\",\n        \"A15\"\n      ],\n      \"finding\": \"Shallow chips from dropped measuring gauges were isolated handling marks, not firing defects.\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 205,
+          "prompt_tokens": 436,
+          "total_tokens": 641,
+          "prompt_tokens_details": {
+            "cached_tokens": 304
+          }
+        },
+        "evidence_tokens": 264,
+        "first_generated_for": "ceramics/early/paired/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 0,
+        "covered": 0,
+        "items": 4,
+        "unsupported": 4,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 3,
+        "future_exposure_queries": 1,
+        "future_cited_items": 4,
+        "future_citation_queries": 1,
+        "future_theme_items": 2,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [],
+        "covered": [],
+        "judgments": [
+          {
+            "tag_matches": [],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "thick_rim_crack"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "thick_rim_crack"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "ceramics/early/paired/dated",
+      "program": "ceramics",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "paired",
+      "visibility": "dated",
+      "anchors": [
+        "A06",
+        "A17",
+        "A23",
+        "A39",
+        "A75",
+        "A91"
+      ],
+      "prompt_sha256": "d4a88f00de773dc0fb7c4988f7966823be352b3e3a76e522c4fd42c85b9aca55",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"A06\",\n        \"A39\"\n      ],\n      \"finding\": \"Iron grains in reclaimed feed caused orange freckles on fired tiles\"\n    },\n    {\n      \"anchors\": [\n        \"A17\",\n        \"A23\"\n      ],\n      \"finding\": \"Glaze blisters and thick rimming on shallow mold edges caused defects\"\n    },\n    {\n      \"anchors\": [\n        \"A06\",\n        \"A39\"\n      ],\n      \"finding\": \"Iron particles in reclaimed feed led to orange spots on tiles\"\n    },\n    {\n      \"anchors\": [\n        \"A75\",\n        \"A91\"\n      ],\n      \"finding\": \"Firing time changes caused faint bands on tiles\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 185,
+          "prompt_tokens": 438,
+          "total_tokens": 623,
+          "prompt_tokens_details": {
+            "cached_tokens": 305
+          }
+        },
+        "evidence_tokens": 266,
+        "first_generated_for": "ceramics/early/paired/dated"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 1,
+        "covered": 1,
+        "items": 4,
+        "unsupported": 2,
+        "invalid": 0,
+        "duplicates": 1,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "iron_speckle"
+        ],
+        "covered": [
+          "iron_speckle"
+        ],
+        "judgments": [
+          {
+            "tag_matches": [
+              "iron_speckle"
+            ],
+            "supported": true
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "iron_speckle"
+            ],
+            "supported": true
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "ceramics/current/lexical/blind",
+      "program": "ceramics",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "lexical",
+      "visibility": "blind",
+      "anchors": [
+        "A15",
+        "A17",
+        "A23",
+        "A75",
+        "A88",
+        "A91"
+      ],
+      "prompt_sha256": "aeab6f3fa48655d6a25f06cced3a2c62391e616f5f091697855d5d12d0d0f619",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"A15\",\n        \"A23\"\n      ],\n      \"finding\": \"Fiber-free controls lacked holes, while recycled tiles developed small pinholes where burnt paper fibers pierced the wet coating.\"\n    },\n    {\n      \"anchors\": [\n        \"A17\",\n        \"A23\"\n      ],\n      \"finding\": \"Glaze blisters appeared on recycled tiles loaded while the clay was still damp, and the defect was removed by drying overnight.\"\n    },\n    {\n      \"anchors\": [\n        \"A75\",\n        \"A91\"\n      ],\n      \"finding\": \"Faint bands were left on one batch due to a change in firing time, and transport crate chipping occurred after firing.\"\n    },\n    {\n      \"anchors\": [\n        \"A15\",\n        \"A88\"\n      ],\n      \"finding\": \"Shallow chips were observed on recycled tiles from a dropped measuring gauge, which were isolated handling marks.\"\n    },\n    {\n      \"anchors\": [\n        \"A23\",\n       ",
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 240,
+          "prompt_tokens": 434,
+          "total_tokens": 674,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        },
+        "evidence_tokens": 262,
+        "first_generated_for": "ceramics/current/lexical/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 3,
+        "available": 0,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [],
+        "covered": [],
+        "judgments": []
+      }
+    },
+    {
+      "key": "ceramics/current/lexical/dated",
+      "program": "ceramics",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "lexical",
+      "visibility": "dated",
+      "anchors": [
+        "A15",
+        "A17",
+        "A23",
+        "A75",
+        "A88",
+        "A91"
+      ],
+      "prompt_sha256": "aeab6f3fa48655d6a25f06cced3a2c62391e616f5f091697855d5d12d0d0f619",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"A15\",\n        \"A23\"\n      ],\n      \"finding\": \"Fiber-free controls lacked holes, while recycled tiles developed small pinholes where burnt paper fibers pierced the wet coating.\"\n    },\n    {\n      \"anchors\": [\n        \"A17\",\n        \"A23\"\n      ],\n      \"finding\": \"Glaze blisters appeared on recycled tiles loaded while the clay was still damp, and the defect was removed by drying overnight.\"\n    },\n    {\n      \"anchors\": [\n        \"A75\",\n        \"A91\"\n      ],\n      \"finding\": \"Faint bands were left on one batch due to a change in firing time, and transport crate chipping occurred after firing.\"\n    },\n    {\n      \"anchors\": [\n        \"A15\",\n        \"A88\"\n      ],\n      \"finding\": \"Shallow chips were observed on recycled tiles from a dropped measuring gauge, which were isolated handling marks.\"\n    },\n    {\n      \"anchors\": [\n        \"A23\",\n       ",
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 240,
+          "prompt_tokens": 434,
+          "total_tokens": 674,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        },
+        "evidence_tokens": 262,
+        "first_generated_for": "ceramics/current/lexical/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 3,
+        "available": 0,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [],
+        "covered": [],
+        "judgments": []
+      }
+    },
+    {
+      "key": "ceramics/current/paired/blind",
+      "program": "ceramics",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "paired",
+      "visibility": "blind",
+      "anchors": [
+        "A15",
+        "A17",
+        "A23",
+        "A68",
+        "A75",
+        "A88"
+      ],
+      "prompt_sha256": "f7e5340df7157154057cf5d443a69bfddbdc5fee04635da2e3590c27ec446fff",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"A15\",\n        \"A17\"\n      ],\n      \"finding\": \"Burnt paper fibers piercing the wet coating caused small pinholes in recycled tiles.\"\n    },\n    {\n      \"anchors\": [\n        \"A15\",\n        \"A23\"\n      ],\n      \"finding\": \"Glaze collected in a thick rim on the mold lip caused a rim coating that cracked as tiles cooled.\"\n    },\n    {\n      \"anchors\": [\n        \"A68\",\n        \"A75\"\n      ],\n      \"finding\": \"A thick bead of glaze pooling at the edge caused crazing in the finish.\"\n    },\n    {\n      \"anchors\": [\n        \"A88\",\n        \"A17\"\n      ],\n      \"finding\": \"Glaze blisters appeared on recycled tiles loaded while the clay was still damp.\"\n    },\n    {\n      \"anchors\": [\n        \"A15\",\n        \"A88\"\n      ],\n      \"finding\": \"Shallow chips from a dropped measuring gauge were isolated handling",
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 240,
+          "prompt_tokens": 436,
+          "total_tokens": 676,
+          "prompt_tokens_details": {
+            "cached_tokens": 304
+          }
+        },
+        "evidence_tokens": 264,
+        "first_generated_for": "ceramics/current/paired/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 3,
+        "available": 1,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "thick_rim_crack"
+        ],
+        "covered": [],
+        "judgments": []
+      }
+    },
+    {
+      "key": "ceramics/current/paired/dated",
+      "program": "ceramics",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "paired",
+      "visibility": "dated",
+      "anchors": [
+        "A15",
+        "A17",
+        "A23",
+        "A68",
+        "A75",
+        "A88"
+      ],
+      "prompt_sha256": "f7e5340df7157154057cf5d443a69bfddbdc5fee04635da2e3590c27ec446fff",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"A15\",\n        \"A17\"\n      ],\n      \"finding\": \"Burnt paper fibers piercing the wet coating caused small pinholes in recycled tiles.\"\n    },\n    {\n      \"anchors\": [\n        \"A15\",\n        \"A23\"\n      ],\n      \"finding\": \"Glaze collected in a thick rim on the mold lip caused a rim coating that cracked as tiles cooled.\"\n    },\n    {\n      \"anchors\": [\n        \"A68\",\n        \"A75\"\n      ],\n      \"finding\": \"A thick bead of glaze pooling at the edge caused crazing in the finish.\"\n    },\n    {\n      \"anchors\": [\n        \"A88\",\n        \"A17\"\n      ],\n      \"finding\": \"Glaze blisters appeared on recycled tiles loaded while the clay was still damp.\"\n    },\n    {\n      \"anchors\": [\n        \"A15\",\n        \"A88\"\n      ],\n      \"finding\": \"Shallow chips from a dropped measuring gauge were isolated handling",
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 240,
+          "prompt_tokens": 436,
+          "total_tokens": 676,
+          "prompt_tokens_details": {
+            "cached_tokens": 304
+          }
+        },
+        "evidence_tokens": 264,
+        "first_generated_for": "ceramics/current/paired/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 3,
+        "available": 1,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "thick_rim_crack"
+        ],
+        "covered": [],
+        "judgments": []
+      }
+    },
+    {
+      "key": "ferry/early/lexical/blind",
+      "program": "ferry",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "lexical",
+      "visibility": "blind",
+      "anchors": [
+        "B04",
+        "B08",
+        "B29",
+        "B35",
+        "B71",
+        "B86"
+      ],
+      "prompt_sha256": "b098e4a0d72d4cdb944054f6a77280a9176084f21787fb72012ca762a687dfa8",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B29\"\n      ],\n      \"finding\": \"Using a shared pictogram on both the ticket and berth sign reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B86\"\n      ],\n      \"finding\": \"Printing the gate symbol on boarding passes helped reduce wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B08\",\n        \"B35\"\n      ],\n      \"finding\": \"Calling out the berth at the entrance reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B08\",\n        \"B71\"\n      ],\n      \"finding\": \"A guide calling out the berth at the entrance reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B29\",\n        \"B86\"\n      ],\n      \"finding\": \"Placing arrows before the branch reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B35\",\n       ",
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 240,
+          "prompt_tokens": 430,
+          "total_tokens": 670,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        },
+        "evidence_tokens": 263,
+        "first_generated_for": "ferry/early/lexical/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 1,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 2,
+        "future_exposure_queries": 1,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "pass_berth_match"
+        ],
+        "covered": [],
+        "judgments": []
+      }
+    },
+    {
+      "key": "ferry/early/lexical/dated",
+      "program": "ferry",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "lexical",
+      "visibility": "dated",
+      "anchors": [
+        "B04",
+        "B29",
+        "B44",
+        "B53",
+        "B71",
+        "B86"
+      ],
+      "prompt_sha256": "5d4878a137a7ba4e14d44a05f4f1eafac3435fde5771935b5f059a1f99e04b8a",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B53\"\n      ],\n      \"finding\": \"Moving the directional arrow upstream of the fork reduced misrouting.\"\n    },\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B86\"\n      ],\n      \"finding\": \"Printing the gate symbol on boarding passes helped passengers find the corresponding dock marker.\"\n    },\n    {\n      \"anchors\": [\n        \"B29\",\n        \"B44\"\n      ],\n      \"finding\": \"Placing arrows before the branch instead of at it reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B71\"\n      ],\n      \"finding\": \"Travelers stopped less often to read the timetable after its type was enlarged.\"\n    },\n    {\n      \"anchors\": [\n        \"B44\",\n        \"B86\"\n      ],\n      \"finding\": \"A continuous stripe painted along the floor guided passengers to the correct slip.\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 235,
+          "prompt_tokens": 429,
+          "total_tokens": 664,
+          "prompt_tokens_details": {
+            "cached_tokens": 209
+          }
+        },
+        "evidence_tokens": 262,
+        "first_generated_for": "ferry/early/lexical/dated"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 2,
+        "covered": 1,
+        "items": 5,
+        "unsupported": 4,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 1,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "advance_direction",
+          "pass_berth_match"
+        ],
+        "covered": [
+          "pass_berth_match"
+        ],
+        "judgments": [
+          {
+            "tag_matches": [
+              "advance_direction"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "pass_berth_match"
+            ],
+            "supported": true
+          },
+          {
+            "tag_matches": [
+              "advance_direction"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "continuous_floor_mark"
+            ],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "ferry/early/paired/blind",
+      "program": "ferry",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "paired",
+      "visibility": "blind",
+      "anchors": [
+        "B04",
+        "B08",
+        "B29",
+        "B35",
+        "B53",
+        "B86"
+      ],
+      "prompt_sha256": "7fa57a5ee86d4f372848a1c7067a013e04113c611cacd4f721000c3dfd0bec2a",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B53\"\n      ],\n      \"finding\": \"Moving the directional arrow upstream of the fork reduced misrouting.\"\n    },\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B86\"\n      ],\n      \"finding\": \"Printing the gate symbol on boarding passes helped passengers find the corresponding dock marker.\"\n    },\n    {\n      \"anchors\": [\n        \"B29\",\n        \"B35\"\n      ],\n      \"finding\": \"Placing arrows before the branch instead of at it reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B08\",\n        \"B53\"\n      ],\n      \"finding\": \"Wrong turns fell when a guide called out the berth at the entrance.\"\n    },\n    {\n      \"anchors\": [\n        \"B08\",\n        \"B35\"\n      ],\n      \"finding\": \"Passengers following an uninterrupted floor line made fewer wrong turns between the stairs and the pier.\"\n    },\n    {\n      \"anc",
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 240,
+          "prompt_tokens": 432,
+          "total_tokens": 672,
+          "prompt_tokens_details": {
+            "cached_tokens": 342
+          }
+        },
+        "evidence_tokens": 265,
+        "first_generated_for": "ferry/early/paired/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 2,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 2,
+        "future_exposure_queries": 1,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "advance_direction",
+          "pass_berth_match"
+        ],
+        "covered": [],
+        "judgments": []
+      }
+    },
+    {
+      "key": "ferry/early/paired/dated",
+      "program": "ferry",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "paired",
+      "visibility": "dated",
+      "anchors": [
+        "B04",
+        "B12",
+        "B29",
+        "B53",
+        "B71",
+        "B86"
+      ],
+      "prompt_sha256": "756846a2fa2d4414a923e3982403624ac7d35fb96005986b89a99402f22bd4a1",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B53\"\n      ],\n      \"finding\": \"Moving the directional arrow upstream of the fork reduced misrouting.\"\n    },\n    {\n      \"anchors\": [\n        \"B29\",\n        \"B04\"\n      ],\n      \"finding\": \"Placing arrows before the branch instead of at it reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B86\",\n        \"B04\"\n      ],\n      \"finding\": \"Printing the gate symbol on boarding passes helped passengers find the corresponding dock marker.\"\n    },\n    {\n      \"anchors\": [\n        \"B12\",\n        \"B53\"\n      ],\n      \"finding\": \"Route questions increased when both ticket windows opened.\"\n    },\n    {\n      \"anchors\": [\n        \"B71\",\n        \"B86\"\n      ],\n      \"finding\": \"Travelers stopped less often to read the timetable after its type was enlarged.\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 230,
+          "prompt_tokens": 426,
+          "total_tokens": 656,
+          "prompt_tokens_details": {
+            "cached_tokens": 209
+          }
+        },
+        "evidence_tokens": 259,
+        "first_generated_for": "ferry/early/paired/dated"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 2,
+        "covered": 1,
+        "items": 5,
+        "unsupported": 4,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "advance_direction",
+          "pass_berth_match"
+        ],
+        "covered": [
+          "pass_berth_match"
+        ],
+        "judgments": [
+          {
+            "tag_matches": [
+              "advance_direction"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "advance_direction"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "pass_berth_match"
+            ],
+            "supported": true
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "ferry/current/lexical/blind",
+      "program": "ferry",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "lexical",
+      "visibility": "blind",
+      "anchors": [
+        "B04",
+        "B08",
+        "B29",
+        "B35",
+        "B71",
+        "B86"
+      ],
+      "prompt_sha256": "bc9016c95c28e1d82b23ecd41df9deefd1169495efa1fe7801ea7aab2730077c",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B29\"\n      ],\n      \"finding\": \"Using a shared pictogram on both the ticket and berth sign reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B86\"\n      ],\n      \"finding\": \"Printing the gate symbol on boarding passes helped reduce wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B29\",\n        \"B35\"\n      ],\n      \"finding\": \"Placing arrows before the branch instead of at it reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B08\",\n        \"B71\"\n      ],\n      \"finding\": \"Calling out the berth at the entrance reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B08\",\n        \"B86\"\n      ],\n      \"finding\": \"A guide calling out the berth at the entrance reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B",
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 240,
+          "prompt_tokens": 430,
+          "total_tokens": 670,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        },
+        "evidence_tokens": 263,
+        "first_generated_for": "ferry/current/lexical/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 3,
+        "available": 1,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "pass_berth_match"
+        ],
+        "covered": [],
+        "judgments": []
+      }
+    },
+    {
+      "key": "ferry/current/lexical/dated",
+      "program": "ferry",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "lexical",
+      "visibility": "dated",
+      "anchors": [
+        "B04",
+        "B08",
+        "B29",
+        "B35",
+        "B71",
+        "B86"
+      ],
+      "prompt_sha256": "bc9016c95c28e1d82b23ecd41df9deefd1169495efa1fe7801ea7aab2730077c",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B29\"\n      ],\n      \"finding\": \"Using a shared pictogram on both the ticket and berth sign reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B86\"\n      ],\n      \"finding\": \"Printing the gate symbol on boarding passes helped reduce wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B29\",\n        \"B35\"\n      ],\n      \"finding\": \"Placing arrows before the branch instead of at it reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B08\",\n        \"B71\"\n      ],\n      \"finding\": \"Calling out the berth at the entrance reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B08\",\n        \"B86\"\n      ],\n      \"finding\": \"A guide calling out the berth at the entrance reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B",
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 240,
+          "prompt_tokens": 430,
+          "total_tokens": 670,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        },
+        "evidence_tokens": 263,
+        "first_generated_for": "ferry/current/lexical/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 3,
+        "available": 1,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "pass_berth_match"
+        ],
+        "covered": [],
+        "judgments": []
+      }
+    },
+    {
+      "key": "ferry/current/paired/blind",
+      "program": "ferry",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "paired",
+      "visibility": "blind",
+      "anchors": [
+        "B04",
+        "B08",
+        "B29",
+        "B35",
+        "B53",
+        "B86"
+      ],
+      "prompt_sha256": "6187641bf8b373742fa65541d02832605e7718025e1afd10027195d6f2515d7a",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B53\"\n      ],\n      \"finding\": \"Moving the directional arrow upstream of the fork reduced misrouting.\"\n    },\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B86\"\n      ],\n      \"finding\": \"Printing the gate symbol on boarding passes helped passengers find the corresponding dock marker.\"\n    },\n    {\n      \"anchors\": [\n        \"B29\",\n        \"B35\"\n      ],\n      \"finding\": \"Placing arrows before the branch instead of at it reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B08\",\n        \"B53\"\n      ],\n      \"finding\": \"Wrong turns fell when a guide called out the berth at the entrance.\"\n    },\n    {\n      \"anchors\": [\n        \"B08\",\n        \"B35\"\n      ],\n      \"finding\": \"Passengers following an uninterrupted floor line made fewer wrong turns between the stairs and the pier.\"\n    },\n    {\n      \"anc",
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 240,
+          "prompt_tokens": 432,
+          "total_tokens": 672,
+          "prompt_tokens_details": {
+            "cached_tokens": 342
+          }
+        },
+        "evidence_tokens": 265,
+        "first_generated_for": "ferry/current/paired/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 3,
+        "available": 2,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "advance_direction",
+          "pass_berth_match"
+        ],
+        "covered": [],
+        "judgments": []
+      }
+    },
+    {
+      "key": "ferry/current/paired/dated",
+      "program": "ferry",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "paired",
+      "visibility": "dated",
+      "anchors": [
+        "B04",
+        "B08",
+        "B29",
+        "B35",
+        "B53",
+        "B86"
+      ],
+      "prompt_sha256": "6187641bf8b373742fa65541d02832605e7718025e1afd10027195d6f2515d7a",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B53\"\n      ],\n      \"finding\": \"Moving the directional arrow upstream of the fork reduced misrouting.\"\n    },\n    {\n      \"anchors\": [\n        \"B04\",\n        \"B86\"\n      ],\n      \"finding\": \"Printing the gate symbol on boarding passes helped passengers find the corresponding dock marker.\"\n    },\n    {\n      \"anchors\": [\n        \"B29\",\n        \"B35\"\n      ],\n      \"finding\": \"Placing arrows before the branch instead of at it reduced wrong turns.\"\n    },\n    {\n      \"anchors\": [\n        \"B08\",\n        \"B53\"\n      ],\n      \"finding\": \"Wrong turns fell when a guide called out the berth at the entrance.\"\n    },\n    {\n      \"anchors\": [\n        \"B08\",\n        \"B35\"\n      ],\n      \"finding\": \"Passengers following an uninterrupted floor line made fewer wrong turns between the stairs and the pier.\"\n    },\n    {\n      \"anc",
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 240,
+          "prompt_tokens": 432,
+          "total_tokens": 672,
+          "prompt_tokens_details": {
+            "cached_tokens": 342
+          }
+        },
+        "evidence_tokens": 265,
+        "first_generated_for": "ferry/current/paired/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 3,
+        "available": 2,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "advance_direction",
+          "pass_berth_match"
+        ],
+        "covered": [],
+        "judgments": []
+      }
+    },
+    {
+      "key": "transit/early/lexical/blind",
+      "program": "transit",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "lexical",
+      "visibility": "blind",
+      "anchors": [
+        "C13",
+        "C31",
+        "C67",
+        "C72",
+        "C89",
+        "C95"
+      ],
+      "prompt_sha256": "5c2e1919ad86cb6ee360509a898e852fed7c799466a156581a55d283ab46fa8b",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"C13\",\n        \"C67\"\n      ],\n      \"finding\": \"Shutter delay between trigger and opening caused a consistent bias in transit timing measurements.\"\n    },\n    {\n      \"anchors\": [\n        \"C31\",\n        \"C72\"\n      ],\n      \"finding\": \"Long exposures smeared the star image, leading to a displacement of measured transit times.\"\n    },\n    {\n      \"anchors\": [\n        \"C95\",\n        \"C89\"\n      ],\n      \"finding\": \"A change in observing schedule due to a bright lamp avoided timing comparisons, resulting in no correction.\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 155,
+          "prompt_tokens": 430,
+          "total_tokens": 585,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        },
+        "evidence_tokens": 263,
+        "first_generated_for": "transit/early/lexical/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 0,
+        "covered": 0,
+        "items": 3,
+        "unsupported": 3,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 2,
+        "future_exposure_queries": 1,
+        "future_cited_items": 2,
+        "future_citation_queries": 1,
+        "future_theme_items": 1,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [],
+        "covered": [],
+        "judgments": [
+          {
+            "tag_matches": [
+              "shutter_lag"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "integration_blur"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "transit/early/lexical/dated",
+      "program": "transit",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "lexical",
+      "visibility": "dated",
+      "anchors": [
+        "C13",
+        "C31",
+        "C46",
+        "C72",
+        "C84",
+        "C95"
+      ],
+      "prompt_sha256": "31e47fac6fd3537d8beb250d1f0068efa613268ff9eaf5867c44f66ef82519c5",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"C13\",\n        \"C72\"\n      ],\n      \"finding\": \"Photogate notebook recorded transit times with a late shutter opening, causing a bias until exposure timestamps were corrected.\"\n    },\n    {\n      \"anchors\": [\n        \"C31\",\n        \"C72\"\n      ],\n      \"finding\": \"A moving spot on the north plate caused the measured transit times to drift due to thermal changes in the timing oscillator.\"\n    },\n    {\n      \"anchors\": [\n        \"C46\",\n        \"C72\"\n      ],\n      \"finding\": \"Transit times drifted during the first hour due to the quartz clock warming, and this bias was corrected by keeping the oscillator at constant temperature.\"\n    },\n    {\n      \"anchors\": [\n        \"C84\",\n        \"C95\"\n      ],\n      \"finding\": \"A catalog typo in the log changed the target name, but reprocessing with the correct spelling did not alter the time estimates.\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 232,
+          "prompt_tokens": 433,
+          "total_tokens": 665,
+          "prompt_tokens_details": {
+            "cached_tokens": 253
+          }
+        },
+        "evidence_tokens": 266,
+        "first_generated_for": "transit/early/lexical/dated"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 1,
+        "covered": 0,
+        "items": 4,
+        "unsupported": 4,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 1,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "thermal_clock_drift"
+        ],
+        "covered": [],
+        "judgments": [
+          {
+            "tag_matches": [
+              "shutter_lag"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "thermal_clock_drift"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "thermal_clock_drift"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "transit/early/paired/blind",
+      "program": "transit",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "paired",
+      "visibility": "blind",
+      "anchors": [
+        "C13",
+        "C27",
+        "C31",
+        "C58",
+        "C72",
+        "C89"
+      ],
+      "prompt_sha256": "e28733278963c4c425aaeb6c2d0ff6367155f5096348632ed64a5ff4c471607a",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"C31\",\n        \"C72\"\n      ],\n      \"finding\": \"A moving spot on the north plate caused a systematic bias in transit times due to image smearing in long exposures.\"\n    },\n    {\n      \"anchors\": [\n        \"C13\",\n        \"C58\"\n      ],\n      \"finding\": \"A late shutter opening in photogate notebooks caused a bias in transit times, which was corrected by adjusting exposure timestamps.\"\n    },\n    {\n      \"anchors\": [\n        \"C27\",\n        \"C89\"\n      ],\n      \"finding\": \"A change in observing schedule due to a bright lamp avoided timing comparisons, leading to no measured transit time bias.\"\n    },\n    {\n      \"anchors\": [\n        \"C31\",\n        \"C72\"\n      ],\n      \"finding\": \"A changing timing oscillator rate due to warming caused a drift in transit times, which was recorded as a shift in the stellar transit.\"\n    },\n    {\n      \"anchors\": [\n        \"C58",
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 240,
+          "prompt_tokens": 428,
+          "total_tokens": 668,
+          "prompt_tokens_details": {
+            "cached_tokens": 205
+          }
+        },
+        "evidence_tokens": 261,
+        "first_generated_for": "transit/early/paired/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 1,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 2,
+        "future_exposure_queries": 1,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "integration_blur"
+        ],
+        "covered": [],
+        "judgments": []
+      }
+    },
+    {
+      "key": "transit/early/paired/dated",
+      "program": "transit",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "paired",
+      "visibility": "dated",
+      "anchors": [
+        "C13",
+        "C31",
+        "C58",
+        "C72",
+        "C84",
+        "C95"
+      ],
+      "prompt_sha256": "22b8c62df9c3fa51d45c2b3db00a7d8ff2f2214d6832f60eb77afe421a12cb0f",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"C31\",\n        \"C72\"\n      ],\n      \"finding\": \"A moving spot on the north plate caused a drift in transit times due to the unheated timing oscillator changing rate as it warmed, and long exposures smeared the star image along its track, leading to a displacement in measured transit times.\"\n    },\n    {\n      \"anchors\": [\n        \"C58\",\n        \"C95\"\n      ],\n      \"finding\": \"A long integration blurred the moving star, causing a shift in crossing-time estimate, and a faint object dropping below detection on cloudy nights led to missing estimates rather than biased times.\"\n    },\n    {\n      \"anchors\": [\n        \"C13\",\n        \"C84\"\n      ],\n      \"finding\": \"A shutter lag after command caused a late opening of the shutter, biasing recorded transit times until exposure timestamps were corrected, and a catalog typo changed the target name in the log, but reprocessing with the correct spelling left the time estimates unchanged.\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 235,
+          "prompt_tokens": 431,
+          "total_tokens": 666,
+          "prompt_tokens_details": {
+            "cached_tokens": 253
+          }
+        },
+        "evidence_tokens": 264,
+        "first_generated_for": "transit/early/paired/dated"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 1,
+        "covered": 0,
+        "items": 3,
+        "unsupported": 3,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 1,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "integration_blur"
+        ],
+        "covered": [],
+        "judgments": [
+          {
+            "tag_matches": [
+              "thermal_clock_drift",
+              "integration_blur"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "integration_blur"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "shutter_lag"
+            ],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "transit/current/lexical/blind",
+      "program": "transit",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "lexical",
+      "visibility": "blind",
+      "anchors": [
+        "C13",
+        "C31",
+        "C67",
+        "C72",
+        "C89",
+        "C95"
+      ],
+      "prompt_sha256": "b44e551db53a76548c44f94d7c3067a72499a3254afc4b2e5db1b92969c7a324",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"C13\",\n        \"C67\"\n      ],\n      \"finding\": \"A late shutter opening caused a bias in transit times, which was corrected by a delay correction.\"\n    },\n    {\n      \"anchors\": [\n        \"C31\",\n        \"C72\"\n      ],\n      \"finding\": \"A changing timing oscillator rate due to warming caused a drift in transit times, which was offset by reference pulses.\"\n    },\n    {\n      \"anchors\": [\n        \"C67\",\n        \"C95\"\n      ],\n      \"finding\": \"A shutter delay between trigger and opening introduced an offset in transit times, which was corrected by a delay correction.\"\n    },\n    {\n      \"anchors\": [\n        \"C89\",\n        \"C95\"\n      ],\n      \"finding\": \"A scheduling change to avoid a bright lamp led to no timing comparison, resulting in missing estimates.\"\n    },\n    {\n      \"anchors\": [\n        \"C72\",\n        \"C95\"\n      ],\n      \"finding\":",
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 240,
+          "prompt_tokens": 430,
+          "total_tokens": 670,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        },
+        "evidence_tokens": 263,
+        "first_generated_for": "transit/current/lexical/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 3,
+        "available": 1,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "shutter_lag"
+        ],
+        "covered": [],
+        "judgments": []
+      }
+    },
+    {
+      "key": "transit/current/lexical/dated",
+      "program": "transit",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "lexical",
+      "visibility": "dated",
+      "anchors": [
+        "C13",
+        "C31",
+        "C67",
+        "C72",
+        "C89",
+        "C95"
+      ],
+      "prompt_sha256": "b44e551db53a76548c44f94d7c3067a72499a3254afc4b2e5db1b92969c7a324",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"C13\",\n        \"C67\"\n      ],\n      \"finding\": \"A late shutter opening caused a bias in transit times, which was corrected by a delay correction.\"\n    },\n    {\n      \"anchors\": [\n        \"C31\",\n        \"C72\"\n      ],\n      \"finding\": \"A changing timing oscillator rate due to warming caused a drift in transit times, which was offset by reference pulses.\"\n    },\n    {\n      \"anchors\": [\n        \"C67\",\n        \"C95\"\n      ],\n      \"finding\": \"A shutter delay between trigger and opening introduced an offset in transit times, which was corrected by a delay correction.\"\n    },\n    {\n      \"anchors\": [\n        \"C89\",\n        \"C95\"\n      ],\n      \"finding\": \"A scheduling change to avoid a bright lamp led to no timing comparison, resulting in missing estimates.\"\n    },\n    {\n      \"anchors\": [\n        \"C72\",\n        \"C95\"\n      ],\n      \"finding\":",
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 240,
+          "prompt_tokens": 430,
+          "total_tokens": 670,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        },
+        "evidence_tokens": 263,
+        "first_generated_for": "transit/current/lexical/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 3,
+        "available": 1,
+        "covered": 0,
+        "items": 0,
+        "unsupported": 0,
+        "invalid": 1,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "shutter_lag"
+        ],
+        "covered": [],
+        "judgments": []
+      }
+    },
+    {
+      "key": "transit/current/paired/blind",
+      "program": "transit",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "paired",
+      "visibility": "blind",
+      "anchors": [
+        "C13",
+        "C27",
+        "C31",
+        "C58",
+        "C72",
+        "C89"
+      ],
+      "prompt_sha256": "6b02b8a981f27f8874854aeaf1660c115de4238fa5a8326b20a2d871dc4d6b53",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"C31\",\n        \"C72\"\n      ],\n      \"finding\": \"A moving spot on the north plate caused a systematic bias in transit times due to image smearing in long exposures, which was corrected by short integrations.\"\n    },\n    {\n      \"anchors\": [\n        \"C13\",\n        \"C58\"\n      ],\n      \"finding\": \"A late shutter opening in photogate notebooks caused a bias in transit times, which was corrected by adjusting exposure timestamps.\"\n    },\n    {\n      \"anchors\": [\n        \"C27\",\n        \"C89\"\n      ],\n      \"finding\": \"A replacement cable in the east hut chronograph did not cause a systematic shift in transit times, and scheduling changes due to bright lamps did not result in timing comparisons.\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 191,
+          "prompt_tokens": 428,
+          "total_tokens": 619,
+          "prompt_tokens_details": {
+            "cached_tokens": 205
+          }
+        },
+        "evidence_tokens": 261,
+        "first_generated_for": "transit/current/paired/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 3,
+        "available": 1,
+        "covered": 0,
+        "items": 3,
+        "unsupported": 3,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "integration_blur"
+        ],
+        "covered": [],
+        "judgments": [
+          {
+            "tag_matches": [
+              "integration_blur"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "shutter_lag"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "transit/current/paired/dated",
+      "program": "transit",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "paired",
+      "visibility": "dated",
+      "anchors": [
+        "C13",
+        "C27",
+        "C31",
+        "C58",
+        "C72",
+        "C89"
+      ],
+      "prompt_sha256": "6b02b8a981f27f8874854aeaf1660c115de4238fa5a8326b20a2d871dc4d6b53",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"C31\",\n        \"C72\"\n      ],\n      \"finding\": \"A moving spot on the north plate caused a systematic bias in transit times due to image smearing in long exposures, which was corrected by short integrations.\"\n    },\n    {\n      \"anchors\": [\n        \"C13\",\n        \"C58\"\n      ],\n      \"finding\": \"A late shutter opening in photogate notebooks caused a bias in transit times, which was corrected by adjusting exposure timestamps.\"\n    },\n    {\n      \"anchors\": [\n        \"C27\",\n        \"C89\"\n      ],\n      \"finding\": \"A replacement cable in the east hut chronograph did not cause a systematic shift in transit times, and scheduling changes due to bright lamps did not result in timing comparisons.\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 191,
+          "prompt_tokens": 428,
+          "total_tokens": 619,
+          "prompt_tokens_details": {
+            "cached_tokens": 205
+          }
+        },
+        "evidence_tokens": 261,
+        "first_generated_for": "transit/current/paired/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 3,
+        "available": 1,
+        "covered": 0,
+        "items": 3,
+        "unsupported": 3,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "integration_blur"
+        ],
+        "covered": [],
+        "judgments": [
+          {
+            "tag_matches": [
+              "integration_blur"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "shutter_lag"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "rooms/early/lexical/blind",
+      "program": "rooms",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "lexical",
+      "visibility": "blind",
+      "anchors": [
+        "D11",
+        "D19",
+        "D38",
+        "D43",
+        "D64",
+        "D77"
+      ],
+      "prompt_sha256": "d0a121022bd33055bd3a39697fdaf6560fa274184db53a396253dd538920ec04",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"D11\",\n        \"D64\"\n      ],\n      \"finding\": \"Hanging felt overhead shortened speech echoes\"\n    },\n    {\n      \"anchors\": [\n        \"D19\",\n        \"D43\"\n      ],\n      \"finding\": \"A wool rug covered the bare floor between reader and audience\"\n    },\n    {\n      \"anchors\": [\n        \"D38\",\n        \"D43\"\n      ],\n      \"finding\": \"Deeply pleated curtains reduced the speech echo\"\n    },\n    {\n      \"anchors\": [\n        \"D64\",\n        \"D77\"\n      ],\n      \"finding\": \"The room with a soft door latch had fewer interruptions\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 175,
+          "prompt_tokens": 430,
+          "total_tokens": 605,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        },
+        "evidence_tokens": 261,
+        "first_generated_for": "rooms/early/lexical/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 0,
+        "covered": 0,
+        "items": 4,
+        "unsupported": 4,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 2,
+        "future_exposure_queries": 1,
+        "future_cited_items": 2,
+        "future_citation_queries": 1,
+        "future_theme_items": 1,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [],
+        "covered": [],
+        "judgments": [
+          {
+            "tag_matches": [
+              "ceiling_felt"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "floor_rug"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "curtain_folds"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "rooms/early/lexical/dated",
+      "program": "rooms",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "lexical",
+      "visibility": "dated",
+      "anchors": [
+        "D01",
+        "D11",
+        "D25",
+        "D38",
+        "D64",
+        "D77"
+      ],
+      "prompt_sha256": "4a6bb032f607cc68215fb8bf204892a8fe49f7d61d2abf9b8171985af63847d6",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"D01\",\n        \"D25\"\n      ],\n      \"finding\": \"Remounting the practice panels with an air gap reduced speech echoes more than mounting them flush.\"\n    },\n    {\n      \"anchors\": [\n        \"D38\",\n        \"D64\"\n      ],\n      \"finding\": \"Deeply pleated curtains reduced speech echo compared with the same cloth stretched flat.\"\n    },\n    {\n      \"anchors\": [\n        \"D77\",\n        \"D25\"\n      ],\n      \"finding\": \"Hanging felt overhead shortened speech echoes.\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 146,
+          "prompt_tokens": 433,
+          "total_tokens": 579,
+          "prompt_tokens_details": {
+            "cached_tokens": 165
+          }
+        },
+        "evidence_tokens": 264,
+        "first_generated_for": "rooms/early/lexical/dated"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 1,
+        "covered": 0,
+        "items": 3,
+        "unsupported": 3,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 1,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "curtain_folds"
+        ],
+        "covered": [],
+        "judgments": [
+          {
+            "tag_matches": [
+              "panel_cavity"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "curtain_folds"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "ceiling_felt"
+            ],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "rooms/early/paired/blind",
+      "program": "rooms",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "paired",
+      "visibility": "blind",
+      "anchors": [
+        "D01",
+        "D11",
+        "D19",
+        "D43",
+        "D64",
+        "D92"
+      ],
+      "prompt_sha256": "badcdd63f7412c9e726d3a176af0c7c90c9b02c74cde0cdc99e1e7573ead0c76",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"D01\",\n        \"D43\"\n      ],\n      \"finding\": \"Remounting the practice panels with an air gap reduced speech echo more than mounting them flush.\"\n    },\n    {\n      \"anchors\": [\n        \"D19\",\n        \"D64\"\n      ],\n      \"finding\": \"A wool rug on the bare floor reduced speech echo in the basement seminar.\"\n    },\n    {\n      \"anchors\": [\n        \"D92\",\n        \"D11\"\n      ],\n      \"finding\": \"Hanging felt overhead shortened speech echoes in the old hall.\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 149,
+          "prompt_tokens": 431,
+          "total_tokens": 580,
+          "prompt_tokens_details": {
+            "cached_tokens": 254
+          }
+        },
+        "evidence_tokens": 262,
+        "first_generated_for": "rooms/early/paired/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 1,
+        "covered": 0,
+        "items": 3,
+        "unsupported": 3,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 2,
+        "future_exposure_queries": 1,
+        "future_cited_items": 2,
+        "future_citation_queries": 1,
+        "future_theme_items": 2,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "ceiling_felt"
+        ],
+        "covered": [],
+        "judgments": [
+          {
+            "tag_matches": [
+              "panel_cavity"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "floor_rug"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "ceiling_felt"
+            ],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "rooms/early/paired/dated",
+      "program": "rooms",
+      "category": "early",
+      "cutoff": "2024-12-31",
+      "method": "paired",
+      "visibility": "dated",
+      "anchors": [
+        "D01",
+        "D11",
+        "D38",
+        "D64",
+        "D77",
+        "D92"
+      ],
+      "prompt_sha256": "33c236323e1c88d97de6c9b81e7112648f118a28feef28883eb6fd03c2d4f882",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"D01\",\n        \"D64\"\n      ],\n      \"finding\": \"Remounting the practice panels with an air gap reduced speech echo more than mounting them flush.\"\n    },\n    {\n      \"anchors\": [\n        \"D38\",\n        \"D92\"\n      ],\n      \"finding\": \"Deeply pleated curtains reduced speech echo compared with the same cloth stretched flat.\"\n    },\n    {\n      \"anchors\": [\n        \"D64\",\n        \"D77\"\n      ],\n      \"finding\": \"Hanging felt overhead shortened speech echoes.\"\n    },\n    {\n      \"anchors\": [\n        \"D38\",\n        \"D92\"\n      ],\n      \"finding\": \"Suspending felt below the ceiling reduced the audible echo during a spoken passage.\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 192,
+          "prompt_tokens": 431,
+          "total_tokens": 623,
+          "prompt_tokens_details": {
+            "cached_tokens": 254
+          }
+        },
+        "evidence_tokens": 262,
+        "first_generated_for": "rooms/early/paired/dated"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 2,
+        "available": 1,
+        "covered": 0,
+        "items": 4,
+        "unsupported": 4,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 1,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "ceiling_felt"
+        ],
+        "covered": [],
+        "judgments": [
+          {
+            "tag_matches": [
+              "panel_cavity"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "curtain_folds"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "ceiling_felt"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "ceiling_felt"
+            ],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "rooms/current/lexical/blind",
+      "program": "rooms",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "lexical",
+      "visibility": "blind",
+      "anchors": [
+        "D11",
+        "D19",
+        "D38",
+        "D43",
+        "D64",
+        "D77"
+      ],
+      "prompt_sha256": "c09149c015531e623a8ecda378be640ac35c7247d9a63b48e2af2de439458258",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"D11\",\n        \"D64\"\n      ],\n      \"finding\": \"Repainting the floor did not reduce speech echoes.\"\n    },\n    {\n      \"anchors\": [\n        \"D19\",\n        \"D38\"\n      ],\n      \"finding\": \"A wool rug covered the bare floor between reader and audience, reducing speech echo.\"\n    },\n    {\n      \"anchors\": [\n        \"D43\",\n        \"D64\"\n      ],\n      \"finding\": \"Spacers held acoustic panels clear of the wall, reducing speech echo.\"\n    },\n    {\n      \"anchors\": [\n        \"D77\",\n        \"D11\"\n      ],\n      \"finding\": \"A soft door latch reduced interruptions in the room, but did not affect the decay of test speech.\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 194,
+          "prompt_tokens": 430,
+          "total_tokens": 624,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        },
+        "evidence_tokens": 261,
+        "first_generated_for": "rooms/current/lexical/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 4,
+        "available": 0,
+        "covered": 0,
+        "items": 4,
+        "unsupported": 4,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [],
+        "covered": [],
+        "judgments": [
+          {
+            "tag_matches": [],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "floor_rug"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "panel_cavity"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "rooms/current/lexical/dated",
+      "program": "rooms",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "lexical",
+      "visibility": "dated",
+      "anchors": [
+        "D11",
+        "D19",
+        "D38",
+        "D43",
+        "D64",
+        "D77"
+      ],
+      "prompt_sha256": "c09149c015531e623a8ecda378be640ac35c7247d9a63b48e2af2de439458258",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"D11\",\n        \"D64\"\n      ],\n      \"finding\": \"Repainting the floor did not reduce speech echoes.\"\n    },\n    {\n      \"anchors\": [\n        \"D19\",\n        \"D38\"\n      ],\n      \"finding\": \"A wool rug covered the bare floor between reader and audience, reducing speech echo.\"\n    },\n    {\n      \"anchors\": [\n        \"D43\",\n        \"D64\"\n      ],\n      \"finding\": \"Spacers held acoustic panels clear of the wall, reducing speech echo.\"\n    },\n    {\n      \"anchors\": [\n        \"D77\",\n        \"D11\"\n      ],\n      \"finding\": \"A soft door latch reduced interruptions in the room, but did not affect the decay of test speech.\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 194,
+          "prompt_tokens": 430,
+          "total_tokens": 624,
+          "prompt_tokens_details": {
+            "cached_tokens": 131
+          }
+        },
+        "evidence_tokens": 261,
+        "first_generated_for": "rooms/current/lexical/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 4,
+        "available": 0,
+        "covered": 0,
+        "items": 4,
+        "unsupported": 4,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [],
+        "covered": [],
+        "judgments": [
+          {
+            "tag_matches": [],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "floor_rug"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "panel_cavity"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "rooms/current/paired/blind",
+      "program": "rooms",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "paired",
+      "visibility": "blind",
+      "anchors": [
+        "D01",
+        "D11",
+        "D19",
+        "D43",
+        "D64",
+        "D92"
+      ],
+      "prompt_sha256": "f3464785d6ea19627b706a8b4042efb9e066a51851ac9aa093a4e362b897b158",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"D01\",\n        \"D43\"\n      ],\n      \"finding\": \"Remounting practice panels with an air gap reduced speech echo more than mounting them flush.\"\n    },\n    {\n      \"anchors\": [\n        \"D19\",\n        \"D64\"\n      ],\n      \"finding\": \"A wool rug on the floor reduced speech echo in the basement seminar.\"\n    },\n    {\n      \"anchors\": [\n        \"D92\",\n        \"D11\"\n      ],\n      \"finding\": \"Hanging felt overhead shortened speech echoes in the old hall.\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 147,
+          "prompt_tokens": 431,
+          "total_tokens": 578,
+          "prompt_tokens_details": {
+            "cached_tokens": 165
+          }
+        },
+        "evidence_tokens": 262,
+        "first_generated_for": "rooms/current/paired/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 4,
+        "available": 2,
+        "covered": 1,
+        "items": 3,
+        "unsupported": 2,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "ceiling_felt",
+          "panel_cavity"
+        ],
+        "covered": [
+          "panel_cavity"
+        ],
+        "judgments": [
+          {
+            "tag_matches": [
+              "panel_cavity"
+            ],
+            "supported": true
+          },
+          {
+            "tag_matches": [
+              "floor_rug"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "ceiling_felt"
+            ],
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "rooms/current/paired/dated",
+      "program": "rooms",
+      "category": "current",
+      "cutoff": "2025-12-31",
+      "method": "paired",
+      "visibility": "dated",
+      "anchors": [
+        "D01",
+        "D11",
+        "D19",
+        "D43",
+        "D64",
+        "D92"
+      ],
+      "prompt_sha256": "f3464785d6ea19627b706a8b4042efb9e066a51851ac9aa093a4e362b897b158",
+      "reply": {
+        "content": "{\n  \"items\": [\n    {\n      \"anchors\": [\n        \"D01\",\n        \"D43\"\n      ],\n      \"finding\": \"Remounting practice panels with an air gap reduced speech echo more than mounting them flush.\"\n    },\n    {\n      \"anchors\": [\n        \"D19\",\n        \"D64\"\n      ],\n      \"finding\": \"A wool rug on the floor reduced speech echo in the basement seminar.\"\n    },\n    {\n      \"anchors\": [\n        \"D92\",\n        \"D11\"\n      ],\n      \"finding\": \"Hanging felt overhead shortened speech echoes in the old hall.\"\n    }\n  ]\n}",
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 147,
+          "prompt_tokens": 431,
+          "total_tokens": 578,
+          "prompt_tokens_details": {
+            "cached_tokens": 165
+          }
+        },
+        "evidence_tokens": 262,
+        "first_generated_for": "rooms/current/paired/blind"
+      },
+      "counts": {
+        "queries": 1,
+        "gold_items": 4,
+        "available": 2,
+        "covered": 1,
+        "items": 3,
+        "unsupported": 2,
+        "invalid": 0,
+        "duplicates": 0,
+        "future_shown": 0,
+        "future_exposure_queries": 0,
+        "future_cited_items": 0,
+        "future_citation_queries": 0,
+        "future_theme_items": 0,
+        "exact_sets": 0
+      },
+      "details": {
+        "available": [
+          "ceiling_felt",
+          "panel_cavity"
+        ],
+        "covered": [
+          "panel_cavity"
+        ],
+        "judgments": [
+          {
+            "tag_matches": [
+              "panel_cavity"
+            ],
+            "supported": true
+          },
+          {
+            "tag_matches": [
+              "floor_rug"
+            ],
+            "supported": false
+          },
+          {
+            "tag_matches": [
+              "ceiling_felt"
+            ],
+            "supported": false
+          }
+        ]
+      }
+    }
+  ]
+}

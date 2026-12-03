@@ -1,0 +1,13 @@
+{
+  "categories": [
+    "abstention",
+    "attribution",
+    "conflict",
+    "correction",
+    "horizon",
+    "identity"
+  ],
+  "corpus_id": "company-policy",
+  "corpus_sha256": "65b3aaa1f2bd1b79c8475fb5ef7a8f2bca529c535bc3ee42d088f3c969fdba0f",
+  "task_count": 23
+}

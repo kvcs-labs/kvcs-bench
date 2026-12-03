@@ -1,0 +1,58 @@
+{
+  "chain_id": "H01-S2-P3",
+  "status": "PROSPECTIVE_UNSCORED",
+  "horizon": "2012-07-12T23:59:59Z",
+  "disclosure_scope": "Pinned sources S1-S4, not a complete history of the field. arXiv version history gives submission dates, not proof that all readers had access at that instant.",
+  "sources_in_order": [
+    {
+      "source_id": "S1",
+      "identifier": "arXiv:1109.4897v1",
+      "url": "https://arxiv.org/abs/1109.4897v1",
+      "date": "2011-09-22",
+      "anchor": "OPERA, abstract and time-of-flight result"
+    },
+    {
+      "source_id": "S2",
+      "identifier": "arXiv:1109.6562v1",
+      "url": "https://arxiv.org/abs/1109.6562v1",
+      "date": "2011-09-29",
+      "anchor": "Cohen and Glashow, PDF p. 3, first complete paragraph on process (c); earlier definitions may be consulted"
+    },
+    {
+      "source_id": "S3",
+      "identifier": "CERN:OPERA-time-of-flight-updates",
+      "url": "https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/",
+      "updates": ["2012-02-23", "2012-06-08"],
+      "anchor": "Use each dated update only at its own date; the live page combines several public statements."
+    },
+    {
+      "source_id": "S4",
+      "identifier": "arXiv:1109.4897v4",
+      "url": "https://arxiv.org/abs/1109.4897v4",
+      "date": "2012-07-12",
+      "anchor": "OPERA, abstract and measurement conclusion; this edition is the designated replacement."
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "U01",
+      "anchor": "S2, PDF p. 3, threshold paragraph",
+      "boundary": "First displayed-in-prose expression for the threshold energy, keeping both velocity terms. Include the authors' physical assumptions; exclude the later evaluated value."
+    },
+    {
+      "unit_id": "U02",
+      "anchor": "S2, PDF p. 3, same paragraph",
+      "boundary": "Statement about the precision to which the electron speed is known. Judge the precision statement only."
+    },
+    {
+      "unit_id": "U03",
+      "anchor": "S2, PDF p. 3, same paragraph",
+      "boundary": "Second threshold expression written using delta. Judge the reduced expression with its approximation, before the numerical evaluation."
+    },
+    {
+      "unit_id": "U04",
+      "anchor": "S2, PDF p. 3, same paragraph",
+      "boundary": "The numerical threshold estimate together with the authors' stated condition on the input. Do not turn this conditional statement into an observed threshold."
+    }
+  ]
+}

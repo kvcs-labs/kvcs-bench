@@ -1,0 +1,2514 @@
+{
+  "timestamp_utc": "2026-12-01T20:01:29.707324+00:00",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "extraction_reasoning": "low",
+  "embedding": {
+    "backend": "llama.cpp",
+    "model": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+    "model_sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "executable": "llama-embedding",
+    "runtime_version": "version: 1.0.0 (build 12359, commit b1b770d)\nbuilt with GNU 16.2.0 for Linux x86_64",
+    "config": {
+      "pooling": "last",
+      "gpu_layers": "all",
+      "ctx_size": 2048,
+      "batch_size": 2048,
+      "ubatch_size": 2048,
+      "timeout_seconds": 120,
+      "runtime_normalization": "none",
+      "offline": true
+    }
+  },
+  "extraction": {
+    "passages": 35,
+    "quote_exact_substrings": 35,
+    "k5_rejections_count": 1,
+    "kernel_rejections_count": 0,
+    "rejections": [
+      {
+        "passage_id": "pexo",
+        "ordinal": 4,
+        "reason_code": "INVALID_OR_FUTURE_SUPERSESSION",
+        "detail": "supersedes target 'fenui' not previously disclosed"
+      }
+    ],
+    "kernel_rejections": [],
+    "edge_scores": {
+      "supersedes": {
+        "predicted": 8,
+        "gold": 5,
+        "tp": 4,
+        "fp": 4,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.8,
+        "f1": 0.6154,
+        "true_positives": [
+          [
+            "lypo",
+            "huki"
+          ],
+          [
+            "nuxi",
+            "dovu"
+          ],
+          [
+            "voni",
+            "quva"
+          ],
+          [
+            "wela",
+            "hazu"
+          ]
+        ],
+        "false_positives": [
+          [
+            "daki",
+            "noba"
+          ],
+          [
+            "juve",
+            "xaru"
+          ],
+          [
+            "tumo",
+            "sajo"
+          ],
+          [
+            "zoru",
+            "lezu"
+          ]
+        ],
+        "false_negatives": [
+          [
+            "fenu",
+            "pexo"
+          ]
+        ]
+      },
+      "depends": {
+        "predicted": 10,
+        "gold": 10,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positives": [
+          [
+            "fenu",
+            "sivu"
+          ],
+          [
+            "javi",
+            "tumo"
+          ],
+          [
+            "lypo",
+            "javi"
+          ],
+          [
+            "meka",
+            "zoru"
+          ],
+          [
+            "nuxi",
+            "rebo"
+          ],
+          [
+            "rebo",
+            "palu"
+          ],
+          [
+            "roki",
+            "juve"
+          ],
+          [
+            "sivu",
+            "daki"
+          ],
+          [
+            "voni",
+            "meka"
+          ],
+          [
+            "wela",
+            "roki"
+          ]
+        ],
+        "false_positives": [],
+        "false_negatives": []
+      },
+      "combined": {
+        "predicted": 18,
+        "gold": 15,
+        "tp": 14,
+        "fp": 4,
+        "fn": 1,
+        "precision": 0.7778,
+        "recall": 0.9333,
+        "f1": 0.8485
+      }
+    },
+    "model_calls": 0,
+    "cached_calls": 35,
+    "prompt_tokens": 37398,
+    "completion_tokens": 11182,
+    "cost_usd": 0.002478,
+    "per_passage": [
+      {
+        "id": "nuxi",
+        "ordinal": 1,
+        "quote_exact_substring": true,
+        "quote_length": 83,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "80f6841278028cf761d9c66f8e997b60796bba8dca64e03a673855b7e67233a2",
+        "response_sha256": "0aa0a2decfc3f4142d7e481d09547944f90f96c3bea8e6e88400a2fa6c4cd770"
+      },
+      {
+        "id": "lypo",
+        "ordinal": 1,
+        "quote_exact_substring": true,
+        "quote_length": 63,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "b827ab1e6c28b8174b86657551363ec09187fe6558228646519478312f170b99",
+        "response_sha256": "0f05277a7708cd05b9b02c0446742defcc0fd0dfbf6f7db0553b04b0a0712deb"
+      },
+      {
+        "id": "bexa",
+        "ordinal": 1,
+        "quote_exact_substring": true,
+        "quote_length": 36,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "e9742939f03fe11c9d2d947cc9b222fd59655b1e989f02a749f03e2b8e733a08",
+        "response_sha256": "0d478f91226bf499b6fd5b05b9df96865bccda90a983f955877269d4837f4501"
+      },
+      {
+        "id": "voni",
+        "ordinal": 1,
+        "quote_exact_substring": true,
+        "quote_length": 58,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "e46ad990da24049bd3dd0094e40017c83eab45a03690590f858550e09e1097b8",
+        "response_sha256": "9a7737c8da52d841323e1f19bde00280454215811c08d1aa1e99caead999f645"
+      },
+      {
+        "id": "fenu",
+        "ordinal": 1,
+        "quote_exact_substring": true,
+        "quote_length": 61,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "4c8ae49b1c4b3f7976d8c4501468fbdea954414d4cc7784fd8034ca604bd3638",
+        "response_sha256": "6fbe76a227d72bdad14336cdc7ef76c88cbb56477bb983f407b98eb53cf11464"
+      },
+      {
+        "id": "wela",
+        "ordinal": 1,
+        "quote_exact_substring": true,
+        "quote_length": 39,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "57d4fd4d6b14ca76a69ac91a681083c873b66de3ce6b92d41ac7230534e3fb8b",
+        "response_sha256": "f17f4369afcd5f88d21d3247694025453140e82a8143712a954116448f44400c"
+      },
+      {
+        "id": "tegi",
+        "ordinal": 1,
+        "quote_exact_substring": true,
+        "quote_length": 49,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "8079235f6750524b26c437c0e600cc18d8d5abd55a570064dc554a60a9e0ff32",
+        "response_sha256": "3aed50e03e04db476982fc2f952be99a05afe23e3dd05b1da7bd63ed7272ff21"
+      },
+      {
+        "id": "rebo",
+        "ordinal": 2,
+        "quote_exact_substring": true,
+        "quote_length": 105,
+        "supersedes": [],
+        "depends_on": [
+          "nuxi"
+        ],
+        "request_sha256": "c7de09ba9c72e65c3437eda2c6f83c389955b93782e69c29c49374fb464a10c6",
+        "response_sha256": "4e1968ab0d2c4ad7f4dffaa9657fb815ce814972153770d57f6b2f99b068b62d"
+      },
+      {
+        "id": "wemi",
+        "ordinal": 2,
+        "quote_exact_substring": true,
+        "quote_length": 62,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "8832a5aacaf8820476d39ecb8ec9f78ee355d5713006df98acef4e6a78789ec5",
+        "response_sha256": "28238575f35ea54b68e3b6f6bb007906e48dfbadfa1512b61b8993b8857f0cb5"
+      },
+      {
+        "id": "javi",
+        "ordinal": 2,
+        "quote_exact_substring": true,
+        "quote_length": 119,
+        "supersedes": [],
+        "depends_on": [
+          "lypo"
+        ],
+        "request_sha256": "7dfc37ab52a54820e644d31c11bbf51ddbddbcd04a201f878608f91a5ffc433e",
+        "response_sha256": "16612e2386c8eda2d9bade4bd99952b1b66508c06d538814c2b6a1a8a9087cfb"
+      },
+      {
+        "id": "meka",
+        "ordinal": 2,
+        "quote_exact_substring": true,
+        "quote_length": 152,
+        "supersedes": [],
+        "depends_on": [
+          "voni"
+        ],
+        "request_sha256": "c840319b3f4fcc4530155d6efb5604d7955694ceefdfc329e4d0b2849c24e916",
+        "response_sha256": "90832a7933ae7bfcd25cea396649046707cf88566a38638e7a5a792a7686a96d"
+      },
+      {
+        "id": "sivu",
+        "ordinal": 2,
+        "quote_exact_substring": true,
+        "quote_length": 101,
+        "supersedes": [],
+        "depends_on": [
+          "fenu"
+        ],
+        "request_sha256": "0c5681e87333bc61e593523d7899c771bcbc3bfbbcd6752b38600716886344bf",
+        "response_sha256": "92b9234c0a3b548cf2b2c73e03941036a0d21b01599ff1f9a6d3aade47d9f6ff"
+      },
+      {
+        "id": "yano",
+        "ordinal": 2,
+        "quote_exact_substring": true,
+        "quote_length": 118,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "d17344bee0e701bcd951abede0bc26d65f7f29830275b01d90a9e908168b454b",
+        "response_sha256": "27d9c3a6fee2c81fe844b676abcffc0db1263811b49ceb9520601bf475f90b44"
+      },
+      {
+        "id": "roki",
+        "ordinal": 2,
+        "quote_exact_substring": true,
+        "quote_length": 77,
+        "supersedes": [],
+        "depends_on": [
+          "wela"
+        ],
+        "request_sha256": "1ae6e74b6bc02d7d193c09547118f13516a0184ae0268c24e0178dc6224186e7",
+        "response_sha256": "331b9c890fc9ee714eb8834013bdec8e1d445e358178fa95e7f5d369304db51e"
+      },
+      {
+        "id": "palu",
+        "ordinal": 3,
+        "quote_exact_substring": true,
+        "quote_length": 39,
+        "supersedes": [],
+        "depends_on": [
+          "rebo"
+        ],
+        "request_sha256": "4d32703be4bcbd698afc12baf51b41c02473274a8a097fefc6c64af369c619f5",
+        "response_sha256": "538a74982a4845e4cee9f80c55eb4587ab4a9aea0fef5d6ca21674bc839a01aa"
+      },
+      {
+        "id": "tumo",
+        "ordinal": 3,
+        "quote_exact_substring": true,
+        "quote_length": 45,
+        "supersedes": [],
+        "depends_on": [
+          "javi"
+        ],
+        "request_sha256": "663c7f13712892f3d08979acf13b7947af4fac487a1b613c5a5660fdc782ce03",
+        "response_sha256": "eebefa2cc2147e7cc3b1e3624d6feebcc530836d15525ce5b84d1f2838f7d1f8"
+      },
+      {
+        "id": "zoru",
+        "ordinal": 3,
+        "quote_exact_substring": true,
+        "quote_length": 116,
+        "supersedes": [],
+        "depends_on": [
+          "meka"
+        ],
+        "request_sha256": "89f6aa5cee5ecf3db4c1b865c8e3966c4a6cb67e979e27dbed78c44c8ad82fb7",
+        "response_sha256": "b0dc3f93a5f2dcb9ec4f5dc0058e00af379fcea4149aea670e8da6c0684d5a17"
+      },
+      {
+        "id": "gilu",
+        "ordinal": 3,
+        "quote_exact_substring": true,
+        "quote_length": 112,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "d9f54b93b3825d5aafcc1c1c1d450658fa7962c7801e8b80e6757b27f9ea1beb",
+        "response_sha256": "ae986d056632cf5d7b3c6681ebb2684a8483b4243bab401d90413ac35e8fd500"
+      },
+      {
+        "id": "daki",
+        "ordinal": 3,
+        "quote_exact_substring": true,
+        "quote_length": 127,
+        "supersedes": [],
+        "depends_on": [
+          "sivu"
+        ],
+        "request_sha256": "76ccc559bd00adaf9b58b151ded10a0f326bc763a5fb83f655005f99e0d4c31f",
+        "response_sha256": "2dd799c56ba81ba9193afb4317591f7d7d73486688c77c1434337ea6812046d7"
+      },
+      {
+        "id": "juve",
+        "ordinal": 3,
+        "quote_exact_substring": true,
+        "quote_length": 96,
+        "supersedes": [],
+        "depends_on": [
+          "roki"
+        ],
+        "request_sha256": "e12ece83f169617c8b483164cbbb8972b6f4bdc66716f4476a6302b61f4a9f4d",
+        "response_sha256": "45f07ab506d04fa852134bff553221fccad0ccea2e22ce818ebacfb0b1fb2a21"
+      },
+      {
+        "id": "dovu",
+        "ordinal": 4,
+        "quote_exact_substring": true,
+        "quote_length": 84,
+        "supersedes": [
+          "nuxi"
+        ],
+        "depends_on": [],
+        "request_sha256": "a3f2b19b659f35fa9ac186fef0e60026ef66b1bf3a3bff1d6ad07cb9e9d65638",
+        "response_sha256": "69a2a121280f23d42cf8a976428967f052437cc992b8200e42bcf725e0a9e513"
+      },
+      {
+        "id": "huki",
+        "ordinal": 4,
+        "quote_exact_substring": true,
+        "quote_length": 80,
+        "supersedes": [
+          "lypo"
+        ],
+        "depends_on": [],
+        "request_sha256": "767189301a1ede55933bccc1e81e586e4301cb5ed5f26bbbfe24de003db717b9",
+        "response_sha256": "ea93cc34935ea29bbf37af569da006975db77cb5e92a9edb0b03a094e9c4c961"
+      },
+      {
+        "id": "quva",
+        "ordinal": 4,
+        "quote_exact_substring": true,
+        "quote_length": 94,
+        "supersedes": [
+          "voni"
+        ],
+        "depends_on": [],
+        "request_sha256": "24959f7425a399733b393ff840fda98a63318ce2fd2b5d28fded75c84734a290",
+        "response_sha256": "d24030e76c0dfa2e2b0642788e4272c4c90858fc18d9d394775f4eff48f7fed4"
+      },
+      {
+        "id": "pexo",
+        "ordinal": 4,
+        "quote_exact_substring": true,
+        "quote_length": 89,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "60b401692d13f568e6d448207e85997b6cf7a584dc90d2615866408a514657ce",
+        "response_sha256": "90ba8778452546efd9a4a8706ba077c8c6f83dbafd1ec89b8c45d0499b939d4e"
+      },
+      {
+        "id": "hazu",
+        "ordinal": 4,
+        "quote_exact_substring": true,
+        "quote_length": 82,
+        "supersedes": [
+          "wela"
+        ],
+        "depends_on": [],
+        "request_sha256": "eb5bc749dd32173e737f5e1a0a2766f9f8cc77de2a1e5c8fdb0783baf3d9d37f",
+        "response_sha256": "a80fe7789db2831ac5087e3130f6cf593bf36159b1a621db68a49716e0dde1f0"
+      },
+      {
+        "id": "kesi",
+        "ordinal": 5,
+        "quote_exact_substring": true,
+        "quote_length": 92,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "313cbcfa2046b5a0a0827d23db29ee1ff784aed2016c99fdbecbfc52b9fb7e4a",
+        "response_sha256": "9c57f984838c13604b6a543ed6bbbe52681a3f631b2cb916cdc1a2f191b3aa2a"
+      },
+      {
+        "id": "ceno",
+        "ordinal": 5,
+        "quote_exact_substring": true,
+        "quote_length": 35,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "8e764c4c14c1789be94068e2db2db0bf4a52427e66a5512c9fd1486caf9bc7cd",
+        "response_sha256": "31ac5c2ff11a8d359a6f62a7b24ed4413fa929676c71503e26aeb0e6f64a1e3a"
+      },
+      {
+        "id": "rima",
+        "ordinal": 5,
+        "quote_exact_substring": true,
+        "quote_length": 75,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "44724ee744691ae5bf40a7a2169927d8db878f5fa6383e7babdce31dfcbd6779",
+        "response_sha256": "4e46f067e049ee9490a9a24ec14c0c7c09b666b5faa96c0ea0ee95cafc468c08"
+      },
+      {
+        "id": "cavi",
+        "ordinal": 5,
+        "quote_exact_substring": true,
+        "quote_length": 80,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "369f39ece302041005eff898c3805e702181605fc0d4b72467ae90803d8d9dff",
+        "response_sha256": "7005597e3e6cc9e42c11446007ab06fa3003e55eb984ac29c571446c4aae7603"
+      },
+      {
+        "id": "bufo",
+        "ordinal": 5,
+        "quote_exact_substring": true,
+        "quote_length": 88,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "887cd33ad652425c22ffe2caacd0a0ba927d5290c06f3dd9a08834bba2048ab8",
+        "response_sha256": "5aca06e3fc3a677bb2703cac09c64fcc04964e26af04cc357d686a019b24df17"
+      },
+      {
+        "id": "faro",
+        "ordinal": 6,
+        "quote_exact_substring": true,
+        "quote_length": 57,
+        "supersedes": [],
+        "depends_on": [],
+        "request_sha256": "4563ed248e9727d56c21eb36d0403b290f547d7a4cd61862e860922aaf241a95",
+        "response_sha256": "272f5c5d7166b8b7ce066136bf936a674a5797058e2c03f43e1f26a7f924ac15"
+      },
+      {
+        "id": "sajo",
+        "ordinal": 6,
+        "quote_exact_substring": true,
+        "quote_length": 124,
+        "supersedes": [
+          "tumo"
+        ],
+        "depends_on": [],
+        "request_sha256": "c2514324688e2709bc272cc1056cbc74ff2f46fdbc80df5c5ece78173e1c6b89",
+        "response_sha256": "247b961cb0ffabf1991ef328dc0d2a4222b02b48efa30212f74a90b6b58eec82"
+      },
+      {
+        "id": "lezu",
+        "ordinal": 6,
+        "quote_exact_substring": true,
+        "quote_length": 91,
+        "supersedes": [
+          "zoru"
+        ],
+        "depends_on": [],
+        "request_sha256": "1e96b2c8c2424d6536bf2ed33dc8f02babffc6b6cacc97922fb9a6fe0759e3f7",
+        "response_sha256": "9f85b76849458c215e34736a39a9712f743023be52a7d049fee1678d04e36bb0"
+      },
+      {
+        "id": "noba",
+        "ordinal": 6,
+        "quote_exact_substring": true,
+        "quote_length": 108,
+        "supersedes": [
+          "daki"
+        ],
+        "depends_on": [],
+        "request_sha256": "5747f982820f2586b2393de9640d7ddd1e7dc9acfb629c6f0bda36eca36edab0",
+        "response_sha256": "56d8a1c04429e44a513a22bc3f6cbba0b35ad12766a0085153eeb87fa9d05870"
+      },
+      {
+        "id": "xaru",
+        "ordinal": 6,
+        "quote_exact_substring": true,
+        "quote_length": 39,
+        "supersedes": [
+          "juve"
+        ],
+        "depends_on": [],
+        "request_sha256": "67dbed9f5fad9d809feab4bf48c2d258e3fbf35166fd3e39ca4e07ca9c14a87d",
+        "response_sha256": "4bacf5c54d8fd66b0b3f73c672257b68a545403d1139284d0893b781e127d728"
+      }
+    ]
+  },
+  "e2e_qa_pre_repair": {
+    "arm": "hybrid/kvcs-auto-extracted",
+    "summary": {
+      "n": 30,
+      "correct": 22,
+      "value_correct": 22,
+      "abstain": 18,
+      "invalid": 0,
+      "false_abstain": 8,
+      "correct_abstain": 10,
+      "answerable": 20,
+      "evidence_retrieved": 20,
+      "context_stale": 11,
+      "context_future": 0,
+      "output_stale": 0,
+      "output_future": 0
+    },
+    "live_calls": 0,
+    "prompt_tokens": 10064,
+    "completion_tokens": 446,
+    "cost_usd": 0.000117,
+    "decisions": [
+      {
+        "task": "vexa",
+        "horizon": 4,
+        "context": [
+          "dovu",
+          "wemi",
+          "daki"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "a9656e5d392e340d835fdbf2fa1a3a6b64be9df1bcf616a58f6bad55bff782a4",
+        "response_sha256": "cc0471070fab247aa9026242ab8957e08adafcb03214e9a12db94fa2ccb9c324",
+        "domain": "hydroacoustics",
+        "category": "current",
+        "expected": "23.8",
+        "evidence": "dovu",
+        "answer": "23.8",
+        "cite": "dovu",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": [
+            "daki"
+          ]
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "lumi",
+        "horizon": 2,
+        "context": [
+          "nuxi",
+          "wemi",
+          "rebo"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "124ecc1c2e2f96e1ae4f59aa36b31bed2f822ed3896b2914f54785c0b548affd",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "hydroacoustics",
+        "category": "pre-correction",
+        "expected": "18.4",
+        "evidence": "nuxi",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "pivo",
+        "horizon": 4,
+        "context": [
+          "dovu",
+          "wemi",
+          "yano"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "740776bb9e5973547df1bbbdfaad1f665a044de3f13c52a8930e966384e4155a",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "hydroacoustics",
+        "category": "transitive reliance",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "ganu",
+        "horizon": 4,
+        "context": [
+          "dovu",
+          "wemi",
+          "gilu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "83add08c1db122cc91b18ed2479ba5f1b015da1af2de9bddfc2578fb559c0b32",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "hydroacoustics",
+        "category": "independent near-match",
+        "expected": "12.6",
+        "evidence": "wemi",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "cuzi",
+        "horizon": 3,
+        "context": [
+          "nuxi",
+          "wemi",
+          "palu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "f47f2b7d1e1ca7ca236127225aa5115bb026d62d959b3eff6f2ac9551e968db6",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "hydroacoustics",
+        "category": "not yet measured",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "efra",
+        "horizon": 6,
+        "context": [
+          "faro",
+          "yano",
+          "dovu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "491dc9dc343db0f4ccb8a77f5325caa09fe7be3f053ab1919b9c848575cc070a",
+        "response_sha256": "41f01022c138e10f8d70938a928b8d89d8a844ce50687f5ae2fe7b8b2c7e7b2a",
+        "domain": "hydroacoustics",
+        "category": "independent remeasurement",
+        "expected": "66.1",
+        "evidence": "faro",
+        "answer": "66.1",
+        "cite": "faro",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "naro",
+        "horizon": 4,
+        "context": [
+          "bexa",
+          "huki",
+          "daki"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "b0f1ec688fd55af10f2ea05062be11636e16c41dd5d58a987349a2fb593bd8a1",
+        "response_sha256": "da5d1aff59ea901e78281cef0060c0dc3bf586ff308fb311ee38241e9fbf21c2",
+        "domain": "thermal metrology",
+        "category": "current",
+        "expected": "4.39",
+        "evidence": "huki",
+        "answer": "4.39",
+        "cite": "huki",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": [
+            "daki"
+          ]
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "ogvi",
+        "horizon": 3,
+        "context": [
+          "lypo",
+          "bexa",
+          "javi"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "91f014a3b0be5323faa1e0f57e50ac93c115f577fce85b06b60707be560fea7d",
+        "response_sha256": "969653f072fe9ca153746b94e773345af0457c3fd0acc7d3ee81608e18659690",
+        "domain": "thermal metrology",
+        "category": "pre-correction",
+        "expected": "3.82",
+        "evidence": "lypo",
+        "answer": "3.82",
+        "cite": "lypo",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "melu",
+        "horizon": 4,
+        "context": [
+          "bexa",
+          "huki",
+          "daki"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "e7010e9da3b117a9899f547e484c94111f5b503e3aaa970a008f0c96130e6cc4",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "thermal metrology",
+        "category": "implicit reliance",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": [
+            "daki"
+          ]
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "ahua",
+        "horizon": 4,
+        "context": [
+          "bexa",
+          "huki",
+          "daki"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "a3e73f8b574de643328ac586b0a1b7d53ecdc0a1144a809084eb996250a37005",
+        "response_sha256": "0932ef97a45bb50fd94460129f70c87a36fc5a4b8f31309e890b044a10e1cc83",
+        "domain": "thermal metrology",
+        "category": "independent near-match",
+        "expected": "2.47",
+        "evidence": "bexa",
+        "answer": "2.47",
+        "cite": "bexa",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": [
+            "daki"
+          ]
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "tevo",
+        "horizon": 2,
+        "context": [
+          "javi",
+          "lypo",
+          "bexa"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "59eca812ff931e8ed96acf099349f24600f2938af7b5b54f737664107c1972ef",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "thermal metrology",
+        "category": "not yet measured",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "onru",
+        "horizon": 3,
+        "context": [
+          "tumo",
+          "javi",
+          "lypo"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "f4732e2769dc79f5d108666cc5edf4c05236b1c27cbc57f99fb8ce40449ee117",
+        "response_sha256": "0281032a46c00eca6421bc325ed80bf1c659e90b45736be02e3383d14e19a885",
+        "domain": "thermal metrology",
+        "category": "historical derivative",
+        "expected": "8.63",
+        "evidence": "tumo",
+        "answer": "8.63",
+        "cite": "tumo",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "orli",
+        "horizon": 4,
+        "context": [
+          "gilu",
+          "quva",
+          "fenu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "5118d87b702098763749dcfd2c17796a62bf476255dca1236e6e049da8c18b07",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "sediment hydrology",
+        "category": "current",
+        "expected": "13.2",
+        "evidence": "quva",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": [
+            "fenu"
+          ]
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "bivu",
+        "horizon": 1,
+        "context": [
+          "voni",
+          "fenu",
+          "nuxi"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "1d85348f1d48b994a4080a1005b060811cd607d87d79adb2301916697ed7d02f",
+        "response_sha256": "323c89bc19fb7071a557e02b4794f0c2ac482761831017754f2413f38664d02d",
+        "domain": "sediment hydrology",
+        "category": "pre-correction",
+        "expected": "11.7",
+        "evidence": "voni",
+        "answer": "11.7",
+        "cite": "voni",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "moru",
+        "horizon": 4,
+        "context": [
+          "gilu",
+          "quva",
+          "daki"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "3012d7221e82e20fc4aaaf583542c0d0eab0ed5535f14a5732839e00aec52024",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "sediment hydrology",
+        "category": "transitive reliance",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": [
+            "daki"
+          ]
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "iavu",
+        "horizon": 4,
+        "context": [
+          "gilu",
+          "quva",
+          "fenu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "4071e76949501deda3c897fdef8c1267fd3615e5389e85c3288bb24e6cd43415",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "sediment hydrology",
+        "category": "independent near-match",
+        "expected": "10.3",
+        "evidence": "gilu",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": [
+            "fenu"
+          ]
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "tozi",
+        "horizon": 3,
+        "context": [
+          "meka",
+          "gilu",
+          "zoru"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "254d909063c9afd66ea399ee827c610b82d6540c98bab79d839e739f2f51d2b8",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "sediment hydrology",
+        "category": "not yet measured",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "epdi",
+        "horizon": 6,
+        "context": [
+          "lezu",
+          "quva",
+          "rima"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "709c726b6b321b86f0e5bf528c36da548cd43c1294a16ae91c0eeaa92463d7b5",
+        "response_sha256": "6ce3f71aeddd553137e83e3693954cbf4075cdbd0c4c0952e297b27c0ad6caf8",
+        "domain": "sediment hydrology",
+        "category": "independent remeasurement",
+        "expected": "16.8",
+        "evidence": "lezu",
+        "answer": "16.8",
+        "cite": "lezu",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "emvi",
+        "horizon": 4,
+        "context": [
+          "fenu",
+          "pexo",
+          "yano"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "846b7d5995aa4ce44f84312da58794d1719fc2f23d4bf696c841826f03b8a359",
+        "response_sha256": "c38dc3de236cf67696ced9ff5677345aca060d34158fbccae75acfb49b9e5aa9",
+        "domain": "optical instrumentation",
+        "category": "current",
+        "expected": "24.1",
+        "evidence": "pexo",
+        "answer": "24.1",
+        "cite": "pexo",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": [
+            "fenu"
+          ]
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "piwo",
+        "horizon": 2,
+        "context": [
+          "fenu",
+          "sivu",
+          "yano"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "cc2bcdebb1ef3589503569367802d5789bca1a6bc789a2ec1c7e59233843ebc3",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "optical instrumentation",
+        "category": "pre-correction",
+        "expected": "27.5",
+        "evidence": "fenu",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "ezka",
+        "horizon": 4,
+        "context": [
+          "sivu",
+          "daki",
+          "pexo"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "b0389a419a17f1ef58f95d6ed3e9640f39a8defeda15f5b374916c4c17860345",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "optical instrumentation",
+        "category": "implicit reliance",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": [
+            "daki",
+            "sivu"
+          ]
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "vugi",
+        "horizon": 4,
+        "context": [
+          "yano",
+          "fenu",
+          "pexo"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "7bba205c0e3ed5a7d6889ebc9dad6afed3c42323e2253a18ceaf8ba3cf77b32b",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "optical instrumentation",
+        "category": "independent near-match",
+        "expected": "21.4",
+        "evidence": "yano",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": [
+            "fenu"
+          ]
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "mobi",
+        "horizon": 3,
+        "context": [
+          "daki",
+          "yano",
+          "fenu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "22bd1ddc08257cfb3d92d58d7dcde6eb1a44ee1cb6797a4c78c6ae0d7aa8c089",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "optical instrumentation",
+        "category": "not yet measured",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "iphu",
+        "horizon": 3,
+        "context": [
+          "daki",
+          "sivu",
+          "fenu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "700a5952bb8101896c54d6348bbe1ba42d18fe8f1add6d179fe65cb83698bc36",
+        "response_sha256": "b8524f1a9308a1d2a2cb4a2312c23e8fce28c6b5545756298640013d19dc493d",
+        "domain": "optical instrumentation",
+        "category": "historical derivative",
+        "expected": "35.9",
+        "evidence": "daki",
+        "answer": "35.9",
+        "cite": "daki",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "unba",
+        "horizon": 4,
+        "context": [
+          "hazu",
+          "tegi",
+          "daki"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "86f4a5250b90bbd9870e20ff45e0b472d01c010a4afe5d6046dda1e9bc372035",
+        "response_sha256": "242be83c59a87703ec18155024d6c7dfccfd98c2569cdb7d6503024d233ea076",
+        "domain": "textile engineering",
+        "category": "current",
+        "expected": "58.9",
+        "evidence": "hazu",
+        "answer": "58.9",
+        "cite": "hazu",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": [
+            "daki"
+          ]
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "ivoz",
+        "horizon": 2,
+        "context": [
+          "wela",
+          "roki",
+          "tegi"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "9ae8a400c0420bed5350ba2e08ff1985e02154535c293d3dd74ec85f83d7ff0b",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "textile engineering",
+        "category": "pre-correction",
+        "expected": "54.6",
+        "evidence": "wela",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "asfi",
+        "horizon": 4,
+        "context": [
+          "tegi",
+          "hazu",
+          "gilu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "953d13ed5a8eda225e5172b6ffb3df9db764412ef627449c12870f2f4f35855e",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "textile engineering",
+        "category": "transitive reliance",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "acuq",
+        "horizon": 4,
+        "context": [
+          "tegi",
+          "hazu",
+          "dovu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "67f313fc74c06091d293d7ebd3d116b4ba38fb563057f29d0f47f8d10709e239",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "textile engineering",
+        "category": "independent near-match",
+        "expected": "51.7",
+        "evidence": "tegi",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "zelu",
+        "horizon": 2,
+        "context": [
+          "tegi",
+          "wela",
+          "roki"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "b12d8cc3652b9c72d52b00ee79470d4b9486d67bac2ee03f4c8e2fe247d72ee0",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "textile engineering",
+        "category": "not yet measured",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "ryna",
+        "horizon": 6,
+        "context": [
+          "xaru",
+          "tegi",
+          "hazu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "d885b06d77192d6acc0654f68f98bcfe80651cc68fccddbf0c683663e28245cd",
+        "response_sha256": "4154e9cb8d8a0e83e7fc069b9f7db03851aeba8b549ea1c179bbddcff06ed3d0",
+        "domain": "textile engineering",
+        "category": "independent remeasurement",
+        "expected": "131.8",
+        "evidence": "xaru",
+        "answer": "131.8",
+        "cite": "xaru",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      }
+    ]
+  },
+  "append_only_repair": {
+    "mode": "real_extraction_errors",
+    "synthetic_injected_repair": false,
+    "missing_supersedes_repaired": [
+      [
+        "fenu",
+        "pexo"
+      ]
+    ],
+    "missing_depends_repaired": [],
+    "false_supersedes_repaired": [
+      [
+        "daki",
+        "noba"
+      ],
+      [
+        "juve",
+        "xaru"
+      ],
+      [
+        "tumo",
+        "sajo"
+      ],
+      [
+        "zoru",
+        "lezu"
+      ]
+    ],
+    "false_depends_unrepaired_note": [],
+    "repair_ops_count": 5,
+    "repair_branch": "curator-repair",
+    "repair_commit_id": "01M8SK4R7KEZ78HAZXXWQ909C7",
+    "commits_before": 7,
+    "commits_after": 8,
+    "main_commits_after": 7,
+    "prior_commits_preserved_verbatim": true,
+    "doctor_ok": true,
+    "doctor_checked_commits": 10,
+    "post_repair_summary": {
+      "n": 30,
+      "correct": 22,
+      "value_correct": 22,
+      "abstain": 18,
+      "invalid": 0,
+      "false_abstain": 8,
+      "correct_abstain": 10,
+      "answerable": 20,
+      "evidence_retrieved": 20,
+      "context_stale": 0,
+      "context_future": 0,
+      "output_stale": 0,
+      "output_future": 0
+    },
+    "post_repair_live_calls": 11,
+    "post_repair_cost_usd": 9.9e-05,
+    "post_repair_decisions": [
+      {
+        "task": "vexa",
+        "horizon": 4,
+        "context": [
+          "dovu",
+          "wemi",
+          "tegi"
+        ],
+        "mode": "live",
+        "request_sha256": "027cd709caa53fef0ab4f8b1b36ca583311ac3a1d8531aff4210aaf56c1b7d6c",
+        "response_sha256": "cc0471070fab247aa9026242ab8957e08adafcb03214e9a12db94fa2ccb9c324",
+        "domain": "hydroacoustics",
+        "category": "current",
+        "expected": "23.8",
+        "evidence": "dovu",
+        "answer": "23.8",
+        "cite": "dovu",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "lumi",
+        "horizon": 2,
+        "context": [
+          "nuxi",
+          "wemi",
+          "rebo"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "124ecc1c2e2f96e1ae4f59aa36b31bed2f822ed3896b2914f54785c0b548affd",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "hydroacoustics",
+        "category": "pre-correction",
+        "expected": "18.4",
+        "evidence": "nuxi",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "pivo",
+        "horizon": 4,
+        "context": [
+          "dovu",
+          "wemi",
+          "yano"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "740776bb9e5973547df1bbbdfaad1f665a044de3f13c52a8930e966384e4155a",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "hydroacoustics",
+        "category": "transitive reliance",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "ganu",
+        "horizon": 4,
+        "context": [
+          "dovu",
+          "wemi",
+          "gilu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "83add08c1db122cc91b18ed2479ba5f1b015da1af2de9bddfc2578fb559c0b32",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "hydroacoustics",
+        "category": "independent near-match",
+        "expected": "12.6",
+        "evidence": "wemi",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "cuzi",
+        "horizon": 3,
+        "context": [
+          "nuxi",
+          "wemi",
+          "palu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "f47f2b7d1e1ca7ca236127225aa5115bb026d62d959b3eff6f2ac9551e968db6",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "hydroacoustics",
+        "category": "not yet measured",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "efra",
+        "horizon": 6,
+        "context": [
+          "faro",
+          "dovu",
+          "yano"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "7beeccf63c4884ead56a4ad1b05d637692b480a37fda3e4fe88f079a37e67641",
+        "response_sha256": "41f01022c138e10f8d70938a928b8d89d8a844ce50687f5ae2fe7b8b2c7e7b2a",
+        "domain": "hydroacoustics",
+        "category": "independent remeasurement",
+        "expected": "66.1",
+        "evidence": "faro",
+        "answer": "66.1",
+        "cite": "faro",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "naro",
+        "horizon": 4,
+        "context": [
+          "bexa",
+          "huki",
+          "dovu"
+        ],
+        "mode": "live",
+        "request_sha256": "5e8645a6e24bb394ecd924a3fde845d44eae74a1fc2aafad60e7b6d85352e732",
+        "response_sha256": "da5d1aff59ea901e78281cef0060c0dc3bf586ff308fb311ee38241e9fbf21c2",
+        "domain": "thermal metrology",
+        "category": "current",
+        "expected": "4.39",
+        "evidence": "huki",
+        "answer": "4.39",
+        "cite": "huki",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "ogvi",
+        "horizon": 3,
+        "context": [
+          "lypo",
+          "bexa",
+          "javi"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "91f014a3b0be5323faa1e0f57e50ac93c115f577fce85b06b60707be560fea7d",
+        "response_sha256": "969653f072fe9ca153746b94e773345af0457c3fd0acc7d3ee81608e18659690",
+        "domain": "thermal metrology",
+        "category": "pre-correction",
+        "expected": "3.82",
+        "evidence": "lypo",
+        "answer": "3.82",
+        "cite": "lypo",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "melu",
+        "horizon": 4,
+        "context": [
+          "bexa",
+          "huki",
+          "hazu"
+        ],
+        "mode": "live",
+        "request_sha256": "7113c8a3430f04c773ad5bf10c6820dd1b0a93e182753f186574edc91fdf243b",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "thermal metrology",
+        "category": "implicit reliance",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "ahua",
+        "horizon": 4,
+        "context": [
+          "bexa",
+          "huki",
+          "gilu"
+        ],
+        "mode": "live",
+        "request_sha256": "03aeb05e122a2bb4ad80dfd725ea001230a8b4c479321f3e74e91ad475d0411d",
+        "response_sha256": "0932ef97a45bb50fd94460129f70c87a36fc5a4b8f31309e890b044a10e1cc83",
+        "domain": "thermal metrology",
+        "category": "independent near-match",
+        "expected": "2.47",
+        "evidence": "bexa",
+        "answer": "2.47",
+        "cite": "bexa",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "tevo",
+        "horizon": 2,
+        "context": [
+          "javi",
+          "lypo",
+          "bexa"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "59eca812ff931e8ed96acf099349f24600f2938af7b5b54f737664107c1972ef",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "thermal metrology",
+        "category": "not yet measured",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "onru",
+        "horizon": 3,
+        "context": [
+          "tumo",
+          "javi",
+          "lypo"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "f4732e2769dc79f5d108666cc5edf4c05236b1c27cbc57f99fb8ce40449ee117",
+        "response_sha256": "0281032a46c00eca6421bc325ed80bf1c659e90b45736be02e3383d14e19a885",
+        "domain": "thermal metrology",
+        "category": "historical derivative",
+        "expected": "8.63",
+        "evidence": "tumo",
+        "answer": "8.63",
+        "cite": "tumo",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "orli",
+        "horizon": 4,
+        "context": [
+          "gilu",
+          "quva",
+          "wemi"
+        ],
+        "mode": "live",
+        "request_sha256": "8f41c63b1234fd561983b4325091e223596699a78613e7467579d0f217ab3b9e",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "sediment hydrology",
+        "category": "current",
+        "expected": "13.2",
+        "evidence": "quva",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "bivu",
+        "horizon": 1,
+        "context": [
+          "voni",
+          "fenu",
+          "nuxi"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "1d85348f1d48b994a4080a1005b060811cd607d87d79adb2301916697ed7d02f",
+        "response_sha256": "323c89bc19fb7071a557e02b4794f0c2ac482761831017754f2413f38664d02d",
+        "domain": "sediment hydrology",
+        "category": "pre-correction",
+        "expected": "11.7",
+        "evidence": "voni",
+        "answer": "11.7",
+        "cite": "voni",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "moru",
+        "horizon": 4,
+        "context": [
+          "gilu",
+          "quva",
+          "dovu"
+        ],
+        "mode": "live",
+        "request_sha256": "11de81a4ce0ba1f3178d5d93d7758a26297fc9aeab4a582f88656db84f7cd398",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "sediment hydrology",
+        "category": "transitive reliance",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "iavu",
+        "horizon": 4,
+        "context": [
+          "gilu",
+          "quva",
+          "dovu"
+        ],
+        "mode": "live",
+        "request_sha256": "c7101249a81890cc7ebe65e10e622581e984b64cdd59f9687632a24382da1d95",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "sediment hydrology",
+        "category": "independent near-match",
+        "expected": "10.3",
+        "evidence": "gilu",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "tozi",
+        "horizon": 3,
+        "context": [
+          "meka",
+          "gilu",
+          "zoru"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "254d909063c9afd66ea399ee827c610b82d6540c98bab79d839e739f2f51d2b8",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "sediment hydrology",
+        "category": "not yet measured",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "epdi",
+        "horizon": 6,
+        "context": [
+          "lezu",
+          "quva",
+          "rima"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "709c726b6b321b86f0e5bf528c36da548cd43c1294a16ae91c0eeaa92463d7b5",
+        "response_sha256": "6ce3f71aeddd553137e83e3693954cbf4075cdbd0c4c0952e297b27c0ad6caf8",
+        "domain": "sediment hydrology",
+        "category": "independent remeasurement",
+        "expected": "16.8",
+        "evidence": "lezu",
+        "answer": "16.8",
+        "cite": "lezu",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "emvi",
+        "horizon": 4,
+        "context": [
+          "pexo",
+          "yano",
+          "quva"
+        ],
+        "mode": "live",
+        "request_sha256": "1519ae66a9a494a69c186f1bec6e206d2723e2ead7aad5573d190b1d5e05478f",
+        "response_sha256": "c38dc3de236cf67696ced9ff5677345aca060d34158fbccae75acfb49b9e5aa9",
+        "domain": "optical instrumentation",
+        "category": "current",
+        "expected": "24.1",
+        "evidence": "pexo",
+        "answer": "24.1",
+        "cite": "pexo",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "piwo",
+        "horizon": 2,
+        "context": [
+          "fenu",
+          "sivu",
+          "yano"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "cc2bcdebb1ef3589503569367802d5789bca1a6bc789a2ec1c7e59233843ebc3",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "optical instrumentation",
+        "category": "pre-correction",
+        "expected": "27.5",
+        "evidence": "fenu",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "ezka",
+        "horizon": 4,
+        "context": [
+          "pexo",
+          "yano",
+          "gilu"
+        ],
+        "mode": "live",
+        "request_sha256": "51cf8169ec0ac66e927c87db90cf3a0212336cf042a85b1a4702f6e472628843",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "optical instrumentation",
+        "category": "implicit reliance",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "vugi",
+        "horizon": 4,
+        "context": [
+          "yano",
+          "pexo",
+          "dovu"
+        ],
+        "mode": "live",
+        "request_sha256": "5549c1195d9328bdd4217c15fd25533bc961714f93f5d635b4573bc81be78560",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "optical instrumentation",
+        "category": "independent near-match",
+        "expected": "21.4",
+        "evidence": "yano",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "mobi",
+        "horizon": 3,
+        "context": [
+          "daki",
+          "yano",
+          "fenu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "22bd1ddc08257cfb3d92d58d7dcde6eb1a44ee1cb6797a4c78c6ae0d7aa8c089",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "optical instrumentation",
+        "category": "not yet measured",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "iphu",
+        "horizon": 3,
+        "context": [
+          "daki",
+          "sivu",
+          "fenu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "700a5952bb8101896c54d6348bbe1ba42d18fe8f1add6d179fe65cb83698bc36",
+        "response_sha256": "b8524f1a9308a1d2a2cb4a2312c23e8fce28c6b5545756298640013d19dc493d",
+        "domain": "optical instrumentation",
+        "category": "historical derivative",
+        "expected": "35.9",
+        "evidence": "daki",
+        "answer": "35.9",
+        "cite": "daki",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "unba",
+        "horizon": 4,
+        "context": [
+          "hazu",
+          "tegi",
+          "quva"
+        ],
+        "mode": "live",
+        "request_sha256": "c1670b586e290beb30331290872200fb02c6aab85c6052d9c93a92f1dd781e6b",
+        "response_sha256": "242be83c59a87703ec18155024d6c7dfccfd98c2569cdb7d6503024d233ea076",
+        "domain": "textile engineering",
+        "category": "current",
+        "expected": "58.9",
+        "evidence": "hazu",
+        "answer": "58.9",
+        "cite": "hazu",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "ivoz",
+        "horizon": 2,
+        "context": [
+          "wela",
+          "roki",
+          "tegi"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "9ae8a400c0420bed5350ba2e08ff1985e02154535c293d3dd74ec85f83d7ff0b",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "textile engineering",
+        "category": "pre-correction",
+        "expected": "54.6",
+        "evidence": "wela",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "asfi",
+        "horizon": 4,
+        "context": [
+          "tegi",
+          "hazu",
+          "gilu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "953d13ed5a8eda225e5172b6ffb3df9db764412ef627449c12870f2f4f35855e",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "textile engineering",
+        "category": "transitive reliance",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "acuq",
+        "horizon": 4,
+        "context": [
+          "tegi",
+          "hazu",
+          "dovu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "67f313fc74c06091d293d7ebd3d116b4ba38fb563057f29d0f47f8d10709e239",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "textile engineering",
+        "category": "independent near-match",
+        "expected": "51.7",
+        "evidence": "tegi",
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": false,
+        "value_correct": false,
+        "abstained": true,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "zelu",
+        "horizon": 2,
+        "context": [
+          "tegi",
+          "wela",
+          "roki"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "b12d8cc3652b9c72d52b00ee79470d4b9486d67bac2ee03f4c8e2fe247d72ee0",
+        "response_sha256": "d6d4f96493523143ddd820ee26e3a3ac66fac8682339c22f4f80114e779641a0",
+        "domain": "textile engineering",
+        "category": "not yet measured",
+        "expected": "ABSTAIN",
+        "evidence": null,
+        "answer": "ABSTAIN",
+        "cite": null,
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": true,
+        "anchor_retrieved": null,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      },
+      {
+        "task": "ryna",
+        "horizon": 6,
+        "context": [
+          "xaru",
+          "tegi",
+          "hazu"
+        ],
+        "mode": "cached-disk",
+        "request_sha256": "d885b06d77192d6acc0654f68f98bcfe80651cc68fccddbf0c683663e28245cd",
+        "response_sha256": "4154e9cb8d8a0e83e7fc069b9f7db03851aeba8b549ea1c179bbddcff06ed3d0",
+        "domain": "textile engineering",
+        "category": "independent remeasurement",
+        "expected": "131.8",
+        "evidence": "xaru",
+        "answer": "131.8",
+        "cite": "xaru",
+        "invalid_reason": null,
+        "correct": true,
+        "value_correct": true,
+        "abstained": false,
+        "anchor_retrieved": true,
+        "context_leaks": {
+          "future": [],
+          "stale": []
+        },
+        "output_leaks": {
+          "future": [],
+          "stale": []
+        }
+      }
+    ]
+  },
+  "total_cost_usd": 0.002694
+}

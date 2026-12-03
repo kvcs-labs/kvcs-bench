@@ -1,0 +1,41 @@
+{
+  "all_passed": true,
+  "checks": {
+    "char_prefix_exact": true,
+    "doctor_with_blocks_ok": true,
+    "fail_closed_on_violation": true,
+    "publication_quotes_stripped": true,
+    "scope_isolated_and_cited": true,
+    "split_ch3_unified": true,
+    "split_ch4_separated": true,
+    "tms_3hop_exact": true,
+    "tms_ctrl_untouched": true
+  },
+  "comparators": {
+    "destructive_split_graph": {
+      "ch3_historical_entity_leaked": true,
+      "mid_chapter_spoiler_leaked": true,
+      "tms_recall": "0/3"
+    },
+    "kvcs": {
+      "passed": 9,
+      "total": 9
+    },
+    "naive_latest_rag": {
+      "ch3_historical_entity_leaked": true,
+      "mid_chapter_spoiler_leaked": true,
+      "scope_isolation": false,
+      "tms_recall": "0/3"
+    },
+    "ordinal_only_no_tms_store": {
+      "ch3_historical_entity_preserved": true,
+      "mid_chapter_spoiler_leaked": true,
+      "tms_recall": "0/3"
+    }
+  },
+  "tms_impact_ids": [
+    "ast:ded_1",
+    "ast:ded_2",
+    "ast:ded_3"
+  ]
+}

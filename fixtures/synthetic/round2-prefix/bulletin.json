@@ -1,0 +1,29 @@
+{
+  "origin": "Original synthetic rolling field bulletin, no historical source.",
+  "ordinal": 1,
+  "events": [
+    { "id": "A", "line": "The first station reading is 18 units." },
+    {
+      "id": "B",
+      "line": "The draft uses the first station reading.",
+      "premise": "A"
+    },
+    {
+      "id": "C",
+      "line": "Correction: the station reading is 24 units.",
+      "replaces": "A"
+    },
+    { "id": "D", "line": "A second station independently measured 18 units." }
+  ],
+  "queries": [
+    { "after": null, "offset": 0, "active": [], "retired": [] },
+    { "after": "A", "offset": -1, "active": [], "retired": [] },
+    { "after": "A", "offset": 0, "active": ["A"], "retired": [] },
+    { "after": "B", "offset": -1, "active": ["A"], "retired": [] },
+    { "after": "B", "offset": 0, "active": ["A", "B"], "retired": [] },
+    { "after": "C", "offset": -1, "active": ["A", "B"], "retired": [] },
+    { "after": "C", "offset": 0, "active": ["B", "C"], "retired": ["A"] },
+    { "after": "D", "offset": -1, "active": ["B", "C"], "retired": ["A"] },
+    { "after": "D", "offset": 0, "active": ["B", "C", "D"], "retired": ["A"] }
+  ]
+}

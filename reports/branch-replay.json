@@ -1,0 +1,709 @@
+{
+  "case": "synthetic calibration bulletin",
+  "fixture_sha256": "48f15027044c51e89dbb39c280ad65f986207a0b518b7d084babac283f7ef5a8",
+  "gold_matches": {
+    "kvcs": 56,
+    "kvcs_uncached": 60,
+    "table": 60
+  },
+  "history": [
+    {
+      "branch": "main",
+      "disclosed_on": "2020-01-10",
+      "id": "base",
+      "ordinal": 10,
+      "parent": null
+    },
+    {
+      "branch": "main",
+      "disclosed_on": "2020-04-10",
+      "id": "submitted",
+      "ordinal": 20,
+      "parent": "base"
+    },
+    {
+      "branch": "audit",
+      "disclosed_on": "2020-04-10",
+      "id": "audited",
+      "ordinal": 20,
+      "parent": "base"
+    },
+    {
+      "branch": "main",
+      "disclosed_on": "2020-06-10",
+      "id": "erratum",
+      "ordinal": 40,
+      "parent": "submitted"
+    },
+    {
+      "branch": "audit",
+      "disclosed_on": "2020-06-10",
+      "id": "withdrawn",
+      "ordinal": 40,
+      "parent": "audited"
+    }
+  ],
+  "ordinal_only_impact_on_original": [
+    {
+      "gold": [],
+      "horizon": 10,
+      "kvcs": [],
+      "table": []
+    },
+    {
+      "gold": [
+        "audit-note",
+        "main-note"
+      ],
+      "horizon": 20,
+      "kvcs": [
+        "audit-note",
+        "main-note"
+      ],
+      "table": [
+        "audit-note",
+        "main-note"
+      ]
+    },
+    {
+      "gold": [
+        "audit-note",
+        "main-note"
+      ],
+      "horizon": 40,
+      "kvcs": [
+        "audit-note",
+        "main-note"
+      ],
+      "table": [
+        "audit-note",
+        "main-note"
+      ]
+    }
+  ],
+  "projection_count": 60,
+  "projections": [
+    {
+      "as_of": "2020-01-31",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "base",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-02-01",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "base",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-03-01",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "base",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-04-01",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "base",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-01-31",
+      "gold": "original",
+      "horizon": 20,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "base",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-02-01",
+      "gold": "original",
+      "horizon": 20,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "base",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-03-01",
+      "gold": "original",
+      "horizon": 20,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "base",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-04-01",
+      "gold": "original",
+      "horizon": 20,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "base",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-01-31",
+      "gold": "original",
+      "horizon": 40,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "base",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-02-01",
+      "gold": "original",
+      "horizon": 40,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "base",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-03-01",
+      "gold": "original",
+      "horizon": 40,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "base",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-04-01",
+      "gold": "original",
+      "horizon": 40,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "base",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-01-31",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "submitted",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-02-01",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "submitted",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-03-01",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "submitted",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-04-01",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "submitted",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-01-31",
+      "gold": "original",
+      "horizon": 20,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "submitted",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-02-01",
+      "gold": "submitted",
+      "horizon": 20,
+      "kvcs": "submitted",
+      "kvcs_uncached": "submitted",
+      "revision": "submitted",
+      "table": "submitted"
+    },
+    {
+      "as_of": "2020-03-01",
+      "gold": "submitted",
+      "horizon": 20,
+      "kvcs": "submitted",
+      "kvcs_uncached": "submitted",
+      "revision": "submitted",
+      "table": "submitted"
+    },
+    {
+      "as_of": "2020-04-01",
+      "gold": "original",
+      "horizon": 20,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "submitted",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-01-31",
+      "gold": "original",
+      "horizon": 40,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "submitted",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-02-01",
+      "gold": "submitted",
+      "horizon": 40,
+      "kvcs": "submitted",
+      "kvcs_uncached": "submitted",
+      "revision": "submitted",
+      "table": "submitted"
+    },
+    {
+      "as_of": "2020-03-01",
+      "gold": "submitted",
+      "horizon": 40,
+      "kvcs": "submitted",
+      "kvcs_uncached": "submitted",
+      "revision": "submitted",
+      "table": "submitted"
+    },
+    {
+      "as_of": "2020-04-01",
+      "gold": "original",
+      "horizon": 40,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "submitted",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-01-31",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "audited",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-02-01",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "audited",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-03-01",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "audited",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-04-01",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "audited",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-01-31",
+      "gold": "original",
+      "horizon": 20,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "audited",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-02-01",
+      "gold": "audited",
+      "horizon": 20,
+      "kvcs": "audited",
+      "kvcs_uncached": "audited",
+      "revision": "audited",
+      "table": "audited"
+    },
+    {
+      "as_of": "2020-03-01",
+      "gold": "original",
+      "horizon": 20,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "audited",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-04-01",
+      "gold": "original",
+      "horizon": 20,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "audited",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-01-31",
+      "gold": "original",
+      "horizon": 40,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "audited",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-02-01",
+      "gold": "audited",
+      "horizon": 40,
+      "kvcs": "audited",
+      "kvcs_uncached": "audited",
+      "revision": "audited",
+      "table": "audited"
+    },
+    {
+      "as_of": "2020-03-01",
+      "gold": "original",
+      "horizon": 40,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "audited",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-04-01",
+      "gold": "original",
+      "horizon": 40,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "audited",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-01-31",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "erratum",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-02-01",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "erratum",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-03-01",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "erratum",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-04-01",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "erratum",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-01-31",
+      "gold": "original",
+      "horizon": 20,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "erratum",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-02-01",
+      "gold": "submitted",
+      "horizon": 20,
+      "kvcs": "submitted",
+      "kvcs_uncached": "submitted",
+      "revision": "erratum",
+      "table": "submitted"
+    },
+    {
+      "as_of": "2020-03-01",
+      "gold": "submitted",
+      "horizon": 20,
+      "kvcs": "submitted",
+      "kvcs_uncached": "submitted",
+      "revision": "erratum",
+      "table": "submitted"
+    },
+    {
+      "as_of": "2020-04-01",
+      "gold": "original",
+      "horizon": 20,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "erratum",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-01-31",
+      "gold": "original",
+      "horizon": 40,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "erratum",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-02-01",
+      "gold": "reassessed",
+      "horizon": 40,
+      "kvcs": "reassessed",
+      "kvcs_uncached": "reassessed",
+      "revision": "erratum",
+      "table": "reassessed"
+    },
+    {
+      "as_of": "2020-03-01",
+      "gold": "reassessed",
+      "horizon": 40,
+      "kvcs": "reassessed",
+      "kvcs_uncached": "reassessed",
+      "revision": "erratum",
+      "table": "reassessed"
+    },
+    {
+      "as_of": "2020-04-01",
+      "gold": "revised",
+      "horizon": 40,
+      "kvcs": "revised",
+      "kvcs_uncached": "revised",
+      "revision": "erratum",
+      "table": "revised"
+    },
+    {
+      "as_of": "2020-01-31",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "withdrawn",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-02-01",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "withdrawn",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-03-01",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "withdrawn",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-04-01",
+      "gold": "original",
+      "horizon": 10,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "withdrawn",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-01-31",
+      "gold": "original",
+      "horizon": 20,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "withdrawn",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-02-01",
+      "gold": "audited",
+      "horizon": 20,
+      "kvcs": "audited",
+      "kvcs_uncached": "audited",
+      "revision": "withdrawn",
+      "table": "audited"
+    },
+    {
+      "as_of": "2020-03-01",
+      "gold": "original",
+      "horizon": 20,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "withdrawn",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-04-01",
+      "gold": "original",
+      "horizon": 20,
+      "kvcs": "original",
+      "kvcs_uncached": "original",
+      "revision": "withdrawn",
+      "table": "original"
+    },
+    {
+      "as_of": "2020-01-31",
+      "gold": "withdrawal",
+      "horizon": 40,
+      "kvcs": "observed-1",
+      "kvcs_uncached": "withdrawal",
+      "revision": "withdrawn",
+      "table": "withdrawal"
+    },
+    {
+      "as_of": "2020-02-01",
+      "gold": "audit-review",
+      "horizon": 40,
+      "kvcs": "observed-2",
+      "kvcs_uncached": "audit-review",
+      "revision": "withdrawn",
+      "table": "audit-review"
+    },
+    {
+      "as_of": "2020-03-01",
+      "gold": "withdrawal",
+      "horizon": 40,
+      "kvcs": "observed-1",
+      "kvcs_uncached": "withdrawal",
+      "revision": "withdrawn",
+      "table": "withdrawal"
+    },
+    {
+      "as_of": "2020-04-01",
+      "gold": "withdrawal",
+      "horizon": 40,
+      "kvcs": "observed-1",
+      "kvcs_uncached": "withdrawal",
+      "revision": "withdrawn",
+      "table": "withdrawal"
+    }
+  ],
+  "status": "discrepancy",
+  "views": {
+    "audit-review": {
+      "citations": {
+        "audit-note": "original"
+      },
+      "review": [
+        "audit-note"
+      ],
+      "selected": null,
+      "withdrawn": [
+        "original"
+      ]
+    },
+    "audited": {
+      "citations": {
+        "audit-note": "original"
+      },
+      "review": [],
+      "selected": "original",
+      "withdrawn": []
+    },
+    "observed-1": {
+      "citations": {},
+      "review": [],
+      "selected": "original",
+      "withdrawn": [
+        "original"
+      ]
+    },
+    "observed-2": {
+      "citations": {
+        "audit-note": "original"
+      },
+      "review": [],
+      "selected": "original",
+      "withdrawn": [
+        "original"
+      ]
+    },
+    "original": {
+      "citations": {},
+      "review": [],
+      "selected": "original",
+      "withdrawn": []
+    },
+    "reassessed": {
+      "citations": {
+        "erratum-note": "revised",
+        "main-note": "original"
+      },
+      "review": [
+        "main-note"
+      ],
+      "selected": "revised",
+      "withdrawn": []
+    },
+    "revised": {
+      "citations": {
+        "erratum-note": "revised"
+      },
+      "review": [],
+      "selected": "revised",
+      "withdrawn": []
+    },
+    "submitted": {
+      "citations": {
+        "main-note": "original"
+      },
+      "review": [],
+      "selected": "original",
+      "withdrawn": []
+    },
+    "withdrawal": {
+      "citations": {},
+      "review": [],
+      "selected": null,
+      "withdrawn": [
+        "original"
+      ]
+    }
+  }
+}

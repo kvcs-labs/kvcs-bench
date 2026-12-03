@@ -1,0 +1,417 @@
+{
+  "core_revision": "1f0f4a9691f43a0aa6c115a8c80d992ca39119ec",
+  "implementation": "8a581755aef04b12cab12a8c291b23b69482f8e082c53c8d470dfbc3deaa1885",
+  "inputs": {
+    "curated.json": "d43c096ac3a2e67fae7d8b4c6a1236ab4b3888abaf002ad84f6faa221130ff0b",
+    "vocabulary.json": "ca20a6cc9913586e18b2756f445afd831cded5c3ad1fe33d28e3c2fe91b59bc4"
+  },
+  "original": {
+    "annotations": "4dc34157104a9ad731342482cb907607895196c06d1403ab3af47ccceaab53ca",
+    "corpus": "6bae91c8807c30a06d45cea09d43c4a945c19d153b12e52ffbed47e77c5a7b40",
+    "protocol": "56167f0529a4b736a3ef964b7f559a5ece6631c1a28322075484c266aebd54e0",
+    "questions": "6d4c10fd84e4294e8f33d761bff9818b54d00e0b9fa14bf67814e24940137a63"
+  },
+  "plans": [
+    {
+      "horizon": 4,
+      "key": {
+        "conditions": [
+          "median"
+        ],
+        "measurement": "channel delay",
+        "site": "Mica Sound",
+        "subject": "Reed Frame",
+        "unit": "ms"
+      },
+      "task": "vexa"
+    },
+    {
+      "horizon": 2,
+      "key": {
+        "conditions": [
+          "float",
+          "median"
+        ],
+        "measurement": "channel delay",
+        "site": "Mica Sound",
+        "subject": "Reed Frame",
+        "unit": "ms"
+      },
+      "task": "lumi"
+    },
+    {
+      "horizon": 4,
+      "key": {
+        "conditions": [
+          "nominal",
+          "sheltered"
+        ],
+        "measurement": "peak spacing",
+        "site": "Mica Sound",
+        "subject": "Drift Window",
+        "unit": "ms"
+      },
+      "task": "pivo"
+    },
+    {
+      "horizon": 4,
+      "key": {
+        "conditions": [
+          "independent instrument"
+        ],
+        "measurement": "channel delay",
+        "site": "Mica Sound",
+        "subject": "Reed Cage",
+        "unit": "ms"
+      },
+      "task": "ganu"
+    },
+    {
+      "horizon": 3,
+      "key": {
+        "conditions": [
+          "deep mooring"
+        ],
+        "measurement": "round-trip delay",
+        "site": "Mica Sound",
+        "subject": "Bent Line",
+        "unit": "ms"
+      },
+      "task": "cuzi"
+    },
+    {
+      "horizon": 6,
+      "key": {
+        "conditions": [
+          "independent instrument",
+          "nominal",
+          "sheltered"
+        ],
+        "measurement": "peak spacing",
+        "site": "Mica Sound",
+        "subject": "Drift Window",
+        "unit": "ms"
+      },
+      "task": "efra"
+    },
+    {
+      "horizon": 4,
+      "key": {
+        "conditions": [
+          "room temperature"
+        ],
+        "measurement": "contact resistance",
+        "site": "Tawny Kiln",
+        "subject": "Ochre Tile",
+        "unit": "K/W"
+      },
+      "task": "naro"
+    },
+    {
+      "horizon": 3,
+      "key": {
+        "conditions": [
+          "flat shoe"
+        ],
+        "measurement": "contact resistance",
+        "site": "Tawny Kiln",
+        "subject": "Ochre Tile",
+        "unit": "K/W"
+      },
+      "task": "ogvi"
+    },
+    {
+      "horizon": 4,
+      "key": {
+        "conditions": [
+          "inversion"
+        ],
+        "measurement": "insulation resistance",
+        "site": "Tawny Kiln",
+        "subject": "Sable Strip",
+        "unit": "K/W"
+      },
+      "task": "melu"
+    },
+    {
+      "horizon": 4,
+      "key": {
+        "conditions": [
+          "guarded press"
+        ],
+        "measurement": "contact resistance",
+        "site": "Tawny Kiln",
+        "subject": "Ochre Slab",
+        "unit": "K/W"
+      },
+      "task": "ahua"
+    },
+    {
+      "horizon": 2,
+      "key": {
+        "conditions": [
+          "detached"
+        ],
+        "measurement": "radial resistance",
+        "site": "Tawny Kiln",
+        "subject": "Glass Collar",
+        "unit": "K/W"
+      },
+      "task": "tevo"
+    },
+    {
+      "horizon": 3,
+      "key": {
+        "conditions": [
+          "prediction",
+          "two-panel wall"
+        ],
+        "measurement": "panel resistance",
+        "site": "Tawny Kiln",
+        "subject": "Narrow Vault",
+        "unit": "K/W"
+      },
+      "task": "onru"
+    },
+    {
+      "horizon": 4,
+      "key": {
+        "conditions": [
+          "packed core"
+        ],
+        "measurement": "dye-front speed",
+        "site": "Juniper Shelf",
+        "subject": "Hazel Drum",
+        "unit": "mm/h"
+      },
+      "task": "orli"
+    },
+    {
+      "horizon": 1,
+      "key": {
+        "conditions": [
+          "packed core"
+        ],
+        "measurement": "dye-front speed",
+        "site": "Juniper Shelf",
+        "subject": "Hazel Drum",
+        "unit": "mm/h"
+      },
+      "task": "bivu"
+    },
+    {
+      "horizon": 4,
+      "key": {
+        "conditions": [
+          "prediction",
+          "thin lens"
+        ],
+        "measurement": "wetting-front speed",
+        "site": "Juniper Shelf",
+        "subject": "Cedar Lens",
+        "unit": "mm/h"
+      },
+      "task": "moru"
+    },
+    {
+      "horizon": 4,
+      "key": {
+        "conditions": [
+          "two-face camera"
+        ],
+        "measurement": "dye-front speed",
+        "site": "Juniper Shelf",
+        "subject": "Hazel Dish",
+        "unit": "mm/h"
+      },
+      "task": "iavu"
+    },
+    {
+      "horizon": 3,
+      "key": {
+        "conditions": [
+          "buried pair"
+        ],
+        "measurement": "capillary rise speed",
+        "site": "Juniper Shelf",
+        "subject": "Ash Column",
+        "unit": "mm/h"
+      },
+      "task": "tozi"
+    },
+    {
+      "horizon": 6,
+      "key": {
+        "conditions": [
+          "direct timing",
+          "transparent lens"
+        ],
+        "measurement": "wetting-front speed",
+        "site": "Juniper Shelf",
+        "subject": "Cedar Lens",
+        "unit": "mm/h"
+      },
+      "task": "epdi"
+    },
+    {
+      "horizon": 4,
+      "key": {
+        "conditions": [
+          "objective"
+        ],
+        "measurement": "focal drift",
+        "site": "Vesper Loft",
+        "subject": "Iris Rail",
+        "unit": "um per hour"
+      },
+      "task": "emvi"
+    },
+    {
+      "horizon": 2,
+      "key": {
+        "conditions": [
+          "dot target"
+        ],
+        "measurement": "focal drift",
+        "site": "Vesper Loft",
+        "subject": "Iris Rail",
+        "unit": "um per hour"
+      },
+      "task": "piwo"
+    },
+    {
+      "horizon": 4,
+      "key": {
+        "conditions": [
+          "motor settings"
+        ],
+        "measurement": "compensation rate",
+        "site": "Vesper Loft",
+        "subject": "Amber Tray",
+        "unit": "um per hour"
+      },
+      "task": "ezka"
+    },
+    {
+      "horizon": 4,
+      "key": {
+        "conditions": [
+          "interferometer",
+          "objective"
+        ],
+        "measurement": "focal drift",
+        "site": "Vesper Loft",
+        "subject": "Iris Rod",
+        "unit": "um per hour"
+      },
+      "task": "vugi"
+    },
+    {
+      "horizon": 3,
+      "key": {
+        "conditions": [],
+        "measurement": "lateral creep",
+        "site": "Vesper Loft",
+        "subject": "Tide Mirror",
+        "unit": "um per hour"
+      },
+      "task": "mobi"
+    },
+    {
+      "horizon": 3,
+      "key": {
+        "conditions": [
+          "compensation files",
+          "prediction"
+        ],
+        "measurement": "image walk",
+        "site": "Vesper Loft",
+        "subject": "Copper Screen",
+        "unit": "um per hour"
+      },
+      "task": "iphu"
+    },
+    {
+      "horizon": 4,
+      "key": {
+        "conditions": [
+          "baseline",
+          "uncoated"
+        ],
+        "measurement": "linear mass",
+        "site": "Flint Yard",
+        "subject": "Raven Spool",
+        "unit": "mg/m"
+      },
+      "task": "unba"
+    },
+    {
+      "horizon": 2,
+      "key": {
+        "conditions": [
+          "baseline",
+          "drawing test"
+        ],
+        "measurement": "linear mass",
+        "site": "Flint Yard",
+        "subject": "Raven Spool",
+        "unit": "mg/m"
+      },
+      "task": "ivoz"
+    },
+    {
+      "horizon": 4,
+      "key": {
+        "conditions": [
+          "design bill",
+          "nominal"
+        ],
+        "measurement": "linear mass",
+        "site": "Flint Yard",
+        "subject": "Marsh Ribbon",
+        "unit": "mg/m"
+      },
+      "task": "asfi"
+    },
+    {
+      "horizon": 4,
+      "key": {
+        "conditions": [
+          "baseline",
+          "individually tared"
+        ],
+        "measurement": "linear mass",
+        "site": "Flint Yard",
+        "subject": "Raven Reel",
+        "unit": "mg/m"
+      },
+      "task": "acuq"
+    },
+    {
+      "horizon": 2,
+      "key": {
+        "conditions": [],
+        "measurement": "coating pickup",
+        "site": "Flint Yard",
+        "subject": "Dye Strand",
+        "unit": "mg/m"
+      },
+      "task": "zelu"
+    },
+    {
+      "horizon": 6,
+      "key": {
+        "conditions": [
+          "finished ribbon",
+          "observed",
+          "weighed cut"
+        ],
+        "measurement": "linear mass",
+        "site": "Flint Yard",
+        "subject": "Marsh Ribbon",
+        "unit": "mg/m"
+      },
+      "task": "ryna"
+    }
+  ]
+}

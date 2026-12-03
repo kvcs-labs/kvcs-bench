@@ -1,0 +1,12 @@
+{
+  "sha256": {
+    "fixtures/synthetic/round2-rag/freeze.json": "bf518247b826f6e5341635f4c932b9efab3d28bfa3fdd6fc5143ff4c105aba74",
+    "fixtures/synthetic/round2-rag/repair-freeze.json": "9156747afa58d84e5ab33c3a3c6b9b4c802cb0637a59b4643977dde301dad1d9",
+    "fixtures/synthetic/round2-rag/audit.py": "bd5d6b006a1594821fb31eb4c4d6ff87f103d3004e89320d547636178e83df6b",
+    "fixtures/synthetic/round2-rag/repair.py": "89ef1ced9c77c267d51ebf650d75cddccd28a389b0d2d57315db878d72aa3556",
+    "reports/round2-rag.json": "a378c6aea24eea7eb58e8d8087e92c6d2cfc3e66f96af1bee80255e041137db3",
+    "reports/round2-rag-audit.json": "a245123a3c39f994c88a3d4dec01678104ecbf0098c662938acb29a133118560",
+    "reports/round2-rag-repair.json": "17e54711cb654b18f019b93dd1827557b64986301258acd156564f8048f4c42e",
+    "reports/round2-rag-repair-audit.json": "f98c6567c4f4f704560447c10653a1f2a6ef4818d6bfdb9f59ab8327e8e476b8"
+  }
+}

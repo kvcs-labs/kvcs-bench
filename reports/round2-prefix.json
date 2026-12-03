@@ -1,0 +1,252 @@
+{
+  "fixture_sha256": "b705bb414defc8d49682b0a399a1230081dba3627a9999cf9f107156818fd4ba",
+  "matches": {
+    "kvcs_gold": 9,
+    "ordinal_only_gold": 1,
+    "physical_gold": 9,
+    "table_gold": 9
+  },
+  "rows": [
+    {
+      "char_end": 0,
+      "gold": {
+        "active": [],
+        "retired": []
+      },
+      "kvcs": {
+        "active": [],
+        "retired": []
+      },
+      "kvcs_gold": true,
+      "ordinal_only_future_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "ordinal_only_gold": false,
+      "ordinal_only_impact_future_ids": [
+        "B"
+      ],
+      "physical_gold": true,
+      "table_gold": true
+    },
+    {
+      "char_end": 37,
+      "gold": {
+        "active": [],
+        "retired": []
+      },
+      "kvcs": {
+        "active": [],
+        "retired": []
+      },
+      "kvcs_gold": true,
+      "ordinal_only_future_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "ordinal_only_gold": false,
+      "ordinal_only_impact_future_ids": [
+        "B"
+      ],
+      "physical_gold": true,
+      "table_gold": true
+    },
+    {
+      "char_end": 38,
+      "gold": {
+        "active": [
+          "A"
+        ],
+        "retired": []
+      },
+      "kvcs": {
+        "active": [
+          "A"
+        ],
+        "retired": []
+      },
+      "kvcs_gold": true,
+      "ordinal_only_future_ids": [
+        "B",
+        "C",
+        "D"
+      ],
+      "ordinal_only_gold": false,
+      "ordinal_only_impact_future_ids": [
+        "B"
+      ],
+      "physical_gold": true,
+      "table_gold": true
+    },
+    {
+      "char_end": 79,
+      "gold": {
+        "active": [
+          "A"
+        ],
+        "retired": []
+      },
+      "kvcs": {
+        "active": [
+          "A"
+        ],
+        "retired": []
+      },
+      "kvcs_gold": true,
+      "ordinal_only_future_ids": [
+        "B",
+        "C",
+        "D"
+      ],
+      "ordinal_only_gold": false,
+      "ordinal_only_impact_future_ids": [
+        "B"
+      ],
+      "physical_gold": true,
+      "table_gold": true
+    },
+    {
+      "char_end": 80,
+      "gold": {
+        "active": [
+          "A",
+          "B"
+        ],
+        "retired": []
+      },
+      "kvcs": {
+        "active": [
+          "A",
+          "B"
+        ],
+        "retired": []
+      },
+      "kvcs_gold": true,
+      "ordinal_only_future_ids": [
+        "C",
+        "D"
+      ],
+      "ordinal_only_gold": false,
+      "ordinal_only_impact_future_ids": [],
+      "physical_gold": true,
+      "table_gold": true
+    },
+    {
+      "char_end": 124,
+      "gold": {
+        "active": [
+          "A",
+          "B"
+        ],
+        "retired": []
+      },
+      "kvcs": {
+        "active": [
+          "A",
+          "B"
+        ],
+        "retired": []
+      },
+      "kvcs_gold": true,
+      "ordinal_only_future_ids": [
+        "C",
+        "D"
+      ],
+      "ordinal_only_gold": false,
+      "ordinal_only_impact_future_ids": [],
+      "physical_gold": true,
+      "table_gold": true
+    },
+    {
+      "char_end": 125,
+      "gold": {
+        "active": [
+          "B",
+          "C"
+        ],
+        "retired": [
+          "A"
+        ]
+      },
+      "kvcs": {
+        "active": [
+          "B",
+          "C"
+        ],
+        "retired": [
+          "A"
+        ]
+      },
+      "kvcs_gold": true,
+      "ordinal_only_future_ids": [
+        "D"
+      ],
+      "ordinal_only_gold": false,
+      "ordinal_only_impact_future_ids": [],
+      "physical_gold": true,
+      "table_gold": true
+    },
+    {
+      "char_end": 174,
+      "gold": {
+        "active": [
+          "B",
+          "C"
+        ],
+        "retired": [
+          "A"
+        ]
+      },
+      "kvcs": {
+        "active": [
+          "B",
+          "C"
+        ],
+        "retired": [
+          "A"
+        ]
+      },
+      "kvcs_gold": true,
+      "ordinal_only_future_ids": [
+        "D"
+      ],
+      "ordinal_only_gold": false,
+      "ordinal_only_impact_future_ids": [],
+      "physical_gold": true,
+      "table_gold": true
+    },
+    {
+      "char_end": 175,
+      "gold": {
+        "active": [
+          "B",
+          "C",
+          "D"
+        ],
+        "retired": [
+          "A"
+        ]
+      },
+      "kvcs": {
+        "active": [
+          "B",
+          "C",
+          "D"
+        ],
+        "retired": [
+          "A"
+        ]
+      },
+      "kvcs_gold": true,
+      "ordinal_only_future_ids": [],
+      "ordinal_only_gold": true,
+      "ordinal_only_impact_future_ids": [],
+      "physical_gold": true,
+      "table_gold": true
+    }
+  ]
+}

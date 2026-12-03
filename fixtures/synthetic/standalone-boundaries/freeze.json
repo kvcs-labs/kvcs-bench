@@ -1,0 +1,10 @@
+{
+  "protocol": "standalone-boundaries-v1",
+  "sha256": {
+    "events.json": "551500389e80073991cbcee3cc286b2b299896a3a98bb26510729b26f53a7b18",
+    "typed.json": "acc47af6be4077d770a574bfd93beb507c6cfde3dbb61fbcba0c73814a8cd791",
+    "requests.json": "31b7a240f8549d0cae48e7e1d0831a3f8503d43d6420331b1d55e87606953b40",
+    "gold.json": "5aa96eddcb0294699dc80127508964d8bf66fb09794776973f1b8458d29d42d5",
+    "PROVENANCE.md": "af6047d41eb0feee71179cfb120441ddfc5f578d4f61b802ac2ccee7890efbaa"
+  }
+}

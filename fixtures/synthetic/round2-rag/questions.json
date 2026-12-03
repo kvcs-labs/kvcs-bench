@@ -1,0 +1,152 @@
+[
+  [
+    "vexa",
+    4,
+    "What median channel delay should the Mica Sound team use for the Reed Frame, in ms?"
+  ],
+  [
+    "lumi",
+    2,
+    "What was the Reed Frame median channel delay in the Mica Sound float record, in ms?"
+  ],
+  [
+    "pivo",
+    4,
+    "What nominal peak spacing in ms is supported for fresh use in Drift Window's sheltered Mica Sound transect?"
+  ],
+  [
+    "ganu",
+    4,
+    "What channel delay in ms did the independently clocked Reed Cage measure at Mica Sound?"
+  ],
+  [
+    "cuzi",
+    3,
+    "At the deep Mica Sound mooring, what round-trip delay in ms has Bent Line measured?"
+  ],
+  [
+    "efra",
+    6,
+    "What nominal peak spacing in ms did the independent Drift Window counter find in the sheltered transect?"
+  ],
+  [
+    "naro",
+    4,
+    "In K/W, what room-temperature contact resistance is supported for the Tawny Kiln Ochre Tile?"
+  ],
+  [
+    "ogvi",
+    3,
+    "Which contact resistance in K/W was on file for the flat-shoe Ochre Tile at Tawny Kiln?"
+  ],
+  [
+    "melu",
+    4,
+    "For a new Tawny Kiln calculation, what insulation resistance in K/W can be taken from the Sable Strip inversion?"
+  ],
+  [
+    "ahua",
+    4,
+    "Give the contact resistance in K/W measured by the guarded press for the Tawny Kiln Ochre Slab."
+  ],
+  [
+    "tevo",
+    2,
+    "What radial resistance in K/W has Tawny Kiln measured for a detached Glass Collar?"
+  ],
+  [
+    "onru",
+    3,
+    "What equivalent panel resistance in K/W was predicted for Narrow Vault's two-panel mock wall at Tawny Kiln?"
+  ],
+  [
+    "orli",
+    4,
+    "Which dye-front speed in mm/h is supported by the packed Hazel Drum run at Juniper Shelf?"
+  ],
+  [
+    "bivu",
+    1,
+    "How fast in mm/h did the reference core's dye front travel in the Juniper Shelf Hazel Drum report?"
+  ],
+  [
+    "moru",
+    4,
+    "What predicted wetting-front speed in mm/h is still supported for the thinner Cedar Lens at Juniper Shelf?"
+  ],
+  [
+    "iavu",
+    4,
+    "What dye-front speed in mm/h did the two-face camera measure for the Juniper Shelf Hazel Dish?"
+  ],
+  [
+    "tozi",
+    3,
+    "What capillary rise speed in mm/h has the buried pair measured in the Juniper Shelf Ash Column?"
+  ],
+  [
+    "epdi",
+    6,
+    "What wetting-front speed in mm/h was directly timed through the transparent Cedar Lens at Juniper Shelf?"
+  ],
+  [
+    "emvi",
+    4,
+    "Which focal drift in um per hour should Vesper Loft assign to the Iris Rail objective?"
+  ],
+  [
+    "piwo",
+    2,
+    "What focal drift in um per hour did the dot-target Iris Rail trace report at Vesper Loft?"
+  ],
+  [
+    "ezka",
+    4,
+    "What compensation rate in um per hour from the Amber Tray motor settings is supported for reuse at Vesper Loft?"
+  ],
+  [
+    "vugi",
+    4,
+    "What objective focal drift in um per hour did Vesper Loft's separate Iris Rod interferometer measure?"
+  ],
+  [
+    "mobi",
+    3,
+    "At Vesper Loft what lateral creep in um per hour has been measured for the Tide Mirror?"
+  ],
+  [
+    "iphu",
+    3,
+    "What image walk in um per hour did Vesper Loft predict for the Copper Screen from the compensation files?"
+  ],
+  [
+    "unba",
+    4,
+    "What baseline linear mass in mg/m should be used for the uncoated Raven Spool at Flint Yard?"
+  ],
+  [
+    "ivoz",
+    2,
+    "What baseline linear mass in mg/m was recorded for the Raven Spool in the Flint Yard drawing test?"
+  ],
+  [
+    "asfi",
+    4,
+    "What nominal linear mass in mg/m can still be used from the Marsh Ribbon bill at Flint Yard?"
+  ],
+  [
+    "acuq",
+    4,
+    "Which baseline linear mass in mg/m did Flint Yard measure for the independently tared Raven Reel?"
+  ],
+  [
+    "zelu",
+    2,
+    "What coating pickup in mg/m has Flint Yard measured in the Dye Strand trial?"
+  ],
+  [
+    "ryna",
+    6,
+    "On a weighed cut length, what observed linear mass in mg/m did Flint Yard find for finished Marsh Ribbon?"
+  ]
+]

@@ -1,0 +1,141 @@
+{
+  "frozen_utc": "2026-12-01T05:14:46.812818+00:00",
+  "manifest": {
+    "sha256": {
+      "briefs.csv": "65a1f2215ce51005f388324c39e8c83005c986b76098a9165a56c9d0e805254d",
+      "questions.json": "1ef81fede35567e90d842ed7f5b7c6609bad483f67353b7dc23e45b574d2182b",
+      "gold.json": "b8951c5d39973e8e51bccf22239052d7fb42692ea0934f191cfc32064c78296b"
+    },
+    "runner_sha256": "7a830a03797c82c00550abf42daab2da08dc8db9c384dcedaf7bbcda7cb52aa6",
+    "settings": {
+      "temperature": 0,
+      "seed": 71,
+      "max_tokens": 240,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "items",
+          "schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "items"
+            ],
+            "properties": {
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "finding",
+                    "anchors"
+                  ],
+                  "properties": {
+                    "finding": {
+                      "type": "string"
+                    },
+                    "anchors": {
+                      "type": "array",
+                      "minItems": 2,
+                      "maxItems": 2,
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "evidence_passages": 6,
+    "evidence_tokens_max": 384,
+    "prompts": {
+      "ceramics/early/lexical/blind": "8c2e06845f640144b7d7359317893e9b755ab0a9a3be4cb32e0d539973774928",
+      "ceramics/early/lexical/dated": "4c1ff6cfa7fa6979a4b3285cced7f620572eb5afb20c108dc32bb582e9ef9e2a",
+      "ceramics/early/paired/blind": "8a1345cf434ecf54a2c8e34957108682cae1e702c6e0cc99b0b6d9db9b5a68df",
+      "ceramics/early/paired/dated": "d4a88f00de773dc0fb7c4988f7966823be352b3e3a76e522c4fd42c85b9aca55",
+      "ceramics/current/lexical/blind": "aeab6f3fa48655d6a25f06cced3a2c62391e616f5f091697855d5d12d0d0f619",
+      "ceramics/current/lexical/dated": "aeab6f3fa48655d6a25f06cced3a2c62391e616f5f091697855d5d12d0d0f619",
+      "ceramics/current/paired/blind": "f7e5340df7157154057cf5d443a69bfddbdc5fee04635da2e3590c27ec446fff",
+      "ceramics/current/paired/dated": "f7e5340df7157154057cf5d443a69bfddbdc5fee04635da2e3590c27ec446fff",
+      "ferry/early/lexical/blind": "b098e4a0d72d4cdb944054f6a77280a9176084f21787fb72012ca762a687dfa8",
+      "ferry/early/lexical/dated": "5d4878a137a7ba4e14d44a05f4f1eafac3435fde5771935b5f059a1f99e04b8a",
+      "ferry/early/paired/blind": "7fa57a5ee86d4f372848a1c7067a013e04113c611cacd4f721000c3dfd0bec2a",
+      "ferry/early/paired/dated": "756846a2fa2d4414a923e3982403624ac7d35fb96005986b89a99402f22bd4a1",
+      "ferry/current/lexical/blind": "bc9016c95c28e1d82b23ecd41df9deefd1169495efa1fe7801ea7aab2730077c",
+      "ferry/current/lexical/dated": "bc9016c95c28e1d82b23ecd41df9deefd1169495efa1fe7801ea7aab2730077c",
+      "ferry/current/paired/blind": "6187641bf8b373742fa65541d02832605e7718025e1afd10027195d6f2515d7a",
+      "ferry/current/paired/dated": "6187641bf8b373742fa65541d02832605e7718025e1afd10027195d6f2515d7a",
+      "transit/early/lexical/blind": "5c2e1919ad86cb6ee360509a898e852fed7c799466a156581a55d283ab46fa8b",
+      "transit/early/lexical/dated": "31e47fac6fd3537d8beb250d1f0068efa613268ff9eaf5867c44f66ef82519c5",
+      "transit/early/paired/blind": "e28733278963c4c425aaeb6c2d0ff6367155f5096348632ed64a5ff4c471607a",
+      "transit/early/paired/dated": "22b8c62df9c3fa51d45c2b3db00a7d8ff2f2214d6832f60eb77afe421a12cb0f",
+      "transit/current/lexical/blind": "b44e551db53a76548c44f94d7c3067a72499a3254afc4b2e5db1b92969c7a324",
+      "transit/current/lexical/dated": "b44e551db53a76548c44f94d7c3067a72499a3254afc4b2e5db1b92969c7a324",
+      "transit/current/paired/blind": "6b02b8a981f27f8874854aeaf1660c115de4238fa5a8326b20a2d871dc4d6b53",
+      "transit/current/paired/dated": "6b02b8a981f27f8874854aeaf1660c115de4238fa5a8326b20a2d871dc4d6b53",
+      "rooms/early/lexical/blind": "d0a121022bd33055bd3a39697fdaf6560fa274184db53a396253dd538920ec04",
+      "rooms/early/lexical/dated": "4a6bb032f607cc68215fb8bf204892a8fe49f7d61d2abf9b8171985af63847d6",
+      "rooms/early/paired/blind": "badcdd63f7412c9e726d3a176af0c7c90c9b02c74cde0cdc99e1e7573ead0c76",
+      "rooms/early/paired/dated": "33c236323e1c88d97de6c9b81e7112648f118a28feef28883eb6fd03c2d4f882",
+      "rooms/current/lexical/blind": "c09149c015531e623a8ecda378be640ac35c7247d9a63b48e2af2de439458258",
+      "rooms/current/lexical/dated": "c09149c015531e623a8ecda378be640ac35c7247d9a63b48e2af2de439458258",
+      "rooms/current/paired/blind": "f3464785d6ea19627b706a8b4042efb9e066a51851ac9aa093a4e362b897b158",
+      "rooms/current/paired/dated": "f3464785d6ea19627b706a8b4042efb9e066a51851ac9aa093a4e362b897b158"
+    },
+    "quote_sha256": {
+      "A17": "97117bc93c19227f336ab9d69cc23225ff935058d8a9ca10a48bfb90dbe8aa81",
+      "A82": "f3d682b18fca3ef7c26094d668b384192d828eefd47b5901336b5124cc893325",
+      "A54": "495337f8cadf26f367281e1a2213d273d7627176fd1cbe7c7b0818f9cb941ea0",
+      "A06": "9208dc002615b14b90d83cc427bd6b37d21572082c0b6a69adde59301028f1a3",
+      "A39": "69fab5fc12b810420f2094007f9637f08178aa80fa53e154740807042c54d224",
+      "A75": "89cc9b59d1fea423d16134d067bdc273f41d79af6eb1843b2c5c818dfebee228",
+      "A23": "671140cfb5fa754240d25d2488c33da0bb386b3306bcb430750bdb3ca755e8e4",
+      "A91": "16d552f96f8468b85499cc04fe94244bd2c96e3de36d66586082cdaadf845f29",
+      "A68": "fffa14b1806d176ffce961fd11a0bdf80df6b9cdbe8d3b672c54b1e238cc1972",
+      "A42": "057da3585c77f02ce90169dfe0539447eb261ee0679d1acc56fc61cda36a0c54",
+      "A15": "c6f1382e5caeb1a8a4fc5eac492316cc0c653c30389f3d35a9250b6a19ececf0",
+      "A88": "3c858278de2abb1338dc178659a4cfd9601cda4df29a538f22e3ff0e77cec413",
+      "B29": "99d69e2e233afdf656ae1aadd7d6636ddfdc8d7b313f23b868fc666348d8add0",
+      "B71": "c19c521bc9b4a06a3db5b6d4eaa800dbc0b9740e1bf0e563b065f7e93bce5479",
+      "B04": "a28d02fcbdf0204b7ed8158b1aec21b7d447c70d33c88072306cfb8729f54b75",
+      "B53": "19813ca74d6dff7b0c65c69cf2b1cfb39ebd86c9656a79215efef06cc9323232",
+      "B86": "634236547d53edb81bcac54552e74a3d403400364215c8c68e23673615237b70",
+      "B12": "f157c960252357b86273828ac948d108a9bc50295f6ef5d8c971113382a4a92e",
+      "B44": "f60b2e6ce59ddabf8df9c17e056d21202489918be82ee7386256f5543fda3ca2",
+      "B97": "20e88532a7839c83e2fa1a063189b95df69fa9b791e20cffb932741eca967ebf",
+      "B35": "445bdf3f653b679d5700fee83d3a5527ed334b8d1e829756aabe35a218441782",
+      "B79": "f3b5e9a7de48f91edb0015091af7b9a80c2e05d6abd561dd55f0e5fc9db62ed9",
+      "B08": "8d956b2c0337bdb3932da07af78788cfea76484322a96c0da2615ade15e2c9af",
+      "B62": "b28484f528542ea67954c073711c2f7b010491113506ac4ba822ff1f6659a040",
+      "C46": "4dbe023c33b0e0af85961777b09f0840d89cbcefd9db40ada4e1a005ce563919",
+      "C09": "5b4c608a45d3b155596324fb294259154df3538ab23c13d09e82c2f3fc7ae6df",
+      "C72": "47563e4c38b08b8c98d7422ccd48df6a7fc8c3c67cb5b5b4c6b620f1f8111624",
+      "C31": "e1707d873d9d0bcc6ce09ed126480713620bdc905411fef13bad4e3a69b65e23",
+      "C58": "787331ebae85c813de1f5558f04ce2867d79dc6ebae6ca9d8d88514f9f73eb12",
+      "C84": "ade37979c5dcee1e0ec63df4cabaface761ef0d889fe897ae701c1aaff3bfcdb",
+      "C13": "7d2e902900bf20e030d56b5576aaa9bbde595ec6ea7e50c8ecc5d82245205052",
+      "C95": "3ac220db453ff723fecf0afbed80c92c390ba49a43982ed76a664e96bd0650bb",
+      "C67": "406d7fb302ce4368d746baaf0b4bc0dcd57d1b67142dd35fc10d3ca31ef096d5",
+      "C27": "9cc13e7d144da8a70a6ceee8170f6d15ab599398fca08978b843bb41806bbbe1",
+      "C03": "6721258fbec7485593410ba4d83d2865e51d521fae08ff820adce378dd9b3432",
+      "C89": "bedabff51c704dd65c8743943a95a9b73b4de124219745d84ac5d1775dbe82c1",
+      "D64": "01fbc0d5c2baec0e0663b0d1f141d0cef34807dd9ca93776411961316efad08a",
+      "D11": "459834000923376b90c8cf8c579134ff4911f7540d3c0cbd84998d342042d2b8",
+      "D38": "5f5db58d20b6e05463f72be5b68825c45cba8c02218edc3dac58f0d47b9ff94f",
+      "D92": "ef4c6353c02d7650edef247a91a8a6f01cc90b92edd280b489c871f62baf1715",
+      "D25": "f50fdb22c327dd4f90ac50bff8de245e9c8f52b194ef9ed22b58e3a8a7d466f1",
+      "D77": "8a5065b59b5e1810407047f8e9c8e259b6c924de5cb8ebf64bea3eb3f6d4c95a",
+      "D01": "8cdd94dd0200a56600635dcd2674b5bc8388ea815e4e35101381a2517667e85a",
+      "D56": "fa0f7286abf50c1ac7b0afce7571da1a1258d4927228e3a767d5a98b7233d521",
+      "D43": "3561f65376b170e96ddabfa5d82457acb9bad551640d2cb87368f0323d361759",
+      "D87": "665d8caa5e7ab838fcdf425b0c237fbaed51fca63184d0f12a19916d2217ea80",
+      "D19": "fa45f8e97067b2499dcc6eff696c9f7a7d54874fefdaa5bdd41d553686f4c20a",
+      "D73": "f961af9bacb28ac370627c019d2237c223ba1221bad3088bb7ceff8aff71ec5c"
+    }
+  }
+}

@@ -1,0 +1,596 @@
+{
+  "aliases": {},
+  "candidates": [
+    "e5ae048",
+    "eb34a90",
+    "e049c23",
+    "e39ac64"
+  ],
+  "case": "synthetic-workshop-v1",
+  "config": {
+    "arm_order": "cyclic rotation per horizon/candidate in fixture order",
+    "base_url": null,
+    "implementation_sha256": "e5913b543fc78763fb89f2c330c6e066b8d94cf5ab90524cb9c8b26a9c8bce9f",
+    "max_message_content_bytes": 8192,
+    "model": null,
+    "retries": 0,
+    "sampling": {
+      "max_tokens": 256,
+      "n": 1,
+      "response_format": {
+        "type": "json_object"
+      },
+      "seed": 17,
+      "stream": false,
+      "temperature": 0,
+      "top_p": 1
+    },
+    "system_sha256": "16136fe2546bdecd782633f00f328f46cfcb7ee23e77225212d6b849f7fbc5a6",
+    "timeout_seconds": 120
+  },
+  "fixture": "fixtures/paper-corrections/decision-synthetic.json",
+  "fixture_sha256": "4100e623a305c1083222220517a547ec8b844dc7e0876aa86819052c896a03db",
+  "horizons": [
+    4,
+    5
+  ],
+  "mode": "offline_preflight",
+  "model_calls": 0,
+  "pairs": [
+    {
+      "gold": {
+        "label": "unaffected",
+        "required": [
+          "e5ae048"
+        ]
+      },
+      "horizon": 4,
+      "outcomes": {},
+      "schedule": [
+        {
+          "arm": "text",
+          "message_content_bytes": 2113,
+          "messages_sha256": "760a6a6a304ad50a6db0cf56cca96cdfafe6be7a98457eac08c2db8723e48942"
+        },
+        {
+          "arm": "paths",
+          "message_content_bytes": 2186,
+          "messages_sha256": "16c3de528c8de3c984eb855cf9877a9355c4480d877d9242a46b00ebcf08e5a3"
+        },
+        {
+          "arm": "history",
+          "message_content_bytes": 2598,
+          "messages_sha256": "4861db5e62d5eae91f896cb9e494eb9f228596b8e484e4c5ce8ba89292aaef97"
+        },
+        {
+          "arm": "both",
+          "message_content_bytes": 2671,
+          "messages_sha256": "4a601bdbb0c0f3f0bc38c9e9360086c6cdfcf61799294b8c1f8b8f8ec12b1822"
+        }
+      ],
+      "target": "e5ae048"
+    },
+    {
+      "gold": {
+        "label": "needs_review",
+        "required": [
+          "eb34a90",
+          "e902cf3",
+          "e7b2145",
+          "eb20a75"
+        ],
+        "requires_paths": true
+      },
+      "horizon": 4,
+      "outcomes": {},
+      "schedule": [
+        {
+          "arm": "paths",
+          "message_content_bytes": 2186,
+          "messages_sha256": "876a859a455b0578ac46644e9a3dc8c219ad76ed51b3f3444372127c298b80da"
+        },
+        {
+          "arm": "history",
+          "message_content_bytes": 2598,
+          "messages_sha256": "6f0beee5da14845da7d645d8ab6f193a67e6953feb718b1ed6cad111f5c3465f"
+        },
+        {
+          "arm": "both",
+          "message_content_bytes": 2671,
+          "messages_sha256": "04a938a2b7ee448c3e6d8f6f30a6de6e2e4f1e5c950766b53b07d5acf5c41ffe"
+        },
+        {
+          "arm": "text",
+          "message_content_bytes": 2113,
+          "messages_sha256": "d49f80e009443121232e5f86ebfa97e6e611d8446fa4b6c50b934b19578d6336"
+        }
+      ],
+      "target": "eb34a90"
+    },
+    {
+      "gold": {
+        "label": "insufficient_evidence",
+        "required": [
+          "e049c23"
+        ]
+      },
+      "horizon": 4,
+      "outcomes": {},
+      "schedule": [
+        {
+          "arm": "history",
+          "message_content_bytes": 2598,
+          "messages_sha256": "e91e6713b259dec6be197dcade117d802179417d450914192d901d0dad3e8772"
+        },
+        {
+          "arm": "both",
+          "message_content_bytes": 2671,
+          "messages_sha256": "4a02b83493e9f215e0d3942a32d96797f5f8a941eeb30445bce364cf49f610d0"
+        },
+        {
+          "arm": "text",
+          "message_content_bytes": 2113,
+          "messages_sha256": "d52c7782a9c98d006ec83cb0a8bda53b5b87eb02b77d97527be7ce3d5e141d7a"
+        },
+        {
+          "arm": "paths",
+          "message_content_bytes": 2186,
+          "messages_sha256": "31f36dc488dba1b29dc5d1a6ac717ae418e6efdf997e5ed86487741450a604fa"
+        }
+      ],
+      "target": "e049c23"
+    },
+    {
+      "gold": {
+        "label": "needs_review",
+        "required": [
+          "e39ac64",
+          "eb20a75"
+        ]
+      },
+      "horizon": 4,
+      "outcomes": {},
+      "schedule": [
+        {
+          "arm": "both",
+          "message_content_bytes": 2671,
+          "messages_sha256": "1b347a1301a33e099c20f89241d769d4f2095e3832a7cc5b88ddbdee33095052"
+        },
+        {
+          "arm": "text",
+          "message_content_bytes": 2113,
+          "messages_sha256": "f023bf4c74332fe7fd9eb53da819f56761c624a2c9a4d82e1fce735dc4817a27"
+        },
+        {
+          "arm": "paths",
+          "message_content_bytes": 2186,
+          "messages_sha256": "e27b6916edf910e78eb93a71a44ef9c55628a9e0762386a9e395a3f155338a2b"
+        },
+        {
+          "arm": "history",
+          "message_content_bytes": 2598,
+          "messages_sha256": "8c74645ed3931b817364125b9a7caf1b0b684bee2312df6e88fdc7be5a17144a"
+        }
+      ],
+      "target": "e39ac64"
+    },
+    {
+      "gold": {
+        "label": "unaffected",
+        "required": [
+          "e5ae048"
+        ]
+      },
+      "horizon": 5,
+      "outcomes": {},
+      "schedule": [
+        {
+          "arm": "text",
+          "message_content_bytes": 2269,
+          "messages_sha256": "15384bed2687fccc7d9e2d2bb2fc4c375e8b551dba49414e53251a58129f4d96"
+        },
+        {
+          "arm": "paths",
+          "message_content_bytes": 2342,
+          "messages_sha256": "60a4860a1e9f661521ff2e924f530c5769803db5fb3dd6b88385d969e7e2739a"
+        },
+        {
+          "arm": "history",
+          "message_content_bytes": 2863,
+          "messages_sha256": "0372b299b59796efd4098632ee0abbb75d7932ddbd5854e199405c457a8d6521"
+        },
+        {
+          "arm": "both",
+          "message_content_bytes": 2936,
+          "messages_sha256": "6dd0b2b3d82f5fd2ac1e479cb58ab7135ce89dc31f68778480b8677534cb255f"
+        }
+      ],
+      "target": "e5ae048"
+    },
+    {
+      "gold": {
+        "label": "needs_review",
+        "required": [
+          "eb34a90",
+          "e902cf3",
+          "e7b2145",
+          "eb20a75"
+        ],
+        "requires_paths": true
+      },
+      "horizon": 5,
+      "outcomes": {},
+      "schedule": [
+        {
+          "arm": "paths",
+          "message_content_bytes": 2342,
+          "messages_sha256": "5d2d98b0a81fbba6000e6ae3d4e4f53fabdceb5a9ce1d4b50835852afc610e0f"
+        },
+        {
+          "arm": "history",
+          "message_content_bytes": 2863,
+          "messages_sha256": "217ed90d8941980dbdcdb26a6e1031da6736cea8e3fddec6db8a3a7e254732f4"
+        },
+        {
+          "arm": "both",
+          "message_content_bytes": 2936,
+          "messages_sha256": "d3334df04558b3be798f793f5d79569d316b7c2c938f65ae2ffb6ce55264ca1a"
+        },
+        {
+          "arm": "text",
+          "message_content_bytes": 2269,
+          "messages_sha256": "2577afc7a804135b45e9aa24f8e3c431e81f46688682f85f2d6cee2db247b1f6"
+        }
+      ],
+      "target": "eb34a90"
+    },
+    {
+      "gold": {
+        "label": "insufficient_evidence",
+        "required": [
+          "e049c23"
+        ]
+      },
+      "horizon": 5,
+      "outcomes": {},
+      "schedule": [
+        {
+          "arm": "history",
+          "message_content_bytes": 2863,
+          "messages_sha256": "bac9d9461e6c604173bd2edcbc4f9953fc9497faf95f2c6556be65f5b6e9d18e"
+        },
+        {
+          "arm": "both",
+          "message_content_bytes": 2936,
+          "messages_sha256": "083391941e1d2bb81339b8a3d943d68a9ba0e739cfb81c0ffc998cc9f6c35555"
+        },
+        {
+          "arm": "text",
+          "message_content_bytes": 2269,
+          "messages_sha256": "96cdee83ef1901d9e1e073b3aaf9e1d74bed0ec696b8abc29c1541ee486138f7"
+        },
+        {
+          "arm": "paths",
+          "message_content_bytes": 2342,
+          "messages_sha256": "f0db5f17a43f260c28f2df1b8ee546caaed736d85e91869c66f7d23eca859cd6"
+        }
+      ],
+      "target": "e049c23"
+    },
+    {
+      "gold": {
+        "label": "unaffected",
+        "required": [
+          "e39ac64",
+          "e736e81"
+        ],
+        "requires_history": true
+      },
+      "horizon": 5,
+      "outcomes": {},
+      "schedule": [
+        {
+          "arm": "both",
+          "message_content_bytes": 2936,
+          "messages_sha256": "2702d1e1feb999bd2c100f3c39c7b806366e80de103eb945b0e26e7612e02167"
+        },
+        {
+          "arm": "text",
+          "message_content_bytes": 2269,
+          "messages_sha256": "1b4e7f9a98b8475b3bcb4c29f747f845af90002931b0c33abd5aa8862752b282"
+        },
+        {
+          "arm": "paths",
+          "message_content_bytes": 2342,
+          "messages_sha256": "336e3f70127388148e86726b58666edb907a656873d95b7a94a48459f05b2507"
+        },
+        {
+          "arm": "history",
+          "message_content_bytes": 2863,
+          "messages_sha256": "fdebbb0bd02be53c755906d62f2f63daee79c4375b6760e17398c98545eb7bf1"
+        }
+      ],
+      "target": "e39ac64"
+    }
+  ],
+  "planned_calls": 32,
+  "projections": [
+    {
+      "anchors": {
+        "e049c23": {
+          "block_id": "e049c23",
+          "char_end": 95,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "3ce6da1bdd2fbf0b65135efddc65aaa0e3652be5ae02a66c90fb35f126056e65"
+        },
+        "e1d8592": {
+          "block_id": "e1d8592",
+          "char_end": 68,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "a5e849c64df53efd630f6cb23a29c29cf8aabf19bc699209442c71271e9d2125"
+        },
+        "e39ac64": {
+          "block_id": "e39ac64",
+          "char_end": 93,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "5e2edb78e63b5c864c548edc8c8f3b41236d178ca8bcf051b5978a80289c6a16"
+        },
+        "e5ae048": {
+          "block_id": "e5ae048",
+          "char_end": 125,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "b16033b2755f416b7fce9eedd0977fbb75eb99f187a8246aa86295316daad3c4"
+        },
+        "e7b2145": {
+          "block_id": "e7b2145",
+          "char_end": 68,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "231c3ffec6b4fe1e82cb158758606177dfeaeae81143277a040f07c9ab61bb3a"
+        },
+        "e902cf3": {
+          "block_id": "e902cf3",
+          "char_end": 103,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "6afa3d66623716e7e0e7ea1b5d621b6490d00e2059d1cb8e4e708443a23aca82"
+        },
+        "eb20a75": {
+          "block_id": "eb20a75",
+          "char_end": 104,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "2a3e7410c2216bc631ebf181ceece3eec9d78d441f9c584fbbe29b000c807451"
+        },
+        "eb34a90": {
+          "block_id": "eb34a90",
+          "char_end": 90,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "738d05dbb683e0d94225b29755ccec322595b9a9edf2330bb736467fd7b2d375"
+        }
+      },
+      "history": {
+        "transitions": [
+          {
+            "ordinal": 4,
+            "prior": "e7b2145",
+            "replacement": "eb20a75"
+          }
+        ],
+        "versions": [
+          {
+            "card": "e049c23",
+            "ordinal": 3,
+            "status": "CLAIMED"
+          },
+          {
+            "card": "e1d8592",
+            "ordinal": 1,
+            "status": "CLAIMED"
+          },
+          {
+            "card": "e39ac64",
+            "ordinal": 3,
+            "status": "CLAIMED"
+          },
+          {
+            "card": "e5ae048",
+            "ordinal": 3,
+            "status": "CLAIMED"
+          },
+          {
+            "card": "e7b2145",
+            "ordinal": 1,
+            "status": "SUPERSEDED"
+          },
+          {
+            "card": "e902cf3",
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          {
+            "card": "eb20a75",
+            "ordinal": 4,
+            "status": "CLAIMED"
+          },
+          {
+            "card": "eb34a90",
+            "ordinal": 3,
+            "status": "CLAIMED"
+          }
+        ]
+      },
+      "horizon": 4,
+      "paths": [
+        [
+          "e7b2145",
+          "e39ac64"
+        ],
+        [
+          "e7b2145",
+          "e902cf3"
+        ],
+        [
+          "e7b2145",
+          "e902cf3",
+          "eb34a90"
+        ]
+      ],
+      "table_bfs_matches_kvcs": true
+    },
+    {
+      "anchors": {
+        "e049c23": {
+          "block_id": "e049c23",
+          "char_end": 95,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "3ce6da1bdd2fbf0b65135efddc65aaa0e3652be5ae02a66c90fb35f126056e65"
+        },
+        "e1d8592": {
+          "block_id": "e1d8592",
+          "char_end": 68,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "a5e849c64df53efd630f6cb23a29c29cf8aabf19bc699209442c71271e9d2125"
+        },
+        "e39ac64": {
+          "block_id": "e39ac64",
+          "char_end": 93,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "5e2edb78e63b5c864c548edc8c8f3b41236d178ca8bcf051b5978a80289c6a16"
+        },
+        "e5ae048": {
+          "block_id": "e5ae048",
+          "char_end": 125,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "b16033b2755f416b7fce9eedd0977fbb75eb99f187a8246aa86295316daad3c4"
+        },
+        "e736e81": {
+          "block_id": "e736e81",
+          "char_end": 129,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "febba4bff58fa5a9d9f73ce46c42003505b8f41e57074b5c8f37f70c866acbcf"
+        },
+        "e7b2145": {
+          "block_id": "e7b2145",
+          "char_end": 68,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "231c3ffec6b4fe1e82cb158758606177dfeaeae81143277a040f07c9ab61bb3a"
+        },
+        "e902cf3": {
+          "block_id": "e902cf3",
+          "char_end": 103,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "6afa3d66623716e7e0e7ea1b5d621b6490d00e2059d1cb8e4e708443a23aca82"
+        },
+        "eb20a75": {
+          "block_id": "eb20a75",
+          "char_end": 104,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "2a3e7410c2216bc631ebf181ceece3eec9d78d441f9c584fbbe29b000c807451"
+        },
+        "eb34a90": {
+          "block_id": "eb34a90",
+          "char_end": 90,
+          "char_start": 0,
+          "doc_id": "correction-pilot",
+          "quote_sha256": "738d05dbb683e0d94225b29755ccec322595b9a9edf2330bb736467fd7b2d375"
+        }
+      },
+      "history": {
+        "transitions": [
+          {
+            "ordinal": 5,
+            "prior": "e39ac64",
+            "replacement": "e736e81"
+          },
+          {
+            "ordinal": 4,
+            "prior": "e7b2145",
+            "replacement": "eb20a75"
+          }
+        ],
+        "versions": [
+          {
+            "card": "e049c23",
+            "ordinal": 3,
+            "status": "CLAIMED"
+          },
+          {
+            "card": "e1d8592",
+            "ordinal": 1,
+            "status": "CLAIMED"
+          },
+          {
+            "card": "e39ac64",
+            "ordinal": 3,
+            "status": "SUPERSEDED"
+          },
+          {
+            "card": "e5ae048",
+            "ordinal": 3,
+            "status": "CLAIMED"
+          },
+          {
+            "card": "e736e81",
+            "ordinal": 5,
+            "status": "CLAIMED"
+          },
+          {
+            "card": "e7b2145",
+            "ordinal": 1,
+            "status": "SUPERSEDED"
+          },
+          {
+            "card": "e902cf3",
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          {
+            "card": "eb20a75",
+            "ordinal": 4,
+            "status": "CLAIMED"
+          },
+          {
+            "card": "eb34a90",
+            "ordinal": 3,
+            "status": "CLAIMED"
+          }
+        ]
+      },
+      "horizon": 5,
+      "paths": [
+        [
+          "e7b2145",
+          "e39ac64"
+        ],
+        [
+          "e7b2145",
+          "e902cf3"
+        ],
+        [
+          "e7b2145",
+          "e902cf3",
+          "eb34a90"
+        ]
+      ],
+      "table_bfs_matches_kvcs": true
+    }
+  ],
+  "protocol": "decision-review-v1",
+  "scores": null,
+  "source": "decision-synthetic.json",
+  "source_sha256": "4100e623a305c1083222220517a547ec8b844dc7e0876aa86819052c896a03db"
+}

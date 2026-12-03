@@ -1,0 +1,168 @@
+{
+  "case": "synthetic calibration bulletin",
+  "document": "calibration-bulletin",
+  "history": [
+    {
+      "id": "base",
+      "parent": null,
+      "branch": "main",
+      "ordinal": 10,
+      "disclosed_on": "2020-01-10",
+      "checkpoint": true,
+      "rows": [
+        {
+          "kind": "version",
+          "id": "original",
+          "from": "2020-01-01",
+          "authority": "published",
+          "source": "Original synthetic calibration bulletin."
+        }
+      ]
+    },
+    {
+      "id": "submitted",
+      "parent": "base",
+      "branch": "main",
+      "ordinal": 20,
+      "disclosed_on": "2020-04-10",
+      "rows": [
+        {
+          "kind": "citation",
+          "id": "main-note",
+          "version": "original",
+          "from": "2020-02-01",
+          "until": "2020-04-01",
+          "source": "The submitted worksheet used the original calibration."
+        }
+      ]
+    },
+    {
+      "id": "audited",
+      "parent": "base",
+      "branch": "audit",
+      "ordinal": 20,
+      "disclosed_on": "2020-04-10",
+      "rows": [
+        {
+          "kind": "citation",
+          "id": "audit-note",
+          "version": "original",
+          "from": "2020-02-01",
+          "until": "2020-03-01",
+          "source": "The audit worksheet independently used the original calibration."
+        }
+      ]
+    },
+    {
+      "id": "erratum",
+      "parent": "submitted",
+      "branch": "main",
+      "ordinal": 40,
+      "disclosed_on": "2020-06-10",
+      "rows": [
+        {
+          "kind": "version",
+          "id": "revised",
+          "from": "2020-02-01",
+          "authority": "preprint",
+          "source": "The revised synthetic calibration applies from February."
+        },
+        {
+          "kind": "supersede",
+          "old": "original",
+          "new": "revised",
+          "from": "2020-02-01",
+          "source": "The erratum replaces the original calibration effective February first."
+        },
+        {
+          "kind": "citation",
+          "id": "erratum-note",
+          "version": "revised",
+          "from": "2020-02-01",
+          "source": "The reassessment cites the revised calibration."
+        }
+      ]
+    },
+    {
+      "id": "withdrawn",
+      "parent": "audited",
+      "branch": "audit",
+      "ordinal": 40,
+      "disclosed_on": "2020-06-10",
+      "rows": [
+        {
+          "kind": "withdraw",
+          "version": "original",
+          "source": "The audit branch withdraws its copy without a replacement."
+        }
+      ]
+    }
+  ],
+  "gold": {
+    "ordinals": [10, 20, 40],
+    "dates": ["2020-01-31", "2020-02-01", "2020-03-01", "2020-04-01"],
+    "visible_history_by_horizon": {
+      "base": ["base", "base", "base"],
+      "submitted": ["base", "submitted", "submitted"],
+      "audited": ["base", "audited", "audited"],
+      "erratum": ["base", "submitted", "erratum"],
+      "withdrawn": ["base", "audited", "withdrawn"]
+    },
+    "views_by_date": {
+      "base": ["original", "original", "original", "original"],
+      "submitted": ["original", "submitted", "submitted", "original"],
+      "audited": ["original", "audited", "original", "original"],
+      "erratum": ["original", "reassessed", "reassessed", "revised"],
+      "withdrawn": ["withdrawal", "audit-review", "withdrawal", "withdrawal"]
+    },
+    "views": {
+      "original": {
+        "selected": "original",
+        "citations": {},
+        "withdrawn": [],
+        "review": []
+      },
+      "submitted": {
+        "selected": "original",
+        "citations": { "main-note": "original" },
+        "withdrawn": [],
+        "review": []
+      },
+      "audited": {
+        "selected": "original",
+        "citations": { "audit-note": "original" },
+        "withdrawn": [],
+        "review": []
+      },
+      "reassessed": {
+        "selected": "revised",
+        "citations": { "erratum-note": "revised", "main-note": "original" },
+        "withdrawn": [],
+        "review": ["main-note"]
+      },
+      "revised": {
+        "selected": "revised",
+        "citations": { "erratum-note": "revised" },
+        "withdrawn": [],
+        "review": []
+      },
+      "withdrawal": {
+        "selected": null,
+        "citations": {},
+        "withdrawn": ["original"],
+        "review": []
+      },
+      "audit-review": {
+        "selected": null,
+        "citations": { "audit-note": "original" },
+        "withdrawn": ["original"],
+        "review": ["audit-note"]
+      }
+    },
+    "ordinal_only_impact_on_original": [
+      [],
+      ["audit-note", "main-note"],
+      ["audit-note", "main-note"]
+    ]
+  }
+}

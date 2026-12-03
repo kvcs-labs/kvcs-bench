@@ -1,0 +1,49 @@
+{
+  "case": "planck-relike-v1",
+  "origin": "Frozen RELIKE v1 review marks for Planck Eq. (87b); clean annotated edges. Unaffected means not flagged for this correction only.",
+  "source": "planck-relike.json",
+  "source_sha256": "22b312f53b0fc0616e7b8cb8aea3b91f08a3461af8b157a97cfb8af34c5b2810",
+  "aliases": {
+    "planck-87a-original": "ebfd926",
+    "planck-87b-original": "e6a37cd",
+    "relike-abstract-comparison": "e01a34d",
+    "relike-intro-comparison": "ef64a32",
+    "relike-iv2-exclusion": "e813fe9",
+    "relike-iv2-own-likelihood": "e42b8ce",
+    "relike-v2-own-pca": "ed2f7a6",
+    "relike-vi-comparison": "e9b07fc",
+    "planck-87a-corrected": "e8f43be",
+    "planck-87b-corrected": "e102e45"
+  },
+  "premise": "e6a37cd",
+  "notice": "e102e45",
+  "horizons": [3],
+  "candidates": [
+    "e42b8ce",
+    "ef64a32",
+    "e01a34d",
+    "ed2f7a6",
+    "e9b07fc",
+    "e813fe9"
+  ],
+  "gold": {
+    "3": {
+      "e01a34d": {
+        "label": "needs_review",
+        "required": ["e01a34d", "e102e45"],
+        "optional": ["ef64a32", "e9b07fc"]
+      },
+      "ef64a32": {
+        "label": "needs_review",
+        "required": ["ef64a32", "e102e45"]
+      },
+      "e813fe9": {
+        "label": "needs_review",
+        "required": ["e813fe9", "e102e45"]
+      },
+      "e42b8ce": { "label": "unaffected", "required": ["e42b8ce"] },
+      "ed2f7a6": { "label": "unaffected", "required": ["ed2f7a6"] },
+      "e9b07fc": { "label": "needs_review", "required": ["e9b07fc", "e102e45"] }
+    }
+  }
+}

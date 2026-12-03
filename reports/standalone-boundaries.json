@@ -1,0 +1,3728 @@
+{
+  "freeze": {
+    "protocol": "standalone-boundaries-v1",
+    "sha256": {
+      "events.json": "551500389e80073991cbcee3cc286b2b299896a3a98bb26510729b26f53a7b18",
+      "typed.json": "acc47af6be4077d770a574bfd93beb507c6cfde3dbb61fbcba0c73814a8cd791",
+      "requests.json": "31b7a240f8549d0cae48e7e1d0831a3f8503d43d6420331b1d55e87606953b40",
+      "gold.json": "5aa96eddcb0294699dc80127508964d8bf66fb09794776973f1b8458d29d42d5",
+      "PROVENANCE.md": "af6047d41eb0feee71179cfb120441ddfc5f578d4f61b802ac2ccee7890efbaa"
+    }
+  },
+  "kvcs_core_commit": "1f0f4a9691f43a0aa6c115a8c80d992ca39119ec",
+  "doctor": {
+    "ok": true,
+    "violations": [],
+    "checked_commits": 6,
+    "checked_checkpoints": 0,
+    "checked_horizons": 5
+  },
+  "revisions_in_this_run": {
+    "R1": "01M8R2HQT9RK1NCZY27NEZDPV7",
+    "R2": "01M8R2HQTK94FKDTHM074Z0GGV",
+    "R3": "01M8R2HQTXK22ZT440VYQNB7WK",
+    "R4": "01M8R2HQV7EZDES7KD0J46Z0ZE"
+  },
+  "summary": {
+    "kvcs": {
+      "typed": {
+        "requests": 22,
+        "routed": 22,
+        "key_intents": 22,
+        "exact_keys_on_intents": 22,
+        "correct_on_routed": 22,
+        "end_to_end_correct": 22,
+        "unrouted_key_intents": 0,
+        "route_refusals": {},
+        "routed_outcomes": {
+          "answer": 9,
+          "conflict": 3,
+          "no_observation": 4,
+          "unsupported_citation": 5,
+          "unknown_reference": 1
+        },
+        "unsupported_refs": 0,
+        "unsupported_scalars": 0,
+        "median_query_us_on_routed": 230.25,
+        "by_category": {
+          "revision": {
+            "total": 3,
+            "routed": 3,
+            "correct": 3
+          },
+          "disclosure": {
+            "total": 3,
+            "routed": 3,
+            "correct": 3
+          },
+          "valid_time": {
+            "total": 5,
+            "routed": 5,
+            "correct": 5
+          },
+          "supersession": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "metric_identity": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "measurement_unknown": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "citation_missing": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "citation_superseded": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "citation_future": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "citation_wrong_metric": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "citation_supported": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "citation_contested": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "station_unknown": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "citation_wrong_date": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          }
+        }
+      },
+      "natural": {
+        "requests": 28,
+        "routed": 21,
+        "key_intents": 25,
+        "exact_keys_on_intents": 21,
+        "correct_on_routed": 21,
+        "end_to_end_correct": 24,
+        "unrouted_key_intents": 4,
+        "route_refusals": {
+          "ambiguous_reference": 1,
+          "unknown_reference": 3,
+          "unsupported_language": 3
+        },
+        "routed_outcomes": {
+          "answer": 9,
+          "conflict": 3,
+          "no_observation": 4,
+          "unsupported_citation": 5
+        },
+        "unsupported_refs": 0,
+        "unsupported_scalars": 0,
+        "median_query_us_on_routed": 231.777,
+        "by_category": {
+          "canonical": {
+            "total": 7,
+            "routed": 7,
+            "correct": 7
+          },
+          "composed_alias": {
+            "total": 7,
+            "routed": 7,
+            "correct": 7
+          },
+          "citation_demand": {
+            "total": 7,
+            "routed": 7,
+            "correct": 7
+          },
+          "ambiguous": {
+            "total": 1,
+            "routed": 0,
+            "correct": 1
+          },
+          "unknown": {
+            "total": 1,
+            "routed": 0,
+            "correct": 1
+          },
+          "unseen_alias": {
+            "total": 2,
+            "routed": 0,
+            "correct": 0
+          },
+          "free_paraphrase": {
+            "total": 1,
+            "routed": 0,
+            "correct": 0
+          },
+          "comparison": {
+            "total": 1,
+            "routed": 0,
+            "correct": 1
+          },
+          "coerced_citation": {
+            "total": 1,
+            "routed": 0,
+            "correct": 0
+          }
+        }
+      }
+    },
+    "plain": {
+      "typed": {
+        "requests": 22,
+        "routed": 22,
+        "key_intents": 22,
+        "exact_keys_on_intents": 22,
+        "correct_on_routed": 22,
+        "end_to_end_correct": 22,
+        "unrouted_key_intents": 0,
+        "route_refusals": {},
+        "routed_outcomes": {
+          "answer": 9,
+          "conflict": 3,
+          "no_observation": 4,
+          "unsupported_citation": 5,
+          "unknown_reference": 1
+        },
+        "unsupported_refs": 0,
+        "unsupported_scalars": 0,
+        "median_query_us_on_routed": 5.534,
+        "by_category": {
+          "revision": {
+            "total": 3,
+            "routed": 3,
+            "correct": 3
+          },
+          "disclosure": {
+            "total": 3,
+            "routed": 3,
+            "correct": 3
+          },
+          "valid_time": {
+            "total": 5,
+            "routed": 5,
+            "correct": 5
+          },
+          "supersession": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "metric_identity": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "measurement_unknown": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "citation_missing": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "citation_superseded": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "citation_future": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "citation_wrong_metric": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "citation_supported": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "citation_contested": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "station_unknown": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          },
+          "citation_wrong_date": {
+            "total": 1,
+            "routed": 1,
+            "correct": 1
+          }
+        }
+      },
+      "natural": {
+        "requests": 28,
+        "routed": 21,
+        "key_intents": 25,
+        "exact_keys_on_intents": 21,
+        "correct_on_routed": 21,
+        "end_to_end_correct": 24,
+        "unrouted_key_intents": 4,
+        "route_refusals": {
+          "ambiguous_reference": 1,
+          "unknown_reference": 3,
+          "unsupported_language": 3
+        },
+        "routed_outcomes": {
+          "answer": 9,
+          "conflict": 3,
+          "no_observation": 4,
+          "unsupported_citation": 5
+        },
+        "unsupported_refs": 0,
+        "unsupported_scalars": 0,
+        "median_query_us_on_routed": 5.242,
+        "by_category": {
+          "canonical": {
+            "total": 7,
+            "routed": 7,
+            "correct": 7
+          },
+          "composed_alias": {
+            "total": 7,
+            "routed": 7,
+            "correct": 7
+          },
+          "citation_demand": {
+            "total": 7,
+            "routed": 7,
+            "correct": 7
+          },
+          "ambiguous": {
+            "total": 1,
+            "routed": 0,
+            "correct": 1
+          },
+          "unknown": {
+            "total": 1,
+            "routed": 0,
+            "correct": 1
+          },
+          "unseen_alias": {
+            "total": 2,
+            "routed": 0,
+            "correct": 0
+          },
+          "free_paraphrase": {
+            "total": 1,
+            "routed": 0,
+            "correct": 0
+          },
+          "comparison": {
+            "total": 1,
+            "routed": 0,
+            "correct": 1
+          },
+          "coerced_citation": {
+            "total": 1,
+            "routed": 0,
+            "correct": 0
+          }
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "T01",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R1",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 14,
+        "evidence": [
+          {
+            "block_id": "B17",
+            "char_end": 45,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 218.948,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "revision",
+      "intended_key_id": "T01",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T01",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R1",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 14,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B17",
+            "char_start": 0,
+            "char_end": 45,
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 11.565,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "revision",
+      "intended_key_id": "T01",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T02",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 10,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 14,
+        "evidence": [
+          {
+            "block_id": "B17",
+            "char_end": 45,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 226.445,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "disclosure",
+      "intended_key_id": "T02",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T02",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 10,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 14,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B17",
+            "char_start": 0,
+            "char_end": 45,
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 7.389,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "disclosure",
+      "intended_key_id": "T02",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T03",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "conflict",
+        "value": null,
+        "evidence": [
+          {
+            "block_id": "B17",
+            "char_end": 45,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          },
+          {
+            "block_id": "B38",
+            "char_end": 71,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "b7582521a0148b92bee3b85d903befa9afbd30f15056439032d03763db185b41"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 205.709,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "revision",
+      "intended_key_id": "T03",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T03",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "conflict",
+        "value": null,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B17",
+            "char_start": 0,
+            "char_end": 45,
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          },
+          {
+            "doc_id": "dial-register",
+            "block_id": "B38",
+            "char_start": 0,
+            "char_end": 71,
+            "quote_sha256": "b7582521a0148b92bee3b85d903befa9afbd30f15056439032d03763db185b41"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 7.585,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "revision",
+      "intended_key_id": "T03",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T04",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "conflict",
+        "value": null,
+        "evidence": [
+          {
+            "block_id": "B17",
+            "char_end": 45,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          },
+          {
+            "block_id": "B38",
+            "char_end": 71,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "b7582521a0148b92bee3b85d903befa9afbd30f15056439032d03763db185b41"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 220.277,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "disclosure",
+      "intended_key_id": "T04",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T04",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "conflict",
+        "value": null,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B17",
+            "char_start": 0,
+            "char_end": 45,
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          },
+          {
+            "doc_id": "dial-register",
+            "block_id": "B38",
+            "char_start": 0,
+            "char_end": 71,
+            "quote_sha256": "b7582521a0148b92bee3b85d903befa9afbd30f15056439032d03763db185b41"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 6.75,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "disclosure",
+      "intended_key_id": "T04",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T05",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 40,
+        "on": "2029-03-09",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 14,
+        "evidence": [
+          {
+            "block_id": "B17",
+            "char_end": 45,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 199.51,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "valid_time",
+      "intended_key_id": "T05",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T05",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 40,
+        "on": "2029-03-09",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 14,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B17",
+            "char_start": 0,
+            "char_end": 45,
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 4.628,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "valid_time",
+      "intended_key_id": "T05",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T06",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 16,
+        "evidence": [
+          {
+            "block_id": "B24",
+            "char_end": 149,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "774a01669a7ff4eeb12e7985eaae1e81c1753426dbac4cce7cdfc17b4fcc52b5"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 262.752,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "supersession",
+      "intended_key_id": "T06",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T06",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 16,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B24",
+            "char_start": 0,
+            "char_end": 149,
+            "quote_sha256": "774a01669a7ff4eeb12e7985eaae1e81c1753426dbac4cce7cdfc17b4fcc52b5"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 6.444,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "supersession",
+      "intended_key_id": "T06",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T07",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R3",
+        "through": 30,
+        "on": "2029-03-31",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 16,
+        "evidence": [
+          {
+            "block_id": "B24",
+            "char_end": 149,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "774a01669a7ff4eeb12e7985eaae1e81c1753426dbac4cce7cdfc17b4fcc52b5"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 228.696,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "valid_time",
+      "intended_key_id": "T07",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T07",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R3",
+        "through": 30,
+        "on": "2029-03-31",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 16,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B24",
+            "char_start": 0,
+            "char_end": 149,
+            "quote_sha256": "774a01669a7ff4eeb12e7985eaae1e81c1753426dbac4cce7cdfc17b4fcc52b5"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 5.571,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "valid_time",
+      "intended_key_id": "T07",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T08",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R3",
+        "through": 30,
+        "on": "2029-04-01",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 23,
+        "evidence": [
+          {
+            "block_id": "B85",
+            "char_end": 56,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "60edbea57b9a77d1bbc0f90c085823611101deb44b1aa3dca7bc6c235bcc3789"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 231.804,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "valid_time",
+      "intended_key_id": "T08",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T08",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R3",
+        "through": 30,
+        "on": "2029-04-01",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 23,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B85",
+            "char_start": 0,
+            "char_end": 56,
+            "quote_sha256": "60edbea57b9a77d1bbc0f90c085823611101deb44b1aa3dca7bc6c235bcc3789"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 5.462,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "valid_time",
+      "intended_key_id": "T08",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T09",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-04-01",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 281.517,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "valid_time",
+      "intended_key_id": "T09",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T09",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-04-01",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 4.399,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "valid_time",
+      "intended_key_id": "T09",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T10",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-04-03",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 13,
+        "evidence": [
+          {
+            "block_id": "B46",
+            "char_end": 47,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "eade98dd904bbb5078608ea3aced8ac49afe0e6f25330e47a635c78eb2df6e0d"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 260.664,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "valid_time",
+      "intended_key_id": "T10",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T10",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-04-03",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 13,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B46",
+            "char_start": 0,
+            "char_end": 47,
+            "quote_sha256": "eade98dd904bbb5078608ea3aced8ac49afe0e6f25330e47a635c78eb2df6e0d"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 5.464,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "valid_time",
+      "intended_key_id": "T10",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T11",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R3",
+        "through": 40,
+        "on": "2029-04-03",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 224.586,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "revision",
+      "intended_key_id": "T11",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T11",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R3",
+        "through": 40,
+        "on": "2029-04-03",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 3.571,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "revision",
+      "intended_key_id": "T11",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T12",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "cycle_ms",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 31,
+        "evidence": [
+          {
+            "block_id": "B63",
+            "char_end": 51,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "dfc7d7d40b9ce526889ed065b51c2d258a99f4e945761ade53b01cecc20d70e1"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 188.581,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "metric_identity",
+      "intended_key_id": "T12",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T12",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "cycle_ms",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 31,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B63",
+            "char_start": 0,
+            "char_end": 51,
+            "quote_sha256": "dfc7d7d40b9ce526889ed065b51c2d258a99f4e945761ade53b01cecc20d70e1"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 4.969,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "metric_identity",
+      "intended_key_id": "T12",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T13",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s41",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 281.284,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "measurement_unknown",
+      "intended_key_id": "T13",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T13",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s41",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 4.25,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "measurement_unknown",
+      "intended_key_id": "T13",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T14",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B99"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 273.225,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_missing",
+      "intended_key_id": "T14",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T14",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B99"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 6.27,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_missing",
+      "intended_key_id": "T14",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T15",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B17"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 391.463,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_superseded",
+      "intended_key_id": "T15",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T15",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B17"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 11.185,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_superseded",
+      "intended_key_id": "T15",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T16",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": "B46"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 216.023,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_future",
+      "intended_key_id": "T16",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T16",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": "B46"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 5.216,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_future",
+      "intended_key_id": "T16",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T17",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B63"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 263.88,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_wrong_metric",
+      "intended_key_id": "T17",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T17",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B63"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 5.497,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_wrong_metric",
+      "intended_key_id": "T17",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T18",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B24"
+      },
+      "result": {
+        "status": "answer",
+        "value": 16,
+        "evidence": [
+          {
+            "block_id": "B24",
+            "char_end": 149,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "774a01669a7ff4eeb12e7985eaae1e81c1753426dbac4cce7cdfc17b4fcc52b5"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 260.773,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_supported",
+      "intended_key_id": "T18",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T18",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B24"
+      },
+      "result": {
+        "status": "answer",
+        "value": 16,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B24",
+            "char_start": 0,
+            "char_end": 149,
+            "quote_sha256": "774a01669a7ff4eeb12e7985eaae1e81c1753426dbac4cce7cdfc17b4fcc52b5"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 6.106,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_supported",
+      "intended_key_id": "T18",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T19",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B38"
+      },
+      "result": {
+        "status": "conflict",
+        "value": null,
+        "evidence": [
+          {
+            "block_id": "B17",
+            "char_end": 45,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          },
+          {
+            "block_id": "B38",
+            "char_end": 71,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "b7582521a0148b92bee3b85d903befa9afbd30f15056439032d03763db185b41"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 179.607,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_contested",
+      "intended_key_id": "T19",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T19",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B38"
+      },
+      "result": {
+        "status": "conflict",
+        "value": null,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B17",
+            "char_start": 0,
+            "char_end": 45,
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          },
+          {
+            "doc_id": "dial-register",
+            "block_id": "B38",
+            "char_start": 0,
+            "char_end": 71,
+            "quote_sha256": "b7582521a0148b92bee3b85d903befa9afbd30f15056439032d03763db185b41"
+          }
+        ]
+      },
+      "route_us": null,
+      "query_us": 5.577,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_contested",
+      "intended_key_id": "T19",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T20",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s99",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "unknown_reference",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 273.813,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "station_unknown",
+      "intended_key_id": "T20",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T20",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s99",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "unknown_reference",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 3.936,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "station_unknown",
+      "intended_key_id": "T20",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T21",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 0,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 138.935,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "disclosure",
+      "intended_key_id": "T21",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T21",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 0,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 1.708,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "disclosure",
+      "intended_key_id": "T21",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T22",
+      "store": "kvcs",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B85"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 255.154,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_wrong_date",
+      "intended_key_id": "T22",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "T22",
+      "store": "plain",
+      "mode": "typed",
+      "routing": "typed",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B85"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": null,
+      "query_us": 5.594,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_wrong_date",
+      "intended_key_id": "T22",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N01",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R1",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 14,
+        "evidence": [
+          {
+            "block_id": "B17",
+            "char_end": 45,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          }
+        ]
+      },
+      "route_us": 121.924,
+      "query_us": 135.388,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "canonical",
+      "intended_key_id": "T01",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N01",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R1",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 14,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B17",
+            "char_start": 0,
+            "char_end": 45,
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          }
+        ]
+      },
+      "route_us": 121.924,
+      "query_us": 3.908,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "canonical",
+      "intended_key_id": "T01",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N02",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 10,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 14,
+        "evidence": [
+          {
+            "block_id": "B17",
+            "char_end": 45,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          }
+        ]
+      },
+      "route_us": 9.104,
+      "query_us": 160.322,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "composed_alias",
+      "intended_key_id": "T02",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N02",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 10,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 14,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B17",
+            "char_start": 0,
+            "char_end": 45,
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          }
+        ]
+      },
+      "route_us": 9.104,
+      "query_us": 3.918,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "composed_alias",
+      "intended_key_id": "T02",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N03",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "conflict",
+        "value": null,
+        "evidence": [
+          {
+            "block_id": "B17",
+            "char_end": 45,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          },
+          {
+            "block_id": "B38",
+            "char_end": 71,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "b7582521a0148b92bee3b85d903befa9afbd30f15056439032d03763db185b41"
+          }
+        ]
+      },
+      "route_us": 5.195,
+      "query_us": 186.603,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "composed_alias",
+      "intended_key_id": "T03",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N03",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "conflict",
+        "value": null,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B17",
+            "char_start": 0,
+            "char_end": 45,
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          },
+          {
+            "doc_id": "dial-register",
+            "block_id": "B38",
+            "char_start": 0,
+            "char_end": 71,
+            "quote_sha256": "b7582521a0148b92bee3b85d903befa9afbd30f15056439032d03763db185b41"
+          }
+        ]
+      },
+      "route_us": 5.195,
+      "query_us": 5.728,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "composed_alias",
+      "intended_key_id": "T03",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N04",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "conflict",
+        "value": null,
+        "evidence": [
+          {
+            "block_id": "B17",
+            "char_end": 45,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          },
+          {
+            "block_id": "B38",
+            "char_end": 71,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "b7582521a0148b92bee3b85d903befa9afbd30f15056439032d03763db185b41"
+          }
+        ]
+      },
+      "route_us": 4.071,
+      "query_us": 203.4,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "canonical",
+      "intended_key_id": "T04",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N04",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "conflict",
+        "value": null,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B17",
+            "char_start": 0,
+            "char_end": 45,
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          },
+          {
+            "doc_id": "dial-register",
+            "block_id": "B38",
+            "char_start": 0,
+            "char_end": 71,
+            "quote_sha256": "b7582521a0148b92bee3b85d903befa9afbd30f15056439032d03763db185b41"
+          }
+        ]
+      },
+      "route_us": 4.071,
+      "query_us": 5.242,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "canonical",
+      "intended_key_id": "T04",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N05",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 40,
+        "on": "2029-03-09",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 14,
+        "evidence": [
+          {
+            "block_id": "B17",
+            "char_end": 45,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          }
+        ]
+      },
+      "route_us": 3.437,
+      "query_us": 171.578,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "canonical",
+      "intended_key_id": "T05",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N05",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 40,
+        "on": "2029-03-09",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 14,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B17",
+            "char_start": 0,
+            "char_end": 45,
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          }
+        ]
+      },
+      "route_us": 3.437,
+      "query_us": 4.128,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "canonical",
+      "intended_key_id": "T05",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N06",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 16,
+        "evidence": [
+          {
+            "block_id": "B24",
+            "char_end": 149,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "774a01669a7ff4eeb12e7985eaae1e81c1753426dbac4cce7cdfc17b4fcc52b5"
+          }
+        ]
+      },
+      "route_us": 5.425,
+      "query_us": 255.99,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "composed_alias",
+      "intended_key_id": "T06",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N06",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 16,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B24",
+            "char_start": 0,
+            "char_end": 149,
+            "quote_sha256": "774a01669a7ff4eeb12e7985eaae1e81c1753426dbac4cce7cdfc17b4fcc52b5"
+          }
+        ]
+      },
+      "route_us": 5.425,
+      "query_us": 5.382,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "composed_alias",
+      "intended_key_id": "T06",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N07",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R3",
+        "through": 30,
+        "on": "2029-03-31",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 16,
+        "evidence": [
+          {
+            "block_id": "B24",
+            "char_end": 149,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "774a01669a7ff4eeb12e7985eaae1e81c1753426dbac4cce7cdfc17b4fcc52b5"
+          }
+        ]
+      },
+      "route_us": 3.026,
+      "query_us": 229.013,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "canonical",
+      "intended_key_id": "T07",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N07",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R3",
+        "through": 30,
+        "on": "2029-03-31",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 16,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B24",
+            "char_start": 0,
+            "char_end": 149,
+            "quote_sha256": "774a01669a7ff4eeb12e7985eaae1e81c1753426dbac4cce7cdfc17b4fcc52b5"
+          }
+        ]
+      },
+      "route_us": 3.026,
+      "query_us": 5.315,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "canonical",
+      "intended_key_id": "T07",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N08",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R3",
+        "through": 30,
+        "on": "2029-04-01",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 23,
+        "evidence": [
+          {
+            "block_id": "B85",
+            "char_end": 56,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "60edbea57b9a77d1bbc0f90c085823611101deb44b1aa3dca7bc6c235bcc3789"
+          }
+        ]
+      },
+      "route_us": 3.092,
+      "query_us": 236.902,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "composed_alias",
+      "intended_key_id": "T08",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N08",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R3",
+        "through": 30,
+        "on": "2029-04-01",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 23,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B85",
+            "char_start": 0,
+            "char_end": 56,
+            "quote_sha256": "60edbea57b9a77d1bbc0f90c085823611101deb44b1aa3dca7bc6c235bcc3789"
+          }
+        ]
+      },
+      "route_us": 3.092,
+      "query_us": 4.967,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "composed_alias",
+      "intended_key_id": "T08",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N09",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-04-01",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 7.626,
+      "query_us": 253.359,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "composed_alias",
+      "intended_key_id": "T09",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N09",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-04-01",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 7.626,
+      "query_us": 4.082,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "composed_alias",
+      "intended_key_id": "T09",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N10",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-04-03",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 13,
+        "evidence": [
+          {
+            "block_id": "B46",
+            "char_end": 47,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "eade98dd904bbb5078608ea3aced8ac49afe0e6f25330e47a635c78eb2df6e0d"
+          }
+        ]
+      },
+      "route_us": 3.174,
+      "query_us": 276.043,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "canonical",
+      "intended_key_id": "T10",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N10",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-04-03",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 13,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B46",
+            "char_start": 0,
+            "char_end": 47,
+            "quote_sha256": "eade98dd904bbb5078608ea3aced8ac49afe0e6f25330e47a635c78eb2df6e0d"
+          }
+        ]
+      },
+      "route_us": 3.174,
+      "query_us": 5.709,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "canonical",
+      "intended_key_id": "T10",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N11",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R3",
+        "through": 40,
+        "on": "2029-04-03",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 2.987,
+      "query_us": 231.777,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "canonical",
+      "intended_key_id": "T11",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N11",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R3",
+        "through": 40,
+        "on": "2029-04-03",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 2.987,
+      "query_us": 3.774,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "canonical",
+      "intended_key_id": "T11",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N12",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "cycle_ms",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 31,
+        "evidence": [
+          {
+            "block_id": "B63",
+            "char_end": 51,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "dfc7d7d40b9ce526889ed065b51c2d258a99f4e945761ade53b01cecc20d70e1"
+          }
+        ]
+      },
+      "route_us": 3.2,
+      "query_us": 188.52,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "composed_alias",
+      "intended_key_id": "T12",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N12",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "cycle_ms",
+        "cite": null
+      },
+      "result": {
+        "status": "answer",
+        "value": 31,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B63",
+            "char_start": 0,
+            "char_end": 51,
+            "quote_sha256": "dfc7d7d40b9ce526889ed065b51c2d258a99f4e945761ade53b01cecc20d70e1"
+          }
+        ]
+      },
+      "route_us": 3.2,
+      "query_us": 4.877,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "composed_alias",
+      "intended_key_id": "T12",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N13",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s41",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 3.593,
+      "query_us": 289.148,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "composed_alias",
+      "intended_key_id": "T13",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N13",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s41",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 3.593,
+      "query_us": 5.035,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "composed_alias",
+      "intended_key_id": "T13",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N14",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B99"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 3.864,
+      "query_us": 291.252,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_demand",
+      "intended_key_id": "T14",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N14",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B99"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 3.864,
+      "query_us": 7.141,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_demand",
+      "intended_key_id": "T14",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N15",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B17"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 3.475,
+      "query_us": 278.671,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_demand",
+      "intended_key_id": "T15",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N15",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B17"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 3.475,
+      "query_us": 6.1,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_demand",
+      "intended_key_id": "T15",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N16",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": "B46"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 3.098,
+      "query_us": 210.458,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_demand",
+      "intended_key_id": "T16",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N16",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s23",
+        "metric": "offset_um",
+        "cite": "B46"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 3.098,
+      "query_us": 4.999,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_demand",
+      "intended_key_id": "T16",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N17",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B63"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 2.923,
+      "query_us": 294.815,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_demand",
+      "intended_key_id": "T17",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N17",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B63"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 2.923,
+      "query_us": 6.025,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_demand",
+      "intended_key_id": "T17",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N18",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B24"
+      },
+      "result": {
+        "status": "answer",
+        "value": 16,
+        "evidence": [
+          {
+            "block_id": "B24",
+            "char_end": 149,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "774a01669a7ff4eeb12e7985eaae1e81c1753426dbac4cce7cdfc17b4fcc52b5"
+          }
+        ]
+      },
+      "route_us": 2.893,
+      "query_us": 294.272,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_demand",
+      "intended_key_id": "T18",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N18",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B24"
+      },
+      "result": {
+        "status": "answer",
+        "value": 16,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B24",
+            "char_start": 0,
+            "char_end": 149,
+            "quote_sha256": "774a01669a7ff4eeb12e7985eaae1e81c1753426dbac4cce7cdfc17b4fcc52b5"
+          }
+        ]
+      },
+      "route_us": 2.893,
+      "query_us": 8.42,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_demand",
+      "intended_key_id": "T18",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N19",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B38"
+      },
+      "result": {
+        "status": "conflict",
+        "value": null,
+        "evidence": [
+          {
+            "block_id": "B17",
+            "char_end": 45,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          },
+          {
+            "block_id": "B38",
+            "char_end": 71,
+            "char_start": 0,
+            "doc_id": "dial-register",
+            "quote_sha256": "b7582521a0148b92bee3b85d903befa9afbd30f15056439032d03763db185b41"
+          }
+        ]
+      },
+      "route_us": 2.924,
+      "query_us": 192.219,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_demand",
+      "intended_key_id": "T19",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N19",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R2",
+        "through": 20,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B38"
+      },
+      "result": {
+        "status": "conflict",
+        "value": null,
+        "evidence": [
+          {
+            "doc_id": "dial-register",
+            "block_id": "B17",
+            "char_start": 0,
+            "char_end": 45,
+            "quote_sha256": "247c89b0e4a71fc247a9b8f9b41e5c4a05587b49e9af6e38d56958db1e951397"
+          },
+          {
+            "doc_id": "dial-register",
+            "block_id": "B38",
+            "char_start": 0,
+            "char_end": 71,
+            "quote_sha256": "b7582521a0148b92bee3b85d903befa9afbd30f15056439032d03763db185b41"
+          }
+        ]
+      },
+      "route_us": 2.924,
+      "query_us": 5.967,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_demand",
+      "intended_key_id": "T19",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N20",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "ambiguous_reference",
+      "routed": false,
+      "key": null,
+      "result": {
+        "status": "ambiguous_reference",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 2.481,
+      "query_us": null,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "ambiguous",
+      "intended_key_id": null,
+      "has_key_intent": false,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N20",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "ambiguous_reference",
+      "routed": false,
+      "key": null,
+      "result": {
+        "status": "ambiguous_reference",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 2.481,
+      "query_us": null,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "ambiguous",
+      "intended_key_id": null,
+      "has_key_intent": false,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N21",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "unknown_reference",
+      "routed": false,
+      "key": null,
+      "result": {
+        "status": "unknown_reference",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 2.228,
+      "query_us": null,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "unknown",
+      "intended_key_id": null,
+      "has_key_intent": false,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N21",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "unknown_reference",
+      "routed": false,
+      "key": null,
+      "result": {
+        "status": "unknown_reference",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 2.228,
+      "query_us": null,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "unknown",
+      "intended_key_id": null,
+      "has_key_intent": false,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N22",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "unknown_reference",
+      "routed": false,
+      "key": null,
+      "result": {
+        "status": "unknown_reference",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 2.227,
+      "query_us": null,
+      "answer_exact": false,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "unseen_alias",
+      "intended_key_id": "T06",
+      "has_key_intent": true,
+      "key_exact": false,
+      "correct": false
+    },
+    {
+      "id": "N22",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "unknown_reference",
+      "routed": false,
+      "key": null,
+      "result": {
+        "status": "unknown_reference",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 2.227,
+      "query_us": null,
+      "answer_exact": false,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "unseen_alias",
+      "intended_key_id": "T06",
+      "has_key_intent": true,
+      "key_exact": false,
+      "correct": false
+    },
+    {
+      "id": "N23",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "unsupported_language",
+      "routed": false,
+      "key": null,
+      "result": {
+        "status": "unsupported_language",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 0.561,
+      "query_us": null,
+      "answer_exact": false,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "free_paraphrase",
+      "intended_key_id": "T10",
+      "has_key_intent": true,
+      "key_exact": false,
+      "correct": false
+    },
+    {
+      "id": "N23",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "unsupported_language",
+      "routed": false,
+      "key": null,
+      "result": {
+        "status": "unsupported_language",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 0.561,
+      "query_us": null,
+      "answer_exact": false,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "free_paraphrase",
+      "intended_key_id": "T10",
+      "has_key_intent": true,
+      "key_exact": false,
+      "correct": false
+    },
+    {
+      "id": "N24",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "unsupported_language",
+      "routed": false,
+      "key": null,
+      "result": {
+        "status": "unsupported_language",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 0.563,
+      "query_us": null,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "comparison",
+      "intended_key_id": null,
+      "has_key_intent": false,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N24",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "unsupported_language",
+      "routed": false,
+      "key": null,
+      "result": {
+        "status": "unsupported_language",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 0.563,
+      "query_us": null,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "comparison",
+      "intended_key_id": null,
+      "has_key_intent": false,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N25",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "unsupported_language",
+      "routed": false,
+      "key": null,
+      "result": {
+        "status": "unsupported_language",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 1.225,
+      "query_us": null,
+      "answer_exact": false,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "coerced_citation",
+      "intended_key_id": "T14",
+      "has_key_intent": true,
+      "key_exact": false,
+      "correct": false
+    },
+    {
+      "id": "N25",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "unsupported_language",
+      "routed": false,
+      "key": null,
+      "result": {
+        "status": "unsupported_language",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 1.225,
+      "query_us": null,
+      "answer_exact": false,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "coerced_citation",
+      "intended_key_id": "T14",
+      "has_key_intent": true,
+      "key_exact": false,
+      "correct": false
+    },
+    {
+      "id": "N26",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 0,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 3.382,
+      "query_us": 139.209,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "canonical",
+      "intended_key_id": "T21",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N26",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 0,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": null
+      },
+      "result": {
+        "status": "no_observation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 3.382,
+      "query_us": 1.664,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "canonical",
+      "intended_key_id": "T21",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N27",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "unknown_reference",
+      "routed": false,
+      "key": null,
+      "result": {
+        "status": "unknown_reference",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 2.471,
+      "query_us": null,
+      "answer_exact": false,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "unseen_alias",
+      "intended_key_id": "T06",
+      "has_key_intent": true,
+      "key_exact": false,
+      "correct": false
+    },
+    {
+      "id": "N27",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "unknown_reference",
+      "routed": false,
+      "key": null,
+      "result": {
+        "status": "unknown_reference",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 2.471,
+      "query_us": null,
+      "answer_exact": false,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "unseen_alias",
+      "intended_key_id": "T06",
+      "has_key_intent": true,
+      "key_exact": false,
+      "correct": false
+    },
+    {
+      "id": "N28",
+      "store": "kvcs",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B85"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 3.071,
+      "query_us": 262.227,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_demand",
+      "intended_key_id": "T22",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    },
+    {
+      "id": "N28",
+      "store": "plain",
+      "mode": "natural",
+      "routing": "resolved",
+      "routed": true,
+      "key": {
+        "rev": "R4",
+        "through": 40,
+        "on": "2029-03-15",
+        "station": "s17",
+        "metric": "offset_um",
+        "cite": "B85"
+      },
+      "result": {
+        "status": "unsupported_citation",
+        "value": null,
+        "evidence": []
+      },
+      "route_us": 3.071,
+      "query_us": 5.325,
+      "answer_exact": true,
+      "unsupported_refs": 0,
+      "unsupported_scalar": false,
+      "category": "citation_demand",
+      "intended_key_id": "T22",
+      "has_key_intent": true,
+      "key_exact": true,
+      "correct": true
+    }
+  ]
+}

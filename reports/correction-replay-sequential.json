@@ -1,0 +1,1959 @@
+{
+  "checks_passed": {
+    "kvcs_gold_match": 7,
+    "kvcs_matches_physical_prefix": 7,
+    "table_gold_match": 7,
+    "table_matches_kvcs": 7
+  },
+  "fixture_sha256": "e73d9d83e8ac6e6a0e5ac01f737e992acfd94e41e090dc057d257c11ef6ec7a4",
+  "passed": true,
+  "queries": [
+    {
+      "horizon": 1,
+      "kvcs": {
+        "cards": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v1",
+              "char_end": 56,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+            },
+            "ordinal": 1,
+            "status": "CLAIMED"
+          }
+        },
+        "reviews": {},
+        "transitions": {}
+      },
+      "kvcs_gold_match": true,
+      "kvcs_matches_physical_prefix": true,
+      "table": {
+        "cards": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v1",
+              "char_end": 56,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+            },
+            "ordinal": 1,
+            "status": "CLAIMED"
+          }
+        },
+        "reviews": {},
+        "transitions": {}
+      },
+      "table_gold_match": true,
+      "table_matches_kvcs": true
+    },
+    {
+      "horizon": 2,
+      "kvcs": {
+        "cards": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v1",
+              "char_end": 56,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+            },
+            "ordinal": 1,
+            "status": "CLAIMED"
+          },
+          "independent": {
+            "evidence": {
+              "block_id": "independent",
+              "char_end": 46,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "e137d1f70b6611b215890077b950e988d0bacb307ccd90af4fbfbaafda34d835"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v1",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          }
+        },
+        "reviews": {},
+        "transitions": {}
+      },
+      "kvcs_gold_match": true,
+      "kvcs_matches_physical_prefix": true,
+      "table": {
+        "cards": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v1",
+              "char_end": 56,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+            },
+            "ordinal": 1,
+            "status": "CLAIMED"
+          },
+          "independent": {
+            "evidence": {
+              "block_id": "independent",
+              "char_end": 46,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "e137d1f70b6611b215890077b950e988d0bacb307ccd90af4fbfbaafda34d835"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v1",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          }
+        },
+        "reviews": {},
+        "transitions": {}
+      },
+      "table_gold_match": true,
+      "table_matches_kvcs": true
+    },
+    {
+      "horizon": 3,
+      "kvcs": {
+        "cards": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v1",
+              "char_end": 56,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+            },
+            "ordinal": 1,
+            "status": "CLAIMED"
+          },
+          "independent": {
+            "evidence": {
+              "block_id": "independent",
+              "char_end": 46,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "e137d1f70b6611b215890077b950e988d0bacb307ccd90af4fbfbaafda34d835"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v1",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "rollup": {
+            "evidence": {
+              "block_id": "rollup",
+              "char_end": 63,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+            },
+            "ordinal": 3,
+            "status": "CLAIMED"
+          }
+        },
+        "reviews": {},
+        "transitions": {}
+      },
+      "kvcs_gold_match": true,
+      "kvcs_matches_physical_prefix": true,
+      "table": {
+        "cards": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v1",
+              "char_end": 56,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+            },
+            "ordinal": 1,
+            "status": "CLAIMED"
+          },
+          "independent": {
+            "evidence": {
+              "block_id": "independent",
+              "char_end": 46,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "e137d1f70b6611b215890077b950e988d0bacb307ccd90af4fbfbaafda34d835"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v1",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "rollup": {
+            "evidence": {
+              "block_id": "rollup",
+              "char_end": 63,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+            },
+            "ordinal": 3,
+            "status": "CLAIMED"
+          }
+        },
+        "reviews": {},
+        "transitions": {}
+      },
+      "table_gold_match": true,
+      "table_matches_kvcs": true
+    },
+    {
+      "horizon": 4,
+      "kvcs": {
+        "cards": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v1",
+              "char_end": 56,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+            },
+            "ordinal": 1,
+            "status": "SUPERSEDED"
+          },
+          "bound-v2": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4,
+            "status": "CLAIMED"
+          },
+          "independent": {
+            "evidence": {
+              "block_id": "independent",
+              "char_end": 46,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "e137d1f70b6611b215890077b950e988d0bacb307ccd90af4fbfbaafda34d835"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v1",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "rollup": {
+            "evidence": {
+              "block_id": "rollup",
+              "char_end": 63,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+            },
+            "ordinal": 3,
+            "status": "CLAIMED"
+          }
+        },
+        "reviews": {
+          "bound-v1": {
+            "edges": [
+              [
+                "bound-v1",
+                "note-v1"
+              ],
+              [
+                "note-v1",
+                "rollup"
+              ]
+            ],
+            "historically_affected": [
+              "note-v1",
+              "rollup"
+            ],
+            "needs_review": {
+              "note-v1": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v1",
+                    "char_end": 56,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+                  },
+                  "id": "bound-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                }
+              ],
+              "rollup": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v1",
+                    "char_end": 56,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+                  },
+                  "id": "bound-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "rollup",
+                    "char_end": 63,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+                  },
+                  "id": "rollup"
+                }
+              ]
+            }
+          }
+        },
+        "transitions": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4
+          }
+        }
+      },
+      "kvcs_gold_match": true,
+      "kvcs_matches_physical_prefix": true,
+      "table": {
+        "cards": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v1",
+              "char_end": 56,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+            },
+            "ordinal": 1,
+            "status": "SUPERSEDED"
+          },
+          "bound-v2": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4,
+            "status": "CLAIMED"
+          },
+          "independent": {
+            "evidence": {
+              "block_id": "independent",
+              "char_end": 46,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "e137d1f70b6611b215890077b950e988d0bacb307ccd90af4fbfbaafda34d835"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v1",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "rollup": {
+            "evidence": {
+              "block_id": "rollup",
+              "char_end": 63,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+            },
+            "ordinal": 3,
+            "status": "CLAIMED"
+          }
+        },
+        "reviews": {
+          "bound-v1": {
+            "edges": [
+              [
+                "bound-v1",
+                "note-v1"
+              ],
+              [
+                "note-v1",
+                "rollup"
+              ]
+            ],
+            "historically_affected": [
+              "note-v1",
+              "rollup"
+            ],
+            "needs_review": {
+              "note-v1": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v1",
+                    "char_end": 56,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+                  },
+                  "id": "bound-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                }
+              ],
+              "rollup": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v1",
+                    "char_end": 56,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+                  },
+                  "id": "bound-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "rollup",
+                    "char_end": 63,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+                  },
+                  "id": "rollup"
+                }
+              ]
+            }
+          }
+        },
+        "transitions": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4
+          }
+        }
+      },
+      "table_gold_match": true,
+      "table_matches_kvcs": true
+    },
+    {
+      "horizon": 5,
+      "kvcs": {
+        "cards": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v1",
+              "char_end": 56,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+            },
+            "ordinal": 1,
+            "status": "SUPERSEDED"
+          },
+          "bound-v2": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4,
+            "status": "CLAIMED"
+          },
+          "independent": {
+            "evidence": {
+              "block_id": "independent",
+              "char_end": 46,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "e137d1f70b6611b215890077b950e988d0bacb307ccd90af4fbfbaafda34d835"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v1",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+            },
+            "ordinal": 2,
+            "status": "SUPERSEDED"
+          },
+          "note-v2": {
+            "evidence": {
+              "block_id": "note-v2",
+              "char_end": 55,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+            },
+            "ordinal": 5,
+            "status": "CLAIMED"
+          },
+          "rollup": {
+            "evidence": {
+              "block_id": "rollup",
+              "char_end": 63,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+            },
+            "ordinal": 3,
+            "status": "CLAIMED"
+          }
+        },
+        "reviews": {
+          "bound-v1": {
+            "edges": [
+              [
+                "bound-v1",
+                "note-v1"
+              ],
+              [
+                "note-v1",
+                "rollup"
+              ]
+            ],
+            "historically_affected": [
+              "note-v1",
+              "rollup"
+            ],
+            "needs_review": {
+              "rollup": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v1",
+                    "char_end": 56,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+                  },
+                  "id": "bound-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "rollup",
+                    "char_end": 63,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+                  },
+                  "id": "rollup"
+                }
+              ]
+            }
+          },
+          "note-v1": {
+            "edges": [
+              [
+                "note-v1",
+                "rollup"
+              ]
+            ],
+            "historically_affected": [
+              "rollup"
+            ],
+            "needs_review": {
+              "rollup": [
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "rollup",
+                    "char_end": 63,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+                  },
+                  "id": "rollup"
+                }
+              ]
+            }
+          }
+        },
+        "transitions": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v2",
+              "char_end": 55,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+            },
+            "ordinal": 5
+          }
+        }
+      },
+      "kvcs_gold_match": true,
+      "kvcs_matches_physical_prefix": true,
+      "table": {
+        "cards": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v1",
+              "char_end": 56,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+            },
+            "ordinal": 1,
+            "status": "SUPERSEDED"
+          },
+          "bound-v2": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4,
+            "status": "CLAIMED"
+          },
+          "independent": {
+            "evidence": {
+              "block_id": "independent",
+              "char_end": 46,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "e137d1f70b6611b215890077b950e988d0bacb307ccd90af4fbfbaafda34d835"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v1",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+            },
+            "ordinal": 2,
+            "status": "SUPERSEDED"
+          },
+          "note-v2": {
+            "evidence": {
+              "block_id": "note-v2",
+              "char_end": 55,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+            },
+            "ordinal": 5,
+            "status": "CLAIMED"
+          },
+          "rollup": {
+            "evidence": {
+              "block_id": "rollup",
+              "char_end": 63,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+            },
+            "ordinal": 3,
+            "status": "CLAIMED"
+          }
+        },
+        "reviews": {
+          "bound-v1": {
+            "edges": [
+              [
+                "bound-v1",
+                "note-v1"
+              ],
+              [
+                "note-v1",
+                "rollup"
+              ]
+            ],
+            "historically_affected": [
+              "note-v1",
+              "rollup"
+            ],
+            "needs_review": {
+              "rollup": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v1",
+                    "char_end": 56,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+                  },
+                  "id": "bound-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "rollup",
+                    "char_end": 63,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+                  },
+                  "id": "rollup"
+                }
+              ]
+            }
+          },
+          "note-v1": {
+            "edges": [
+              [
+                "note-v1",
+                "rollup"
+              ]
+            ],
+            "historically_affected": [
+              "rollup"
+            ],
+            "needs_review": {
+              "rollup": [
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "rollup",
+                    "char_end": 63,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+                  },
+                  "id": "rollup"
+                }
+              ]
+            }
+          }
+        },
+        "transitions": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v2",
+              "char_end": 55,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+            },
+            "ordinal": 5
+          }
+        }
+      },
+      "table_gold_match": true,
+      "table_matches_kvcs": true
+    },
+    {
+      "horizon": 6,
+      "kvcs": {
+        "cards": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v1",
+              "char_end": 56,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+            },
+            "ordinal": 1,
+            "status": "SUPERSEDED"
+          },
+          "bound-v2": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4,
+            "status": "SUPERSEDED"
+          },
+          "bound-v3": {
+            "evidence": {
+              "block_id": "bound-v3",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "c2c8843875f6a04e325610bfc3e32ebc0efced007689d0ac854a6b36bef9e0bc"
+            },
+            "ordinal": 6,
+            "status": "CLAIMED"
+          },
+          "independent": {
+            "evidence": {
+              "block_id": "independent",
+              "char_end": 46,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "e137d1f70b6611b215890077b950e988d0bacb307ccd90af4fbfbaafda34d835"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v1",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+            },
+            "ordinal": 2,
+            "status": "SUPERSEDED"
+          },
+          "note-v2": {
+            "evidence": {
+              "block_id": "note-v2",
+              "char_end": 55,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+            },
+            "ordinal": 5,
+            "status": "CLAIMED"
+          },
+          "rollup": {
+            "evidence": {
+              "block_id": "rollup",
+              "char_end": 63,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+            },
+            "ordinal": 3,
+            "status": "CLAIMED"
+          }
+        },
+        "reviews": {
+          "bound-v1": {
+            "edges": [
+              [
+                "bound-v1",
+                "note-v1"
+              ],
+              [
+                "note-v1",
+                "rollup"
+              ]
+            ],
+            "historically_affected": [
+              "note-v1",
+              "rollup"
+            ],
+            "needs_review": {
+              "rollup": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v1",
+                    "char_end": 56,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+                  },
+                  "id": "bound-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "rollup",
+                    "char_end": 63,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+                  },
+                  "id": "rollup"
+                }
+              ]
+            }
+          },
+          "bound-v2": {
+            "edges": [
+              [
+                "bound-v2",
+                "note-v2"
+              ]
+            ],
+            "historically_affected": [
+              "note-v2"
+            ],
+            "needs_review": {
+              "note-v2": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v2",
+                    "char_end": 52,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+                  },
+                  "id": "bound-v2"
+                },
+                {
+                  "evidence": {
+                    "block_id": "note-v2",
+                    "char_end": 55,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+                  },
+                  "id": "note-v2"
+                }
+              ]
+            }
+          },
+          "note-v1": {
+            "edges": [
+              [
+                "note-v1",
+                "rollup"
+              ]
+            ],
+            "historically_affected": [
+              "rollup"
+            ],
+            "needs_review": {
+              "rollup": [
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "rollup",
+                    "char_end": 63,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+                  },
+                  "id": "rollup"
+                }
+              ]
+            }
+          }
+        },
+        "transitions": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4
+          },
+          "bound-v2": {
+            "evidence": {
+              "block_id": "bound-v3",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "c2c8843875f6a04e325610bfc3e32ebc0efced007689d0ac854a6b36bef9e0bc"
+            },
+            "ordinal": 6
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v2",
+              "char_end": 55,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+            },
+            "ordinal": 5
+          }
+        }
+      },
+      "kvcs_gold_match": true,
+      "kvcs_matches_physical_prefix": true,
+      "table": {
+        "cards": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v1",
+              "char_end": 56,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+            },
+            "ordinal": 1,
+            "status": "SUPERSEDED"
+          },
+          "bound-v2": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4,
+            "status": "SUPERSEDED"
+          },
+          "bound-v3": {
+            "evidence": {
+              "block_id": "bound-v3",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "c2c8843875f6a04e325610bfc3e32ebc0efced007689d0ac854a6b36bef9e0bc"
+            },
+            "ordinal": 6,
+            "status": "CLAIMED"
+          },
+          "independent": {
+            "evidence": {
+              "block_id": "independent",
+              "char_end": 46,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "e137d1f70b6611b215890077b950e988d0bacb307ccd90af4fbfbaafda34d835"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v1",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+            },
+            "ordinal": 2,
+            "status": "SUPERSEDED"
+          },
+          "note-v2": {
+            "evidence": {
+              "block_id": "note-v2",
+              "char_end": 55,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+            },
+            "ordinal": 5,
+            "status": "CLAIMED"
+          },
+          "rollup": {
+            "evidence": {
+              "block_id": "rollup",
+              "char_end": 63,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+            },
+            "ordinal": 3,
+            "status": "CLAIMED"
+          }
+        },
+        "reviews": {
+          "bound-v1": {
+            "edges": [
+              [
+                "bound-v1",
+                "note-v1"
+              ],
+              [
+                "note-v1",
+                "rollup"
+              ]
+            ],
+            "historically_affected": [
+              "note-v1",
+              "rollup"
+            ],
+            "needs_review": {
+              "rollup": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v1",
+                    "char_end": 56,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+                  },
+                  "id": "bound-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "rollup",
+                    "char_end": 63,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+                  },
+                  "id": "rollup"
+                }
+              ]
+            }
+          },
+          "bound-v2": {
+            "edges": [
+              [
+                "bound-v2",
+                "note-v2"
+              ]
+            ],
+            "historically_affected": [
+              "note-v2"
+            ],
+            "needs_review": {
+              "note-v2": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v2",
+                    "char_end": 52,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+                  },
+                  "id": "bound-v2"
+                },
+                {
+                  "evidence": {
+                    "block_id": "note-v2",
+                    "char_end": 55,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+                  },
+                  "id": "note-v2"
+                }
+              ]
+            }
+          },
+          "note-v1": {
+            "edges": [
+              [
+                "note-v1",
+                "rollup"
+              ]
+            ],
+            "historically_affected": [
+              "rollup"
+            ],
+            "needs_review": {
+              "rollup": [
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "rollup",
+                    "char_end": 63,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+                  },
+                  "id": "rollup"
+                }
+              ]
+            }
+          }
+        },
+        "transitions": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4
+          },
+          "bound-v2": {
+            "evidence": {
+              "block_id": "bound-v3",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "c2c8843875f6a04e325610bfc3e32ebc0efced007689d0ac854a6b36bef9e0bc"
+            },
+            "ordinal": 6
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v2",
+              "char_end": 55,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+            },
+            "ordinal": 5
+          }
+        }
+      },
+      "table_gold_match": true,
+      "table_matches_kvcs": true
+    },
+    {
+      "horizon": 7,
+      "kvcs": {
+        "cards": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v1",
+              "char_end": 56,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+            },
+            "ordinal": 1,
+            "status": "SUPERSEDED"
+          },
+          "bound-v2": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4,
+            "status": "SUPERSEDED"
+          },
+          "bound-v3": {
+            "evidence": {
+              "block_id": "bound-v3",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "c2c8843875f6a04e325610bfc3e32ebc0efced007689d0ac854a6b36bef9e0bc"
+            },
+            "ordinal": 6,
+            "status": "CLAIMED"
+          },
+          "current-reuse": {
+            "evidence": {
+              "block_id": "current-reuse",
+              "char_end": 49,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "b3ea284e1289842a2a2aa65c2e0683e0f64819e269f14a79ba0516046ecb74fa"
+            },
+            "ordinal": 7,
+            "status": "CLAIMED"
+          },
+          "independent": {
+            "evidence": {
+              "block_id": "independent",
+              "char_end": 46,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "e137d1f70b6611b215890077b950e988d0bacb307ccd90af4fbfbaafda34d835"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "late-reuse": {
+            "evidence": {
+              "block_id": "late-reuse",
+              "char_end": 54,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "33271df0bbe6b4fbca8c8a15f7b735ec1b17e99c96b059a780612b6f912d54c1"
+            },
+            "ordinal": 7,
+            "status": "CLAIMED"
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v1",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+            },
+            "ordinal": 2,
+            "status": "SUPERSEDED"
+          },
+          "note-v2": {
+            "evidence": {
+              "block_id": "note-v2",
+              "char_end": 55,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+            },
+            "ordinal": 5,
+            "status": "CLAIMED"
+          },
+          "rollup": {
+            "evidence": {
+              "block_id": "rollup",
+              "char_end": 63,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+            },
+            "ordinal": 3,
+            "status": "CLAIMED"
+          }
+        },
+        "reviews": {
+          "bound-v1": {
+            "edges": [
+              [
+                "bound-v1",
+                "note-v1"
+              ],
+              [
+                "note-v1",
+                "rollup"
+              ]
+            ],
+            "historically_affected": [
+              "note-v1",
+              "rollup"
+            ],
+            "needs_review": {
+              "rollup": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v1",
+                    "char_end": 56,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+                  },
+                  "id": "bound-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "rollup",
+                    "char_end": 63,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+                  },
+                  "id": "rollup"
+                }
+              ]
+            }
+          },
+          "bound-v2": {
+            "edges": [
+              [
+                "bound-v2",
+                "late-reuse"
+              ],
+              [
+                "bound-v2",
+                "note-v2"
+              ]
+            ],
+            "historically_affected": [
+              "late-reuse",
+              "note-v2"
+            ],
+            "needs_review": {
+              "late-reuse": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v2",
+                    "char_end": 52,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+                  },
+                  "id": "bound-v2"
+                },
+                {
+                  "evidence": {
+                    "block_id": "late-reuse",
+                    "char_end": 54,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "33271df0bbe6b4fbca8c8a15f7b735ec1b17e99c96b059a780612b6f912d54c1"
+                  },
+                  "id": "late-reuse"
+                }
+              ],
+              "note-v2": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v2",
+                    "char_end": 52,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+                  },
+                  "id": "bound-v2"
+                },
+                {
+                  "evidence": {
+                    "block_id": "note-v2",
+                    "char_end": 55,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+                  },
+                  "id": "note-v2"
+                }
+              ]
+            }
+          },
+          "note-v1": {
+            "edges": [
+              [
+                "note-v1",
+                "rollup"
+              ]
+            ],
+            "historically_affected": [
+              "rollup"
+            ],
+            "needs_review": {
+              "rollup": [
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "rollup",
+                    "char_end": 63,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+                  },
+                  "id": "rollup"
+                }
+              ]
+            }
+          }
+        },
+        "transitions": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4
+          },
+          "bound-v2": {
+            "evidence": {
+              "block_id": "bound-v3",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "c2c8843875f6a04e325610bfc3e32ebc0efced007689d0ac854a6b36bef9e0bc"
+            },
+            "ordinal": 6
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v2",
+              "char_end": 55,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+            },
+            "ordinal": 5
+          }
+        }
+      },
+      "kvcs_gold_match": true,
+      "kvcs_matches_physical_prefix": true,
+      "table": {
+        "cards": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v1",
+              "char_end": 56,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+            },
+            "ordinal": 1,
+            "status": "SUPERSEDED"
+          },
+          "bound-v2": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4,
+            "status": "SUPERSEDED"
+          },
+          "bound-v3": {
+            "evidence": {
+              "block_id": "bound-v3",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "c2c8843875f6a04e325610bfc3e32ebc0efced007689d0ac854a6b36bef9e0bc"
+            },
+            "ordinal": 6,
+            "status": "CLAIMED"
+          },
+          "current-reuse": {
+            "evidence": {
+              "block_id": "current-reuse",
+              "char_end": 49,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "b3ea284e1289842a2a2aa65c2e0683e0f64819e269f14a79ba0516046ecb74fa"
+            },
+            "ordinal": 7,
+            "status": "CLAIMED"
+          },
+          "independent": {
+            "evidence": {
+              "block_id": "independent",
+              "char_end": 46,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "e137d1f70b6611b215890077b950e988d0bacb307ccd90af4fbfbaafda34d835"
+            },
+            "ordinal": 2,
+            "status": "CLAIMED"
+          },
+          "late-reuse": {
+            "evidence": {
+              "block_id": "late-reuse",
+              "char_end": 54,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "33271df0bbe6b4fbca8c8a15f7b735ec1b17e99c96b059a780612b6f912d54c1"
+            },
+            "ordinal": 7,
+            "status": "CLAIMED"
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v1",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+            },
+            "ordinal": 2,
+            "status": "SUPERSEDED"
+          },
+          "note-v2": {
+            "evidence": {
+              "block_id": "note-v2",
+              "char_end": 55,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+            },
+            "ordinal": 5,
+            "status": "CLAIMED"
+          },
+          "rollup": {
+            "evidence": {
+              "block_id": "rollup",
+              "char_end": 63,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+            },
+            "ordinal": 3,
+            "status": "CLAIMED"
+          }
+        },
+        "reviews": {
+          "bound-v1": {
+            "edges": [
+              [
+                "bound-v1",
+                "note-v1"
+              ],
+              [
+                "note-v1",
+                "rollup"
+              ]
+            ],
+            "historically_affected": [
+              "note-v1",
+              "rollup"
+            ],
+            "needs_review": {
+              "rollup": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v1",
+                    "char_end": 56,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "d3793b4adeab76de26e2939aa99cb24f7c7090ebba95d42698323333bca4b294"
+                  },
+                  "id": "bound-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "rollup",
+                    "char_end": 63,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+                  },
+                  "id": "rollup"
+                }
+              ]
+            }
+          },
+          "bound-v2": {
+            "edges": [
+              [
+                "bound-v2",
+                "late-reuse"
+              ],
+              [
+                "bound-v2",
+                "note-v2"
+              ]
+            ],
+            "historically_affected": [
+              "late-reuse",
+              "note-v2"
+            ],
+            "needs_review": {
+              "late-reuse": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v2",
+                    "char_end": 52,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+                  },
+                  "id": "bound-v2"
+                },
+                {
+                  "evidence": {
+                    "block_id": "late-reuse",
+                    "char_end": 54,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "33271df0bbe6b4fbca8c8a15f7b735ec1b17e99c96b059a780612b6f912d54c1"
+                  },
+                  "id": "late-reuse"
+                }
+              ],
+              "note-v2": [
+                {
+                  "evidence": {
+                    "block_id": "bound-v2",
+                    "char_end": 52,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+                  },
+                  "id": "bound-v2"
+                },
+                {
+                  "evidence": {
+                    "block_id": "note-v2",
+                    "char_end": 55,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+                  },
+                  "id": "note-v2"
+                }
+              ]
+            }
+          },
+          "note-v1": {
+            "edges": [
+              [
+                "note-v1",
+                "rollup"
+              ]
+            ],
+            "historically_affected": [
+              "rollup"
+            ],
+            "needs_review": {
+              "rollup": [
+                {
+                  "evidence": {
+                    "block_id": "note-v1",
+                    "char_end": 53,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "424cffb5b946b4531a242fc9c805c8a4cda6a5f88738ad45c64964dcf9bf338e"
+                  },
+                  "id": "note-v1"
+                },
+                {
+                  "evidence": {
+                    "block_id": "rollup",
+                    "char_end": 63,
+                    "char_start": 0,
+                    "doc_id": "correction-pilot",
+                    "quote_sha256": "021cca73d9fe69737d4370c41bab72e1ed8f0922fa9ee3df1488297e1e901da0"
+                  },
+                  "id": "rollup"
+                }
+              ]
+            }
+          }
+        },
+        "transitions": {
+          "bound-v1": {
+            "evidence": {
+              "block_id": "bound-v2",
+              "char_end": 52,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "3abbd07ca41e0d3f2e9a2aed8bda3760ed942bb97258b778b32089ee37e8f017"
+            },
+            "ordinal": 4
+          },
+          "bound-v2": {
+            "evidence": {
+              "block_id": "bound-v3",
+              "char_end": 53,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "c2c8843875f6a04e325610bfc3e32ebc0efced007689d0ac854a6b36bef9e0bc"
+            },
+            "ordinal": 6
+          },
+          "note-v1": {
+            "evidence": {
+              "block_id": "note-v2",
+              "char_end": 55,
+              "char_start": 0,
+              "doc_id": "correction-pilot",
+              "quote_sha256": "5d64de262f66d1970e70cec79133832f585f83e070a479a8d3484b319269cc88"
+            },
+            "ordinal": 5
+          }
+        }
+      },
+      "table_gold_match": true,
+      "table_matches_kvcs": true
+    }
+  ]
+}

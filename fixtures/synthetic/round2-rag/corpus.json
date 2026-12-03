@@ -1,0 +1,177 @@
+[
+  {
+    "id": "nuxi",
+    "ordinal": 1,
+    "text": "At Mica Sound the Reed Frame was bolted below the floating walkway. Six still-water crossings of the same float gave a median channel delay of 18.4 ms. We carried the unrounded delay into the pulse alignment ledger."
+  },
+  {
+    "id": "rebo",
+    "ordinal": 2,
+    "text": "The Kelp Gauge converts the Reed Frame alignment ledger into a gate for removing twin echoes. Mica Sound operators set the gate width to 42.7 ms for the sheltered transect; no second float was timed."
+  },
+  {
+    "id": "palu",
+    "ordinal": 3,
+    "text": "In the sheltered Mica Sound transect, the Drift Window team counted only peaks passed by the Kelp Gauge gate. Their nominal peak spacing was 71.3 ms. The tally is a reduction of the gated file, not a new acquisition."
+  },
+  {
+    "id": "wemi",
+    "ordinal": 2,
+    "text": "Across Mica Sound the Reed Cage uses its own flash clock and a separate float. Our comparison run found a Reed Cage channel delay of 12.6 ms. It shares a walkway with the Reed Frame but never reads its alignment ledger."
+  },
+  {
+    "id": "dovu",
+    "ordinal": 4,
+    "text": "A clock-divider audit at Mica Sound found a dropped edge in each stored float crossing. The replacement Reed Frame alignment ledger gives a median channel delay of 23.8 ms. Retire the walkway calibration; the audit did not regenerate any gated files."
+  },
+  {
+    "id": "kesi",
+    "ordinal": 5,
+    "text": "Only after a hydrophone was installed at the deep Mica Sound mooring could the Bent Line crew measure a bottom return. Its first round-trip delay was 96.2 ms; the surface walkway cannot provide this measurement."
+  },
+  {
+    "id": "faro",
+    "ordinal": 6,
+    "text": "Drift Window revisited the sheltered transect in Mica Sound. A standalone flash counter timed fresh peaks without the Kelp Gauge files. Nominal peak spacing on this independent run was 66.1 ms."
+  },
+  {
+    "id": "lypo",
+    "ordinal": 1,
+    "text": "For the Tawny Kiln wall study, the Ochre Tile was pressed against a flat copper shoe. The fitted contact resistance at room temperature was 3.82 K/W. The fit assumes that the dark band marks the full width of the shoe."
+  },
+  {
+    "id": "javi",
+    "ordinal": 2,
+    "text": "The Tawny Kiln coupon notebook uses the Ochre Tile contact fit as the boundary condition for its Sable Strip inversion. The reported insulation resistance for that strip is 5.14 K/W. No free-standing specimen was measured."
+  },
+  {
+    "id": "tumo",
+    "ordinal": 3,
+    "text": "For the Narrow Vault comparison, the Tawny Kiln team transferred the Sable Strip inversion into a two-panel mock wall. The equivalent panel resistance was 8.63 K/W. Narrow Vault held no separate contact data."
+  },
+  {
+    "id": "bexa",
+    "ordinal": 1,
+    "text": "The Tawny Kiln comparison also contains an Ochre Slab tested in a guarded press with its own reference heater. Its contact resistance was 2.47 K/W. A similar surface tint does not identify the slab as an Ochre Tile."
+  },
+  {
+    "id": "huki",
+    "ordinal": 4,
+    "text": "A section through the Tawny Kiln shoe revealed a partial contact footprint. With its measured area, the corrected Ochre Tile contact resistance is 4.39 K/W. This fit replaces the flat-shoe calibration, without resolving the strip boundary calculation."
+  },
+  {
+    "id": "ceno",
+    "ordinal": 5,
+    "text": "After cycling the Tawny Kiln hardware, the Glass Collar was finally tested as a detached ring. Its radial resistance was 7.28 K/W. Earlier logs recorded ring dimensions only."
+  },
+  {
+    "id": "sajo",
+    "ordinal": 6,
+    "text": "A guarded test on a newly built Narrow Vault panel in the Tawny Kiln series gave an equivalent panel resistance of 9.12 K/W. This test used separate heat-flux meters instead of a transferred strip inversion."
+  },
+  {
+    "id": "voni",
+    "ordinal": 1,
+    "text": "At Juniper Shelf, the Hazel Drum enclosed the reference sediment. A dye front advanced through the packed core at 11.7 mm/h. Timing began at the valve click, with the inlet coil treated as having zero transit time."
+  },
+  {
+    "id": "meka",
+    "ordinal": 2,
+    "text": "At Juniper Shelf the Alder Sheet assigns its moving boundary from the Hazel Drum transit estimate. The resulting fitted infiltration speed is 14.9 mm/h. A sheet cell run without dye fixed the texture, not the speed."
+  },
+  {
+    "id": "zoru",
+    "ordinal": 3,
+    "text": "Juniper Shelf mapped the Alder Sheet moving boundary onto the thinner Cedar Lens. The predicted wetting-front speed in the lens is 19.6 mm/h; there was no camera below the sheet during this mapping."
+  },
+  {
+    "id": "gilu",
+    "ordinal": 3,
+    "text": "A Hazel Dish core from Juniper Shelf ran alongside the drum. A camera at both faces measured a dye-front speed of 10.3 mm/h without relying on the valve clock or inlet coil."
+  },
+  {
+    "id": "quva",
+    "ordinal": 4,
+    "text": "Juniper Shelf staff timed the inlet coil separately. Removing its lag from the archived images changes the Hazel Drum dye-front speed to 13.2 mm/h. This replaces the zero-transit estimate; the geometry transfers have not been recomputed."
+  },
+  {
+    "id": "rima",
+    "ordinal": 5,
+    "text": "The lower bench of Juniper Shelf received a new Ash Column. A buried optical pair first recorded its capillary rise speed at 6.84 mm/h. No column measurements preceded that installation."
+  },
+  {
+    "id": "lezu",
+    "ordinal": 6,
+    "text": "A transparent Cedar Lens at Juniper Shelf allowed direct timing of the wetting front for the first time. The speed was 16.8 mm/h, from optical marks independent of the Alder Sheet moving boundary."
+  },
+  {
+    "id": "fenu",
+    "ordinal": 1,
+    "text": "In the Vesper Loft imaging run, the Iris Rail held the objective above a dot target. A least-squares trace gave a focal drift of 27.5 um per hour. Position was read against the outer scale rather than the carriage."
+  },
+  {
+    "id": "sivu",
+    "ordinal": 2,
+    "text": "The Amber Tray moves the Vesper Loft mask once per exposure. Using the Iris Rail drift trace, the controller file assigns a compensation rate of 31.6 um per hour. These are motor settings, not displacement observations."
+  },
+  {
+    "id": "daki",
+    "ordinal": 3,
+    "text": "The Vesper Loft map for the Copper Screen averaged Amber Tray compensation files. Its predicted image walk is 35.9 um per hour. The screen was not fitted with its own position encoder."
+  },
+  {
+    "id": "yano",
+    "ordinal": 2,
+    "text": "On the opposite Vesper Loft pier, an Iris Rod carries another objective. An independent interferometer measured focal drift of 21.4 um per hour on the rod; the mask carriage was disconnected."
+  },
+  {
+    "id": "pexo",
+    "ordinal": 4,
+    "text": "A Vesper Loft survey showed that the outer scale moves with the mount. A new reduction using carriage fiducials gives Iris Rail focal drift of 24.1 um per hour. Use it in place of the scale-based trace; motor files were not reissued."
+  },
+  {
+    "id": "cavi",
+    "ordinal": 5,
+    "text": "When the Vesper Loft bench cooled, a Tide Mirror was installed in place of the objective. Its lateral creep was first timed at 17.3 um per hour using a fixed return spot."
+  },
+  {
+    "id": "noba",
+    "ordinal": 6,
+    "text": "An encoder mounted directly to the Copper Screen at Vesper Loft now measures image walk of 29.8 um per hour. This independent time series does not use the mask controller files."
+  },
+  {
+    "id": "wela",
+    "ordinal": 1,
+    "text": "The Foil Loom group at Flint Yard weighed an uncoated Raven Spool before and after drawing a test length. The baseline linear mass was 54.6 mg/m. The empty carrier was taken from a stock tare sheet."
+  },
+  {
+    "id": "roki",
+    "ordinal": 2,
+    "text": "For the Flint Yard Sage Braid, the winding model imports the Raven Spool linear mass as its warp coefficient. At the reference pitch the calculated braid mass is 83.2 mg/m. The pitch jig does not include a balance."
+  },
+  {
+    "id": "juve",
+    "ordinal": 3,
+    "text": "The Flint Yard Marsh Ribbon bill uses the Sage Braid winding model for its two selvages. The resulting nominal linear mass is 126.4 mg/m, a design estimate rather than a weighed ribbon."
+  },
+  {
+    "id": "tegi",
+    "ordinal": 1,
+    "text": "A Raven Reel from Flint Yard used a marked disposable carrier. The Foil Loom team weighed that exact carrier and measured a reel baseline linear mass of 51.7 mg/m, independently of the stock tare sheet."
+  },
+  {
+    "id": "hazu",
+    "ordinal": 4,
+    "text": "A carrier exchange in the Flint Yard stores invalidated the stock tare. Weighing the actual Raven Spool carrier changes baseline linear mass to 58.9 mg/m. This new coefficient replaces the foil estimate but has not been propagated through winding models."
+  },
+  {
+    "id": "bufo",
+    "ordinal": 5,
+    "text": "The Flint Yard Dye Strand trial opened after the carrier audit. The first measured coating pickup was 15.2 mg/m; earlier foil runs used no coating bath."
+  },
+  {
+    "id": "xaru",
+    "ordinal": 6,
+    "text": "Flint Yard weighed a cut length of finished Marsh Ribbon on a new balance. The observed linear mass is 131.8 mg/m. No component of the Sage Braid winding model enters that weighing."
+  }
+]

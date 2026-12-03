@@ -1,0 +1,191 @@
+[
+  ["nuxi", "Reed Frame", "channel delay", ["median", "float"], "18.4", "ms"],
+  ["rebo", "Kelp Gauge", "gate width", ["sheltered"], "42.7", "ms"],
+  [
+    "palu",
+    "Drift Window",
+    "peak spacing",
+    ["nominal", "sheltered"],
+    "71.3",
+    "ms"
+  ],
+  [
+    "wemi",
+    "Reed Cage",
+    "channel delay",
+    ["independent instrument", "float"],
+    "12.6",
+    "ms"
+  ],
+  ["dovu", "Reed Frame", "channel delay", ["median", "float"], "23.8", "ms"],
+  ["kesi", "Bent Line", "round-trip delay", ["deep mooring"], "96.2", "ms"],
+  [
+    "faro",
+    "Drift Window",
+    "peak spacing",
+    ["nominal", "sheltered", "independent instrument"],
+    "66.1",
+    "ms"
+  ],
+  [
+    "lypo",
+    "Ochre Tile",
+    "contact resistance",
+    ["flat shoe", "room temperature"],
+    "3.82",
+    "K/W"
+  ],
+  [
+    "javi",
+    "Sable Strip",
+    "insulation resistance",
+    ["inversion"],
+    "5.14",
+    "K/W"
+  ],
+  [
+    "tumo",
+    "Narrow Vault",
+    "panel resistance",
+    ["inversion", "two-panel wall", "prediction"],
+    "8.63",
+    "K/W"
+  ],
+  [
+    "bexa",
+    "Ochre Slab",
+    "contact resistance",
+    ["guarded press"],
+    "2.47",
+    "K/W"
+  ],
+  [
+    "huki",
+    "Ochre Tile",
+    "contact resistance",
+    ["flat shoe", "room temperature"],
+    "4.39",
+    "K/W"
+  ],
+  ["ceno", "Glass Collar", "radial resistance", ["detached"], "7.28", "K/W"],
+  ["sajo", "Narrow Vault", "panel resistance", [], "9.12", "K/W"],
+  ["voni", "Hazel Drum", "dye-front speed", ["packed core"], "11.7", "mm/h"],
+  ["meka", "Alder Sheet", "infiltration speed", [], "14.9", "mm/h"],
+  [
+    "zoru",
+    "Cedar Lens",
+    "wetting-front speed",
+    ["thin lens", "prediction"],
+    "19.6",
+    "mm/h"
+  ],
+  [
+    "gilu",
+    "Hazel Dish",
+    "dye-front speed",
+    ["two-face camera"],
+    "10.3",
+    "mm/h"
+  ],
+  ["quva", "Hazel Drum", "dye-front speed", ["packed core"], "13.2", "mm/h"],
+  [
+    "rima",
+    "Ash Column",
+    "capillary rise speed",
+    ["buried pair"],
+    "6.84",
+    "mm/h"
+  ],
+  [
+    "lezu",
+    "Cedar Lens",
+    "wetting-front speed",
+    ["transparent lens", "direct timing"],
+    "16.8",
+    "mm/h"
+  ],
+  [
+    "fenu",
+    "Iris Rail",
+    "focal drift",
+    ["dot target", "objective"],
+    "27.5",
+    "um per hour"
+  ],
+  [
+    "sivu",
+    "Amber Tray",
+    "compensation rate",
+    ["motor settings"],
+    "31.6",
+    "um per hour"
+  ],
+  [
+    "daki",
+    "Copper Screen",
+    "image walk",
+    ["compensation files", "prediction"],
+    "35.9",
+    "um per hour"
+  ],
+  [
+    "yano",
+    "Iris Rod",
+    "focal drift",
+    ["interferometer", "objective"],
+    "21.4",
+    "um per hour"
+  ],
+  [
+    "pexo",
+    "Iris Rail",
+    "focal drift",
+    ["objective", "dot target"],
+    "24.1",
+    "um per hour"
+  ],
+  ["cavi", "Tide Mirror", "lateral creep", [], "17.3", "um per hour"],
+  ["noba", "Copper Screen", "image walk", [], "29.8", "um per hour"],
+  [
+    "wela",
+    "Raven Spool",
+    "linear mass",
+    ["baseline", "uncoated", "drawing test"],
+    "54.6",
+    "mg/m"
+  ],
+  ["roki", "Sage Braid", "braid mass", [], "83.2", "mg/m"],
+  [
+    "juve",
+    "Marsh Ribbon",
+    "linear mass",
+    ["nominal", "design bill"],
+    "126.4",
+    "mg/m"
+  ],
+  [
+    "tegi",
+    "Raven Reel",
+    "linear mass",
+    ["baseline", "individually tared"],
+    "51.7",
+    "mg/m"
+  ],
+  [
+    "hazu",
+    "Raven Spool",
+    "linear mass",
+    ["baseline", "uncoated", "drawing test"],
+    "58.9",
+    "mg/m"
+  ],
+  ["bufo", "Dye Strand", "coating pickup", [], "15.2", "mg/m"],
+  [
+    "xaru",
+    "Marsh Ribbon",
+    "linear mass",
+    ["finished ribbon", "weighed cut", "observed"],
+    "131.8",
+    "mg/m"
+  ]
+]

@@ -1,0 +1,704 @@
+{
+  "cases": {
+    "fig5c": {
+      "all_parity": true,
+      "eligible": 6,
+      "fixture_sha256": "2b5c0078aeed18ac9544be9ac5122b618f937bdcb0979ecf07df4f857aba2fc2",
+      "gold_positives": 3,
+      "horizon": 4,
+      "rows": [
+        {
+          "add": null,
+          "drop": null,
+          "fn": [],
+          "fp": [],
+          "kind": "clean",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "fig5c-original-p",
+            "note-background"
+          ],
+          "drop": null,
+          "fn": [],
+          "fp": [
+            "note-background"
+          ],
+          "kind": "add",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "fig5c-original-p",
+            "note-coefficient"
+          ],
+          "drop": null,
+          "fn": [],
+          "fp": [
+            "note-coefficient"
+          ],
+          "kind": "add",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "fig5c-original-p",
+            "note-lexical-distractor"
+          ],
+          "drop": null,
+          "fn": [],
+          "fp": [
+            "note-lexical-distractor"
+          ],
+          "kind": "add",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": null,
+          "drop": [
+            "fig5c-original-p",
+            "note-category"
+          ],
+          "fn": [
+            "note-category",
+            "note-rollup"
+          ],
+          "fp": [],
+          "kind": "drop",
+          "parity": true,
+          "tp": 1,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "fig5c-original-p",
+            "note-background"
+          ],
+          "drop": [
+            "fig5c-original-p",
+            "note-category"
+          ],
+          "fn": [
+            "note-category",
+            "note-rollup"
+          ],
+          "fp": [
+            "note-background"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 1,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "fig5c-original-p",
+            "note-coefficient"
+          ],
+          "drop": [
+            "fig5c-original-p",
+            "note-category"
+          ],
+          "fn": [
+            "note-category",
+            "note-rollup"
+          ],
+          "fp": [
+            "note-coefficient"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 1,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "fig5c-original-p",
+            "note-lexical-distractor"
+          ],
+          "drop": [
+            "fig5c-original-p",
+            "note-category"
+          ],
+          "fn": [
+            "note-category",
+            "note-rollup"
+          ],
+          "fp": [
+            "note-lexical-distractor"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 1,
+          "undisclosed_reached": []
+        },
+        {
+          "add": null,
+          "drop": [
+            "fig5c-original-p",
+            "note-literal"
+          ],
+          "fn": [
+            "note-literal"
+          ],
+          "fp": [],
+          "kind": "drop",
+          "parity": true,
+          "tp": 2,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "fig5c-original-p",
+            "note-background"
+          ],
+          "drop": [
+            "fig5c-original-p",
+            "note-literal"
+          ],
+          "fn": [
+            "note-literal"
+          ],
+          "fp": [
+            "note-background"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 2,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "fig5c-original-p",
+            "note-coefficient"
+          ],
+          "drop": [
+            "fig5c-original-p",
+            "note-literal"
+          ],
+          "fn": [
+            "note-literal"
+          ],
+          "fp": [
+            "note-coefficient"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 2,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "fig5c-original-p",
+            "note-lexical-distractor"
+          ],
+          "drop": [
+            "fig5c-original-p",
+            "note-literal"
+          ],
+          "fn": [
+            "note-literal"
+          ],
+          "fp": [
+            "note-lexical-distractor"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 2,
+          "undisclosed_reached": []
+        },
+        {
+          "add": null,
+          "drop": [
+            "fig5c-r",
+            "note-coefficient"
+          ],
+          "fn": [],
+          "fp": [],
+          "kind": "drop",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "fig5c-original-p",
+            "note-background"
+          ],
+          "drop": [
+            "fig5c-r",
+            "note-coefficient"
+          ],
+          "fn": [],
+          "fp": [
+            "note-background"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "fig5c-original-p",
+            "note-coefficient"
+          ],
+          "drop": [
+            "fig5c-r",
+            "note-coefficient"
+          ],
+          "fn": [],
+          "fp": [
+            "note-coefficient"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "fig5c-original-p",
+            "note-lexical-distractor"
+          ],
+          "drop": [
+            "fig5c-r",
+            "note-coefficient"
+          ],
+          "fn": [],
+          "fp": [
+            "note-lexical-distractor"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": null,
+          "drop": [
+            "note-category",
+            "note-rollup"
+          ],
+          "fn": [
+            "note-rollup"
+          ],
+          "fp": [],
+          "kind": "drop",
+          "parity": true,
+          "tp": 2,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "fig5c-original-p",
+            "note-background"
+          ],
+          "drop": [
+            "note-category",
+            "note-rollup"
+          ],
+          "fn": [
+            "note-rollup"
+          ],
+          "fp": [
+            "note-background"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 2,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "fig5c-original-p",
+            "note-coefficient"
+          ],
+          "drop": [
+            "note-category",
+            "note-rollup"
+          ],
+          "fn": [
+            "note-rollup"
+          ],
+          "fp": [
+            "note-coefficient"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 2,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "fig5c-original-p",
+            "note-lexical-distractor"
+          ],
+          "drop": [
+            "note-category",
+            "note-rollup"
+          ],
+          "fn": [
+            "note-rollup"
+          ],
+          "fp": [
+            "note-lexical-distractor"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 2,
+          "undisclosed_reached": []
+        }
+      ],
+      "summary": {
+        "add": {
+          "max_false_flags": 1,
+          "max_missed": 0,
+          "perfect_review_sets": 0,
+          "scenarios": 3,
+          "total_false_flags": 3,
+          "total_missed": 0
+        },
+        "clean": {
+          "max_false_flags": 0,
+          "max_missed": 0,
+          "perfect_review_sets": 1,
+          "scenarios": 1,
+          "total_false_flags": 0,
+          "total_missed": 0
+        },
+        "drop": {
+          "max_false_flags": 0,
+          "max_missed": 2,
+          "perfect_review_sets": 1,
+          "scenarios": 4,
+          "total_false_flags": 0,
+          "total_missed": 4
+        },
+        "drop_add": {
+          "max_false_flags": 1,
+          "max_missed": 2,
+          "perfect_review_sets": 0,
+          "scenarios": 12,
+          "total_false_flags": 12,
+          "total_missed": 12
+        }
+      },
+      "zero_future_reach": true
+    },
+    "planck-relike": {
+      "all_parity": true,
+      "eligible": 6,
+      "fixture_sha256": "22b312f53b0fc0616e7b8cb8aea3b91f08a3461af8b157a97cfb8af34c5b2810",
+      "gold_positives": 4,
+      "horizon": 3,
+      "rows": [
+        {
+          "add": null,
+          "drop": null,
+          "fn": [],
+          "fp": [],
+          "kind": "clean",
+          "parity": true,
+          "tp": 4,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "planck-87b-original",
+            "relike-iv2-own-likelihood"
+          ],
+          "drop": null,
+          "fn": [],
+          "fp": [
+            "relike-iv2-own-likelihood"
+          ],
+          "kind": "add",
+          "parity": true,
+          "tp": 4,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "planck-87b-original",
+            "relike-v2-own-pca"
+          ],
+          "drop": null,
+          "fn": [],
+          "fp": [
+            "relike-v2-own-pca"
+          ],
+          "kind": "add",
+          "parity": true,
+          "tp": 4,
+          "undisclosed_reached": []
+        },
+        {
+          "add": null,
+          "drop": [
+            "planck-87b-original",
+            "relike-abstract-comparison"
+          ],
+          "fn": [
+            "relike-abstract-comparison"
+          ],
+          "fp": [],
+          "kind": "drop",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "planck-87b-original",
+            "relike-iv2-own-likelihood"
+          ],
+          "drop": [
+            "planck-87b-original",
+            "relike-abstract-comparison"
+          ],
+          "fn": [
+            "relike-abstract-comparison"
+          ],
+          "fp": [
+            "relike-iv2-own-likelihood"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "planck-87b-original",
+            "relike-v2-own-pca"
+          ],
+          "drop": [
+            "planck-87b-original",
+            "relike-abstract-comparison"
+          ],
+          "fn": [
+            "relike-abstract-comparison"
+          ],
+          "fp": [
+            "relike-v2-own-pca"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": null,
+          "drop": [
+            "planck-87b-original",
+            "relike-intro-comparison"
+          ],
+          "fn": [
+            "relike-intro-comparison"
+          ],
+          "fp": [],
+          "kind": "drop",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "planck-87b-original",
+            "relike-iv2-own-likelihood"
+          ],
+          "drop": [
+            "planck-87b-original",
+            "relike-intro-comparison"
+          ],
+          "fn": [
+            "relike-intro-comparison"
+          ],
+          "fp": [
+            "relike-iv2-own-likelihood"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "planck-87b-original",
+            "relike-v2-own-pca"
+          ],
+          "drop": [
+            "planck-87b-original",
+            "relike-intro-comparison"
+          ],
+          "fn": [
+            "relike-intro-comparison"
+          ],
+          "fp": [
+            "relike-v2-own-pca"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": null,
+          "drop": [
+            "planck-87b-original",
+            "relike-iv2-exclusion"
+          ],
+          "fn": [
+            "relike-iv2-exclusion"
+          ],
+          "fp": [],
+          "kind": "drop",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "planck-87b-original",
+            "relike-iv2-own-likelihood"
+          ],
+          "drop": [
+            "planck-87b-original",
+            "relike-iv2-exclusion"
+          ],
+          "fn": [
+            "relike-iv2-exclusion"
+          ],
+          "fp": [
+            "relike-iv2-own-likelihood"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "planck-87b-original",
+            "relike-v2-own-pca"
+          ],
+          "drop": [
+            "planck-87b-original",
+            "relike-iv2-exclusion"
+          ],
+          "fn": [
+            "relike-iv2-exclusion"
+          ],
+          "fp": [
+            "relike-v2-own-pca"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": null,
+          "drop": [
+            "planck-87b-original",
+            "relike-vi-comparison"
+          ],
+          "fn": [
+            "relike-vi-comparison"
+          ],
+          "fp": [],
+          "kind": "drop",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "planck-87b-original",
+            "relike-iv2-own-likelihood"
+          ],
+          "drop": [
+            "planck-87b-original",
+            "relike-vi-comparison"
+          ],
+          "fn": [
+            "relike-vi-comparison"
+          ],
+          "fp": [
+            "relike-iv2-own-likelihood"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        },
+        {
+          "add": [
+            "planck-87b-original",
+            "relike-v2-own-pca"
+          ],
+          "drop": [
+            "planck-87b-original",
+            "relike-vi-comparison"
+          ],
+          "fn": [
+            "relike-vi-comparison"
+          ],
+          "fp": [
+            "relike-v2-own-pca"
+          ],
+          "kind": "drop_add",
+          "parity": true,
+          "tp": 3,
+          "undisclosed_reached": []
+        }
+      ],
+      "summary": {
+        "add": {
+          "max_false_flags": 1,
+          "max_missed": 0,
+          "perfect_review_sets": 0,
+          "scenarios": 2,
+          "total_false_flags": 2,
+          "total_missed": 0
+        },
+        "clean": {
+          "max_false_flags": 0,
+          "max_missed": 0,
+          "perfect_review_sets": 1,
+          "scenarios": 1,
+          "total_false_flags": 0,
+          "total_missed": 0
+        },
+        "drop": {
+          "max_false_flags": 0,
+          "max_missed": 1,
+          "perfect_review_sets": 0,
+          "scenarios": 4,
+          "total_false_flags": 0,
+          "total_missed": 4
+        },
+        "drop_add": {
+          "max_false_flags": 1,
+          "max_missed": 1,
+          "perfect_review_sets": 0,
+          "scenarios": 8,
+          "total_false_flags": 8,
+          "total_missed": 8
+        }
+      },
+      "zero_future_reach": true
+    }
+  },
+  "protocol": "round2-edges-v1"
+}

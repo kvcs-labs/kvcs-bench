@@ -1,0 +1,196 @@
+{
+  "corpus_id": "company-policy",
+  "description": "Synthetic corporate travel and remote-work policy with superseding memos.",
+  "documents": [
+    {
+      "doc_id": "policy-2024",
+      "effective_from": "2024-01-01",
+      "blocks": [
+        {
+          "block_id": "b1",
+          "text": "The hotel reimbursement cap is 500 USD per night.",
+          "claims": [
+            {
+              "entity_id": "ent_policy",
+              "state_key": "hotel_cap",
+              "value": "500 USD"
+            }
+          ]
+        },
+        {
+          "block_id": "b2",
+          "text": "Economy class is required for all flights under six hours.",
+          "claims": [
+            {
+              "entity_id": "ent_policy",
+              "state_key": "travel_class",
+              "value": "economy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "memo-2025-01",
+      "effective_from": "2025-01-15",
+      "blocks": [
+        {
+          "block_id": "b1",
+          "text": "The hotel cap rises to 600 USD in high-cost cities.",
+          "claims": [
+            {
+              "entity_id": "ent_policy",
+              "state_key": "hotel_cap",
+              "value": "600 USD"
+            }
+          ]
+        },
+        {
+          "block_id": "b2",
+          "text": "The preferred travel vendor is Acme Travel.",
+          "claims": [
+            {
+              "entity_id": "ent_vendor",
+              "state_key": "vendor_name",
+              "value": "Acme Travel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "policy-2025",
+      "effective_from": "2025-04-01",
+      "blocks": [
+        {
+          "block_id": "b1",
+          "text": "The standard hotel cap is 550 USD per night.",
+          "claims": [
+            {
+              "entity_id": "ent_policy",
+              "state_key": "hotel_cap",
+              "value": "550 USD"
+            }
+          ]
+        },
+        {
+          "block_id": "b2",
+          "text": "Premium economy is allowed for flights over eight hours.",
+          "claims": [
+            {
+              "entity_id": "ent_policy",
+              "state_key": "travel_class",
+              "value": "premium economy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "memo-2025-06",
+      "effective_from": "2025-06-01",
+      "blocks": [
+        {
+          "block_id": "b1",
+          "text": "The preferred travel vendor is now Acme Travel Group.",
+          "claims": [
+            {
+              "entity_id": "ent_vendor",
+              "state_key": "vendor_name",
+              "value": "Acme Travel Group"
+            }
+          ]
+        },
+        {
+          "block_id": "b2",
+          "text": "Remote work is permitted for 2 days per week.",
+          "claims": [
+            {
+              "entity_id": "ent_policy",
+              "state_key": "remote_work",
+              "value": "2 days/week"
+            }
+          ]
+        },
+        {
+          "block_id": "b3",
+          "text": "The hotel cap is 650 USD in New York and San Francisco.",
+          "claims": [
+            {
+              "entity_id": "ent_policy",
+              "state_key": "hotel_cap",
+              "value": "650 USD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "policy-2026",
+      "effective_from": "2026-01-01",
+      "blocks": [
+        {
+          "block_id": "b1",
+          "text": "The hotel cap is reduced to 300 USD per night.",
+          "claims": [
+            {
+              "entity_id": "ent_policy",
+              "state_key": "hotel_cap",
+              "value": "300 USD"
+            }
+          ]
+        },
+        {
+          "block_id": "b2",
+          "text": "Remote work is permitted for 3 days per week.",
+          "claims": [
+            {
+              "entity_id": "ent_policy",
+              "state_key": "remote_work",
+              "value": "3 days/week"
+            }
+          ]
+        },
+        {
+          "block_id": "b3",
+          "text": "Economy class is required again for all flights.",
+          "claims": [
+            {
+              "entity_id": "ent_policy",
+              "state_key": "travel_class",
+              "value": "economy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "memo-2026-03",
+      "effective_from": "2026-03-01",
+      "blocks": [
+        {
+          "block_id": "b1",
+          "text": "The hotel cap is 450 USD in New York and San Francisco.",
+          "claims": [
+            {
+              "entity_id": "ent_policy",
+              "state_key": "hotel_cap",
+              "value": "450 USD"
+            }
+          ]
+        },
+        {
+          "block_id": "b2",
+          "text": "Premium economy is allowed for flights over eight hours.",
+          "claims": [
+            {
+              "entity_id": "ent_policy",
+              "state_key": "travel_class",
+              "value": "premium economy"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

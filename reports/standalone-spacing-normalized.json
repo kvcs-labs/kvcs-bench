@@ -1,0 +1,201 @@
+{
+  "cases": {
+    "all_nbsp": {
+      "changed_cards": 35,
+      "groups": {
+        "hydroacoustics": {
+          "correct": 6,
+          "correct_abstain": 2,
+          "false_abstain": 0,
+          "false_number": 0,
+          "n": 6
+        },
+        "optical instrumentation": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        },
+        "overall": {
+          "correct": 26,
+          "correct_abstain": 10,
+          "false_abstain": 4,
+          "false_number": 0,
+          "n": 30
+        },
+        "sediment hydrology": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        },
+        "textile engineering": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        },
+        "thermal metrology": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        }
+      },
+      "imported_facts": 35,
+      "rejections": 0
+    },
+    "double_every_third": {
+      "changed_cards": 12,
+      "groups": {
+        "hydroacoustics": {
+          "correct": 6,
+          "correct_abstain": 2,
+          "false_abstain": 0,
+          "false_number": 0,
+          "n": 6
+        },
+        "optical instrumentation": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        },
+        "overall": {
+          "correct": 26,
+          "correct_abstain": 10,
+          "false_abstain": 4,
+          "false_number": 0,
+          "n": 30
+        },
+        "sediment hydrology": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        },
+        "textile engineering": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        },
+        "thermal metrology": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        }
+      },
+      "imported_facts": 35,
+      "rejections": 0
+    },
+    "nbsp_every_third": {
+      "changed_cards": 12,
+      "groups": {
+        "hydroacoustics": {
+          "correct": 6,
+          "correct_abstain": 2,
+          "false_abstain": 0,
+          "false_number": 0,
+          "n": 6
+        },
+        "optical instrumentation": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        },
+        "overall": {
+          "correct": 26,
+          "correct_abstain": 10,
+          "false_abstain": 4,
+          "false_number": 0,
+          "n": 30
+        },
+        "sediment hydrology": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        },
+        "textile engineering": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        },
+        "thermal metrology": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        }
+      },
+      "imported_facts": 35,
+      "rejections": 0
+    },
+    "original": {
+      "changed_cards": 0,
+      "groups": {
+        "hydroacoustics": {
+          "correct": 6,
+          "correct_abstain": 2,
+          "false_abstain": 0,
+          "false_number": 0,
+          "n": 6
+        },
+        "optical instrumentation": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        },
+        "overall": {
+          "correct": 26,
+          "correct_abstain": 10,
+          "false_abstain": 4,
+          "false_number": 0,
+          "n": 30
+        },
+        "sediment hydrology": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        },
+        "textile engineering": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        },
+        "thermal metrology": {
+          "correct": 5,
+          "correct_abstain": 2,
+          "false_abstain": 1,
+          "false_number": 0,
+          "n": 6
+        }
+      },
+      "imported_facts": 35,
+      "rejections": 0
+    }
+  },
+  "experiment": "standalone-spacing-normalized-v1"
+}

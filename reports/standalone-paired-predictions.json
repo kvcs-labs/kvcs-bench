@@ -1,0 +1,3353 @@
+{
+  "freeze_sha256": "6ddad8242f03724eb3ff24bc6271e88298919dfac33be6cfa5da1585bc883872",
+  "imports": {
+    "curated": {
+      "edges": {
+        "depends": [
+          [
+            "nuxi",
+            "rebo"
+          ],
+          [
+            "rebo",
+            "palu"
+          ],
+          [
+            "lypo",
+            "javi"
+          ],
+          [
+            "javi",
+            "tumo"
+          ],
+          [
+            "voni",
+            "meka"
+          ],
+          [
+            "meka",
+            "zoru"
+          ],
+          [
+            "fenu",
+            "sivu"
+          ],
+          [
+            "sivu",
+            "daki"
+          ],
+          [
+            "wela",
+            "roki"
+          ],
+          [
+            "roki",
+            "juve"
+          ]
+        ],
+        "supersedes": [
+          [
+            "nuxi",
+            "dovu"
+          ],
+          [
+            "lypo",
+            "huki"
+          ],
+          [
+            "voni",
+            "quva"
+          ],
+          [
+            "fenu",
+            "pexo"
+          ],
+          [
+            "wela",
+            "hazu"
+          ]
+        ]
+      },
+      "facts": 35,
+      "measurements": [
+        {
+          "cite": "nuxi",
+          "end": 150,
+          "key": {
+            "conditions": [
+              "float",
+              "median"
+            ],
+            "measurement": "channel delay",
+            "site": "Mica Sound",
+            "subject": "Reed Frame",
+            "unit": "ms"
+          },
+          "quote_sha256": "b2e614ed624d8c7ffc69d3fe40567687c9fcb3564531f1e8cb87f2b00b03a1f1",
+          "release": 1,
+          "start": 143,
+          "value": "18.4"
+        },
+        {
+          "cite": "rebo",
+          "end": 144,
+          "key": {
+            "conditions": [
+              "sheltered"
+            ],
+            "measurement": "gate width",
+            "site": "Mica Sound",
+            "subject": "Kelp Gauge",
+            "unit": "ms"
+          },
+          "quote_sha256": "4288092002299a5ddbaaeb62c6026b67539c092c4b74dd0c66a1f5b049e0f450",
+          "release": 2,
+          "start": 137,
+          "value": "42.7"
+        },
+        {
+          "cite": "palu",
+          "end": 148,
+          "key": {
+            "conditions": [
+              "nominal",
+              "sheltered"
+            ],
+            "measurement": "peak spacing",
+            "site": "Mica Sound",
+            "subject": "Drift Window",
+            "unit": "ms"
+          },
+          "quote_sha256": "6a8ec4188178d905b1a690c65c72176454c7baa6b428154d035bab13e11777d9",
+          "release": 3,
+          "start": 141,
+          "value": "71.3"
+        },
+        {
+          "cite": "wemi",
+          "end": 140,
+          "key": {
+            "conditions": [
+              "float",
+              "independent instrument"
+            ],
+            "measurement": "channel delay",
+            "site": "Mica Sound",
+            "subject": "Reed Cage",
+            "unit": "ms"
+          },
+          "quote_sha256": "88c8d8d853166246a8d68e841c80f995f742381cc49f5ceb01576763c77db4e6",
+          "release": 2,
+          "start": 133,
+          "value": "12.6"
+        },
+        {
+          "cite": "dovu",
+          "end": 171,
+          "key": {
+            "conditions": [
+              "float",
+              "median"
+            ],
+            "measurement": "channel delay",
+            "site": "Mica Sound",
+            "subject": "Reed Frame",
+            "unit": "ms"
+          },
+          "quote_sha256": "ed45de38614f4fd80fab7fe9c5c0f93e82334e6323ec18692641dde4939657a7",
+          "release": 4,
+          "start": 164,
+          "value": "23.8"
+        },
+        {
+          "cite": "kesi",
+          "end": 157,
+          "key": {
+            "conditions": [
+              "deep mooring"
+            ],
+            "measurement": "round-trip delay",
+            "site": "Mica Sound",
+            "subject": "Bent Line",
+            "unit": "ms"
+          },
+          "quote_sha256": "428ac836984b863013f4878f52aacfeac0f342518682cf56f9c9eeca7aa34060",
+          "release": 5,
+          "start": 150,
+          "value": "96.2"
+        },
+        {
+          "cite": "faro",
+          "end": 192,
+          "key": {
+            "conditions": [
+              "independent instrument",
+              "nominal",
+              "sheltered"
+            ],
+            "measurement": "peak spacing",
+            "site": "Mica Sound",
+            "subject": "Drift Window",
+            "unit": "ms"
+          },
+          "quote_sha256": "ec8f37dcc2b6fafb66169802b33a2127979c2569684ea6b5d071497b61308f1e",
+          "release": 6,
+          "start": 185,
+          "value": "66.1"
+        },
+        {
+          "cite": "lypo",
+          "end": 148,
+          "key": {
+            "conditions": [
+              "flat shoe",
+              "room temperature"
+            ],
+            "measurement": "contact resistance",
+            "site": "Tawny Kiln",
+            "subject": "Ochre Tile",
+            "unit": "K/W"
+          },
+          "quote_sha256": "49a947dcf02e0fd5d6de8676e52cea3833ed40a3923636fb0e889bcdfb570d57",
+          "release": 1,
+          "start": 140,
+          "value": "3.82"
+        },
+        {
+          "cite": "javi",
+          "end": 181,
+          "key": {
+            "conditions": [
+              "inversion"
+            ],
+            "measurement": "insulation resistance",
+            "site": "Tawny Kiln",
+            "subject": "Sable Strip",
+            "unit": "K/W"
+          },
+          "quote_sha256": "d21a3e3393e9abf7d71c2f3c3b0c2294dbfd13dc651ef3b44526febe916c1e0d",
+          "release": 2,
+          "start": 173,
+          "value": "5.14"
+        },
+        {
+          "cite": "tumo",
+          "end": 163,
+          "key": {
+            "conditions": [
+              "inversion",
+              "prediction",
+              "two-panel wall"
+            ],
+            "measurement": "panel resistance",
+            "site": "Tawny Kiln",
+            "subject": "Narrow Vault",
+            "unit": "K/W"
+          },
+          "quote_sha256": "0b9c22fd7003f21642ea385b17c58f530f8b16cb6e90775720adf23327b2329d",
+          "release": 3,
+          "start": 155,
+          "value": "8.63"
+        },
+        {
+          "cite": "bexa",
+          "end": 146,
+          "key": {
+            "conditions": [
+              "guarded press"
+            ],
+            "measurement": "contact resistance",
+            "site": "Tawny Kiln",
+            "subject": "Ochre Slab",
+            "unit": "K/W"
+          },
+          "quote_sha256": "87942fbf5109e4689145aced8ed38f195a807de0b860aa8e903c8b4be250acd4",
+          "release": 1,
+          "start": 138,
+          "value": "2.47"
+        },
+        {
+          "cite": "huki",
+          "end": 155,
+          "key": {
+            "conditions": [
+              "flat shoe",
+              "room temperature"
+            ],
+            "measurement": "contact resistance",
+            "site": "Tawny Kiln",
+            "subject": "Ochre Tile",
+            "unit": "K/W"
+          },
+          "quote_sha256": "d1ec9abc56cbf538e73d4a70b9b6cb4ff90d6a2e471a5553457a5441a40acc3b",
+          "release": 4,
+          "start": 147,
+          "value": "4.39"
+        },
+        {
+          "cite": "ceno",
+          "end": 129,
+          "key": {
+            "conditions": [
+              "detached"
+            ],
+            "measurement": "radial resistance",
+            "site": "Tawny Kiln",
+            "subject": "Glass Collar",
+            "unit": "K/W"
+          },
+          "quote_sha256": "7baf5d4379e1f3d3985074c053990e5e8b3ca8dc8a8f52bf875391288aec6a3b",
+          "release": 5,
+          "start": 121,
+          "value": "7.28"
+        },
+        {
+          "cite": "sajo",
+          "end": 123,
+          "key": {
+            "conditions": [],
+            "measurement": "panel resistance",
+            "site": "Tawny Kiln",
+            "subject": "Narrow Vault",
+            "unit": "K/W"
+          },
+          "quote_sha256": "256df31ce0d98d389845e6296b93bb5a3ffbcb4eede6ee225249049f360409fe",
+          "release": 6,
+          "start": 115,
+          "value": "9.12"
+        },
+        {
+          "cite": "voni",
+          "end": 123,
+          "key": {
+            "conditions": [
+              "packed core"
+            ],
+            "measurement": "dye-front speed",
+            "site": "Juniper Shelf",
+            "subject": "Hazel Drum",
+            "unit": "mm/h"
+          },
+          "quote_sha256": "5bcc1c44e70efdb25ee3eb9bb2e7cbafb295494530257e48cedb369a2ccb25d7",
+          "release": 1,
+          "start": 114,
+          "value": "11.7"
+        },
+        {
+          "cite": "meka",
+          "end": 151,
+          "key": {
+            "conditions": [],
+            "measurement": "infiltration speed",
+            "site": "Juniper Shelf",
+            "subject": "Alder Sheet",
+            "unit": "mm/h"
+          },
+          "quote_sha256": "e427f6a32782531dc64f5fc8096cecc9d0ff18015089d419e1f16ca2fa4de611",
+          "release": 2,
+          "start": 142,
+          "value": "14.9"
+        },
+        {
+          "cite": "zoru",
+          "end": 140,
+          "key": {
+            "conditions": [
+              "prediction",
+              "thin lens"
+            ],
+            "measurement": "wetting-front speed",
+            "site": "Juniper Shelf",
+            "subject": "Cedar Lens",
+            "unit": "mm/h"
+          },
+          "quote_sha256": "5a143d691d0e1e0ec71c279e59e314ed467131d062c8dd8c58a2f79a0b5e9822",
+          "release": 3,
+          "start": 131,
+          "value": "19.6"
+        },
+        {
+          "cite": "gilu",
+          "end": 123,
+          "key": {
+            "conditions": [
+              "two-face camera"
+            ],
+            "measurement": "dye-front speed",
+            "site": "Juniper Shelf",
+            "subject": "Hazel Dish",
+            "unit": "mm/h"
+          },
+          "quote_sha256": "eb0f07a4a4e4afc3b476baa3eec1ecd9116a926c63ae883b210df3fa71d851ac",
+          "release": 3,
+          "start": 114,
+          "value": "10.3"
+        },
+        {
+          "cite": "quva",
+          "end": 146,
+          "key": {
+            "conditions": [
+              "packed core"
+            ],
+            "measurement": "dye-front speed",
+            "site": "Juniper Shelf",
+            "subject": "Hazel Drum",
+            "unit": "mm/h"
+          },
+          "quote_sha256": "864cbfd75f770e82d7a9b879d537f24a4aa3fb225bb050fa809d2f5865321893",
+          "release": 4,
+          "start": 137,
+          "value": "13.2"
+        },
+        {
+          "cite": "rima",
+          "end": 134,
+          "key": {
+            "conditions": [
+              "buried pair"
+            ],
+            "measurement": "capillary rise speed",
+            "site": "Juniper Shelf",
+            "subject": "Ash Column",
+            "unit": "mm/h"
+          },
+          "quote_sha256": "11e564f978cd2ac4c7ff8f0b69e3c286ad7935115a5d8cfb89b50d967d694745",
+          "release": 5,
+          "start": 125,
+          "value": "6.84"
+        },
+        {
+          "cite": "lezu",
+          "end": 128,
+          "key": {
+            "conditions": [
+              "direct timing",
+              "transparent lens"
+            ],
+            "measurement": "wetting-front speed",
+            "site": "Juniper Shelf",
+            "subject": "Cedar Lens",
+            "unit": "mm/h"
+          },
+          "quote_sha256": "c8320f3d29072726177b3894dfa0a1dca2b97cbd8b99992ece1c8c4f9293ca02",
+          "release": 6,
+          "start": 119,
+          "value": "16.8"
+        },
+        {
+          "cite": "fenu",
+          "end": 145,
+          "key": {
+            "conditions": [
+              "dot target",
+              "objective"
+            ],
+            "measurement": "focal drift",
+            "site": "Vesper Loft",
+            "subject": "Iris Rail",
+            "unit": "um per hour"
+          },
+          "quote_sha256": "e0d9fde812de83fc6bf8d7fc6892f35316960e828295328ff300ca87d0c6b67e",
+          "release": 1,
+          "start": 129,
+          "value": "27.5"
+        },
+        {
+          "cite": "sivu",
+          "end": 161,
+          "key": {
+            "conditions": [
+              "motor settings"
+            ],
+            "measurement": "compensation rate",
+            "site": "Vesper Loft",
+            "subject": "Amber Tray",
+            "unit": "um per hour"
+          },
+          "quote_sha256": "29e6ec02dd42bf532d29bf07cd9d6b4ae852a966dee9d0725bb82ce0cd3198f9",
+          "release": 2,
+          "start": 145,
+          "value": "31.6"
+        },
+        {
+          "cite": "daki",
+          "end": 126,
+          "key": {
+            "conditions": [
+              "compensation files",
+              "prediction"
+            ],
+            "measurement": "image walk",
+            "site": "Vesper Loft",
+            "subject": "Copper Screen",
+            "unit": "um per hour"
+          },
+          "quote_sha256": "2f1fb0b651cb4063d646cb12b8d9501d7f267db46fbb29659c714cc0972948f9",
+          "release": 3,
+          "start": 110,
+          "value": "35.9"
+        },
+        {
+          "cite": "yano",
+          "end": 143,
+          "key": {
+            "conditions": [
+              "interferometer",
+              "objective"
+            ],
+            "measurement": "focal drift",
+            "site": "Vesper Loft",
+            "subject": "Iris Rod",
+            "unit": "um per hour"
+          },
+          "quote_sha256": "89bf4dff58cfb2dd8a73aee82f9aa49567a1f5fb63bee38544880f5d69802c28",
+          "release": 2,
+          "start": 127,
+          "value": "21.4"
+        },
+        {
+          "cite": "pexo",
+          "end": 159,
+          "key": {
+            "conditions": [
+              "dot target",
+              "objective"
+            ],
+            "measurement": "focal drift",
+            "site": "Vesper Loft",
+            "subject": "Iris Rail",
+            "unit": "um per hour"
+          },
+          "quote_sha256": "0a6a383e6c4f53399d5b0ca91e0f4c41180f5534930796c5e1a316f7cfc93fd4",
+          "release": 4,
+          "start": 143,
+          "value": "24.1"
+        },
+        {
+          "cite": "cavi",
+          "end": 143,
+          "key": {
+            "conditions": [],
+            "measurement": "lateral creep",
+            "site": "Vesper Loft",
+            "subject": "Tide Mirror",
+            "unit": "um per hour"
+          },
+          "quote_sha256": "1b0f749715eeb4f7008f5e1aaa3efbdf402cf2c6317301ca0a62c212022cecf5",
+          "release": 5,
+          "start": 127,
+          "value": "17.3"
+        },
+        {
+          "cite": "noba",
+          "end": 107,
+          "key": {
+            "conditions": [],
+            "measurement": "image walk",
+            "site": "Vesper Loft",
+            "subject": "Copper Screen",
+            "unit": "um per hour"
+          },
+          "quote_sha256": "a28de7501ef705552fff24033b04c7f91a03006159c560e89a460d0df4de93f2",
+          "release": 6,
+          "start": 91,
+          "value": "29.8"
+        },
+        {
+          "cite": "wela",
+          "end": 144,
+          "key": {
+            "conditions": [
+              "baseline",
+              "drawing test",
+              "uncoated"
+            ],
+            "measurement": "linear mass",
+            "site": "Flint Yard",
+            "subject": "Raven Spool",
+            "unit": "mg/m"
+          },
+          "quote_sha256": "23f82c5d3e5f54a95e8458231685b0e282e71ed14e560f24a69ba79fe8eafe38",
+          "release": 1,
+          "start": 135,
+          "value": "54.6"
+        },
+        {
+          "cite": "roki",
+          "end": 171,
+          "key": {
+            "conditions": [],
+            "measurement": "braid mass",
+            "site": "Flint Yard",
+            "subject": "Sage Braid",
+            "unit": "mg/m"
+          },
+          "quote_sha256": "b555eacc05a8976e5a3b097d13a3d7484febea66409c62a69df766df035d64b0",
+          "release": 2,
+          "start": 162,
+          "value": "83.2"
+        },
+        {
+          "cite": "juve",
+          "end": 136,
+          "key": {
+            "conditions": [
+              "design bill",
+              "nominal"
+            ],
+            "measurement": "linear mass",
+            "site": "Flint Yard",
+            "subject": "Marsh Ribbon",
+            "unit": "mg/m"
+          },
+          "quote_sha256": "044a855a38de44fa7323b7db5b438b8bbbd3c7fb8764ac3bab0678c9e975b448",
+          "release": 3,
+          "start": 126,
+          "value": "126.4"
+        },
+        {
+          "cite": "tegi",
+          "end": 162,
+          "key": {
+            "conditions": [
+              "baseline",
+              "individually tared"
+            ],
+            "measurement": "linear mass",
+            "site": "Flint Yard",
+            "subject": "Raven Reel",
+            "unit": "mg/m"
+          },
+          "quote_sha256": "0333dd827850cc994efba9a98dcbdc3e86db4ad6fb8658609acd4d36fef40fff",
+          "release": 1,
+          "start": 153,
+          "value": "51.7"
+        },
+        {
+          "cite": "hazu",
+          "end": 153,
+          "key": {
+            "conditions": [
+              "baseline",
+              "drawing test",
+              "uncoated"
+            ],
+            "measurement": "linear mass",
+            "site": "Flint Yard",
+            "subject": "Raven Spool",
+            "unit": "mg/m"
+          },
+          "quote_sha256": "b735f487d26a5d88ffc4e6695adc8cc9d7cd6c5c5591f20544094ba5b35e14eb",
+          "release": 4,
+          "start": 144,
+          "value": "58.9"
+        },
+        {
+          "cite": "bufo",
+          "end": 111,
+          "key": {
+            "conditions": [],
+            "measurement": "coating pickup",
+            "site": "Flint Yard",
+            "subject": "Dye Strand",
+            "unit": "mg/m"
+          },
+          "quote_sha256": "f356814bf468af1ca8b6f6bd25692b5b98411269c624affb3926d78dce9cb750",
+          "release": 5,
+          "start": 102,
+          "value": "15.2"
+        },
+        {
+          "cite": "xaru",
+          "end": 113,
+          "key": {
+            "conditions": [
+              "finished ribbon",
+              "observed",
+              "weighed cut"
+            ],
+            "measurement": "linear mass",
+            "site": "Flint Yard",
+            "subject": "Marsh Ribbon",
+            "unit": "mg/m"
+          },
+          "quote_sha256": "fe2416397b698a2e7a7b9cef5ba766348d6af5b9fa8013992883a646acfbbedf",
+          "release": 6,
+          "start": 103,
+          "value": "131.8"
+        }
+      ],
+      "rejected": []
+    },
+    "text_rules": {
+      "edges": {
+        "depends": [
+          [
+            "nuxi",
+            "rebo"
+          ],
+          [
+            "voni",
+            "meka"
+          ],
+          [
+            "wela",
+            "roki"
+          ],
+          [
+            "rebo",
+            "palu"
+          ],
+          [
+            "roki",
+            "juve"
+          ]
+        ],
+        "supersedes": [
+          [
+            "nuxi",
+            "dovu"
+          ],
+          [
+            "lypo",
+            "huki"
+          ],
+          [
+            "voni",
+            "quva"
+          ],
+          [
+            "fenu",
+            "pexo"
+          ],
+          [
+            "wela",
+            "hazu"
+          ]
+        ]
+      },
+      "facts": 35,
+      "measurements": [
+        {
+          "cite": "nuxi",
+          "end": 150,
+          "key": {
+            "conditions": [
+              "float",
+              "median"
+            ],
+            "measurement": "channel delay",
+            "site": "Mica Sound",
+            "subject": "Reed Frame",
+            "unit": "ms"
+          },
+          "quote_sha256": "b2e614ed624d8c7ffc69d3fe40567687c9fcb3564531f1e8cb87f2b00b03a1f1",
+          "release": 1,
+          "start": 143,
+          "value": "18.4"
+        },
+        {
+          "cite": "lypo",
+          "end": 148,
+          "key": {
+            "conditions": [
+              "flat shoe",
+              "room temperature"
+            ],
+            "measurement": "contact resistance",
+            "site": "Tawny Kiln",
+            "subject": "Ochre Tile",
+            "unit": "K/W"
+          },
+          "quote_sha256": "49a947dcf02e0fd5d6de8676e52cea3833ed40a3923636fb0e889bcdfb570d57",
+          "release": 1,
+          "start": 140,
+          "value": "3.82"
+        },
+        {
+          "cite": "bexa",
+          "end": 146,
+          "key": {
+            "conditions": [
+              "guarded press"
+            ],
+            "measurement": "contact resistance",
+            "site": "Tawny Kiln",
+            "subject": "Ochre Slab",
+            "unit": "K/W"
+          },
+          "quote_sha256": "87942fbf5109e4689145aced8ed38f195a807de0b860aa8e903c8b4be250acd4",
+          "release": 1,
+          "start": 138,
+          "value": "2.47"
+        },
+        {
+          "cite": "voni",
+          "end": 123,
+          "key": {
+            "conditions": [
+              "packed core"
+            ],
+            "measurement": "dye-front speed",
+            "site": "Juniper Shelf",
+            "subject": "Hazel Drum",
+            "unit": "mm/h"
+          },
+          "quote_sha256": "5bcc1c44e70efdb25ee3eb9bb2e7cbafb295494530257e48cedb369a2ccb25d7",
+          "release": 1,
+          "start": 114,
+          "value": "11.7"
+        },
+        {
+          "cite": "fenu",
+          "end": 145,
+          "key": {
+            "conditions": [
+              "dot target",
+              "objective"
+            ],
+            "measurement": "focal drift",
+            "site": "Vesper Loft",
+            "subject": "Iris Rail",
+            "unit": "um per hour"
+          },
+          "quote_sha256": "e0d9fde812de83fc6bf8d7fc6892f35316960e828295328ff300ca87d0c6b67e",
+          "release": 1,
+          "start": 129,
+          "value": "27.5"
+        },
+        {
+          "cite": "wela",
+          "end": 144,
+          "key": {
+            "conditions": [
+              "baseline",
+              "drawing test",
+              "uncoated"
+            ],
+            "measurement": "linear mass",
+            "site": "Flint Yard",
+            "subject": "Raven Spool",
+            "unit": "mg/m"
+          },
+          "quote_sha256": "23f82c5d3e5f54a95e8458231685b0e282e71ed14e560f24a69ba79fe8eafe38",
+          "release": 1,
+          "start": 135,
+          "value": "54.6"
+        },
+        {
+          "cite": "tegi",
+          "end": 162,
+          "key": {
+            "conditions": [
+              "baseline",
+              "individually tared"
+            ],
+            "measurement": "linear mass",
+            "site": "Flint Yard",
+            "subject": "Raven Reel",
+            "unit": "mg/m"
+          },
+          "quote_sha256": "0333dd827850cc994efba9a98dcbdc3e86db4ad6fb8658609acd4d36fef40fff",
+          "release": 1,
+          "start": 153,
+          "value": "51.7"
+        },
+        {
+          "cite": "rebo",
+          "end": 144,
+          "key": {
+            "conditions": [
+              "float",
+              "sheltered"
+            ],
+            "measurement": "gate width",
+            "site": "Mica Sound",
+            "subject": "Kelp Gauge",
+            "unit": "ms"
+          },
+          "quote_sha256": "4288092002299a5ddbaaeb62c6026b67539c092c4b74dd0c66a1f5b049e0f450",
+          "release": 2,
+          "start": 137,
+          "value": "42.7"
+        },
+        {
+          "cite": "wemi",
+          "end": 140,
+          "key": {
+            "conditions": [
+              "float",
+              "independent instrument"
+            ],
+            "measurement": "channel delay",
+            "site": "Mica Sound",
+            "subject": "Reed Cage",
+            "unit": "ms"
+          },
+          "quote_sha256": "88c8d8d853166246a8d68e841c80f995f742381cc49f5ceb01576763c77db4e6",
+          "release": 2,
+          "start": 133,
+          "value": "12.6"
+        },
+        {
+          "cite": "javi",
+          "end": 181,
+          "key": {
+            "conditions": [
+              "inversion"
+            ],
+            "measurement": "insulation resistance",
+            "site": "Tawny Kiln",
+            "subject": "Ochre Tile",
+            "unit": "K/W"
+          },
+          "quote_sha256": "d21a3e3393e9abf7d71c2f3c3b0c2294dbfd13dc651ef3b44526febe916c1e0d",
+          "release": 2,
+          "start": 173,
+          "value": "5.14"
+        },
+        {
+          "cite": "meka",
+          "end": 151,
+          "key": {
+            "conditions": [],
+            "measurement": "infiltration speed",
+            "site": "Juniper Shelf",
+            "subject": "Alder Sheet",
+            "unit": "mm/h"
+          },
+          "quote_sha256": "e427f6a32782531dc64f5fc8096cecc9d0ff18015089d419e1f16ca2fa4de611",
+          "release": 2,
+          "start": 142,
+          "value": "14.9"
+        },
+        {
+          "cite": "sivu",
+          "end": 161,
+          "key": {
+            "conditions": [
+              "motor settings"
+            ],
+            "measurement": "compensation rate",
+            "site": "Vesper Loft",
+            "subject": "Iris Rail",
+            "unit": "um per hour"
+          },
+          "quote_sha256": "29e6ec02dd42bf532d29bf07cd9d6b4ae852a966dee9d0725bb82ce0cd3198f9",
+          "release": 2,
+          "start": 145,
+          "value": "31.6"
+        },
+        {
+          "cite": "yano",
+          "end": 143,
+          "key": {
+            "conditions": [
+              "interferometer",
+              "objective"
+            ],
+            "measurement": "focal drift",
+            "site": "Vesper Loft",
+            "subject": "Iris Rod",
+            "unit": "um per hour"
+          },
+          "quote_sha256": "89bf4dff58cfb2dd8a73aee82f9aa49567a1f5fb63bee38544880f5d69802c28",
+          "release": 2,
+          "start": 127,
+          "value": "21.4"
+        },
+        {
+          "cite": "roki",
+          "end": 171,
+          "key": {
+            "conditions": [],
+            "measurement": "braid mass",
+            "site": "Flint Yard",
+            "subject": "Sage Braid",
+            "unit": "mg/m"
+          },
+          "quote_sha256": "b555eacc05a8976e5a3b097d13a3d7484febea66409c62a69df766df035d64b0",
+          "release": 2,
+          "start": 162,
+          "value": "83.2"
+        },
+        {
+          "cite": "palu",
+          "end": 148,
+          "key": {
+            "conditions": [
+              "nominal",
+              "sheltered"
+            ],
+            "measurement": "peak spacing",
+            "site": "Mica Sound",
+            "subject": "Drift Window",
+            "unit": "ms"
+          },
+          "quote_sha256": "6a8ec4188178d905b1a690c65c72176454c7baa6b428154d035bab13e11777d9",
+          "release": 3,
+          "start": 141,
+          "value": "71.3"
+        },
+        {
+          "cite": "tumo",
+          "end": 163,
+          "key": {
+            "conditions": [
+              "inversion",
+              "prediction",
+              "two-panel wall"
+            ],
+            "measurement": "panel resistance",
+            "site": "Tawny Kiln",
+            "subject": "Narrow Vault",
+            "unit": "K/W"
+          },
+          "quote_sha256": "0b9c22fd7003f21642ea385b17c58f530f8b16cb6e90775720adf23327b2329d",
+          "release": 3,
+          "start": 155,
+          "value": "8.63"
+        },
+        {
+          "cite": "zoru",
+          "end": 140,
+          "key": {
+            "conditions": [
+              "prediction",
+              "thin lens"
+            ],
+            "measurement": "wetting-front speed",
+            "site": "Juniper Shelf",
+            "subject": "Alder Sheet",
+            "unit": "mm/h"
+          },
+          "quote_sha256": "5a143d691d0e1e0ec71c279e59e314ed467131d062c8dd8c58a2f79a0b5e9822",
+          "release": 3,
+          "start": 131,
+          "value": "19.6"
+        },
+        {
+          "cite": "gilu",
+          "end": 123,
+          "key": {
+            "conditions": [
+              "two-face camera"
+            ],
+            "measurement": "dye-front speed",
+            "site": "Juniper Shelf",
+            "subject": "Hazel Dish",
+            "unit": "mm/h"
+          },
+          "quote_sha256": "eb0f07a4a4e4afc3b476baa3eec1ecd9116a926c63ae883b210df3fa71d851ac",
+          "release": 3,
+          "start": 114,
+          "value": "10.3"
+        },
+        {
+          "cite": "daki",
+          "end": 126,
+          "key": {
+            "conditions": [
+              "compensation files",
+              "prediction"
+            ],
+            "measurement": "image walk",
+            "site": "Vesper Loft",
+            "subject": "Copper Screen",
+            "unit": "um per hour"
+          },
+          "quote_sha256": "2f1fb0b651cb4063d646cb12b8d9501d7f267db46fbb29659c714cc0972948f9",
+          "release": 3,
+          "start": 110,
+          "value": "35.9"
+        },
+        {
+          "cite": "juve",
+          "end": 136,
+          "key": {
+            "conditions": [
+              "design bill",
+              "nominal"
+            ],
+            "measurement": "linear mass",
+            "site": "Flint Yard",
+            "subject": "Marsh Ribbon",
+            "unit": "mg/m"
+          },
+          "quote_sha256": "044a855a38de44fa7323b7db5b438b8bbbd3c7fb8764ac3bab0678c9e975b448",
+          "release": 3,
+          "start": 126,
+          "value": "126.4"
+        },
+        {
+          "cite": "dovu",
+          "end": 171,
+          "key": {
+            "conditions": [
+              "float",
+              "median"
+            ],
+            "measurement": "channel delay",
+            "site": "Mica Sound",
+            "subject": "Reed Frame",
+            "unit": "ms"
+          },
+          "quote_sha256": "ed45de38614f4fd80fab7fe9c5c0f93e82334e6323ec18692641dde4939657a7",
+          "release": 4,
+          "start": 164,
+          "value": "23.8"
+        },
+        {
+          "cite": "huki",
+          "end": 155,
+          "key": {
+            "conditions": [
+              "flat shoe"
+            ],
+            "measurement": "contact resistance",
+            "site": "Tawny Kiln",
+            "subject": "Ochre Tile",
+            "unit": "K/W"
+          },
+          "quote_sha256": "d1ec9abc56cbf538e73d4a70b9b6cb4ff90d6a2e471a5553457a5441a40acc3b",
+          "release": 4,
+          "start": 147,
+          "value": "4.39"
+        },
+        {
+          "cite": "quva",
+          "end": 146,
+          "key": {
+            "conditions": [],
+            "measurement": "dye-front speed",
+            "site": "Juniper Shelf",
+            "subject": "Hazel Drum",
+            "unit": "mm/h"
+          },
+          "quote_sha256": "864cbfd75f770e82d7a9b879d537f24a4aa3fb225bb050fa809d2f5865321893",
+          "release": 4,
+          "start": 137,
+          "value": "13.2"
+        },
+        {
+          "cite": "pexo",
+          "end": 159,
+          "key": {
+            "conditions": [],
+            "measurement": "focal drift",
+            "site": "Vesper Loft",
+            "subject": "Iris Rail",
+            "unit": "um per hour"
+          },
+          "quote_sha256": "0a6a383e6c4f53399d5b0ca91e0f4c41180f5534930796c5e1a316f7cfc93fd4",
+          "release": 4,
+          "start": 143,
+          "value": "24.1"
+        },
+        {
+          "cite": "hazu",
+          "end": 153,
+          "key": {
+            "conditions": [
+              "baseline"
+            ],
+            "measurement": "linear mass",
+            "site": "Flint Yard",
+            "subject": "Raven Spool",
+            "unit": "mg/m"
+          },
+          "quote_sha256": "b735f487d26a5d88ffc4e6695adc8cc9d7cd6c5c5591f20544094ba5b35e14eb",
+          "release": 4,
+          "start": 144,
+          "value": "58.9"
+        },
+        {
+          "cite": "kesi",
+          "end": 157,
+          "key": {
+            "conditions": [
+              "deep mooring"
+            ],
+            "measurement": "round-trip delay",
+            "site": "Mica Sound",
+            "subject": "Bent Line",
+            "unit": "ms"
+          },
+          "quote_sha256": "428ac836984b863013f4878f52aacfeac0f342518682cf56f9c9eeca7aa34060",
+          "release": 5,
+          "start": 150,
+          "value": "96.2"
+        },
+        {
+          "cite": "ceno",
+          "end": 129,
+          "key": {
+            "conditions": [
+              "detached"
+            ],
+            "measurement": "radial resistance",
+            "site": "Tawny Kiln",
+            "subject": "Glass Collar",
+            "unit": "K/W"
+          },
+          "quote_sha256": "7baf5d4379e1f3d3985074c053990e5e8b3ca8dc8a8f52bf875391288aec6a3b",
+          "release": 5,
+          "start": 121,
+          "value": "7.28"
+        },
+        {
+          "cite": "rima",
+          "end": 134,
+          "key": {
+            "conditions": [
+              "buried pair"
+            ],
+            "measurement": "capillary rise speed",
+            "site": "Juniper Shelf",
+            "subject": "Ash Column",
+            "unit": "mm/h"
+          },
+          "quote_sha256": "11e564f978cd2ac4c7ff8f0b69e3c286ad7935115a5d8cfb89b50d967d694745",
+          "release": 5,
+          "start": 125,
+          "value": "6.84"
+        },
+        {
+          "cite": "cavi",
+          "end": 143,
+          "key": {
+            "conditions": [
+              "objective"
+            ],
+            "measurement": "lateral creep",
+            "site": "Vesper Loft",
+            "subject": "Tide Mirror",
+            "unit": "um per hour"
+          },
+          "quote_sha256": "1b0f749715eeb4f7008f5e1aaa3efbdf402cf2c6317301ca0a62c212022cecf5",
+          "release": 5,
+          "start": 127,
+          "value": "17.3"
+        },
+        {
+          "cite": "bufo",
+          "end": 111,
+          "key": {
+            "conditions": [],
+            "measurement": "coating pickup",
+            "site": "Flint Yard",
+            "subject": "Dye Strand",
+            "unit": "mg/m"
+          },
+          "quote_sha256": "f356814bf468af1ca8b6f6bd25692b5b98411269c624affb3926d78dce9cb750",
+          "release": 5,
+          "start": 102,
+          "value": "15.2"
+        },
+        {
+          "cite": "faro",
+          "end": 192,
+          "key": {
+            "conditions": [
+              "independent instrument",
+              "nominal",
+              "sheltered"
+            ],
+            "measurement": "peak spacing",
+            "site": "Mica Sound",
+            "subject": "Drift Window",
+            "unit": "ms"
+          },
+          "quote_sha256": "ec8f37dcc2b6fafb66169802b33a2127979c2569684ea6b5d071497b61308f1e",
+          "release": 6,
+          "start": 185,
+          "value": "66.1"
+        },
+        {
+          "cite": "sajo",
+          "end": 123,
+          "key": {
+            "conditions": [
+              "inversion",
+              "prediction"
+            ],
+            "measurement": "panel resistance",
+            "site": "Tawny Kiln",
+            "subject": "Narrow Vault",
+            "unit": "K/W"
+          },
+          "quote_sha256": "256df31ce0d98d389845e6296b93bb5a3ffbcb4eede6ee225249049f360409fe",
+          "release": 6,
+          "start": 115,
+          "value": "9.12"
+        },
+        {
+          "cite": "lezu",
+          "end": 128,
+          "key": {
+            "conditions": [
+              "direct timing",
+              "transparent lens"
+            ],
+            "measurement": "wetting-front speed",
+            "site": "Juniper Shelf",
+            "subject": "Cedar Lens",
+            "unit": "mm/h"
+          },
+          "quote_sha256": "c8320f3d29072726177b3894dfa0a1dca2b97cbd8b99992ece1c8c4f9293ca02",
+          "release": 6,
+          "start": 119,
+          "value": "16.8"
+        },
+        {
+          "cite": "noba",
+          "end": 107,
+          "key": {
+            "conditions": [],
+            "measurement": "image walk",
+            "site": "Vesper Loft",
+            "subject": "Copper Screen",
+            "unit": "um per hour"
+          },
+          "quote_sha256": "a28de7501ef705552fff24033b04c7f91a03006159c560e89a460d0df4de93f2",
+          "release": 6,
+          "start": 91,
+          "value": "29.8"
+        },
+        {
+          "cite": "xaru",
+          "end": 113,
+          "key": {
+            "conditions": [
+              "finished ribbon",
+              "observed",
+              "weighed cut"
+            ],
+            "measurement": "linear mass",
+            "site": "Flint Yard",
+            "subject": "Marsh Ribbon",
+            "unit": "mg/m"
+          },
+          "quote_sha256": "fe2416397b698a2e7a7b9cef5ba766348d6af5b9fa8013992883a646acfbbedf",
+          "release": 6,
+          "start": 103,
+          "value": "131.8"
+        }
+      ],
+      "rejected": []
+    }
+  },
+  "rows": [
+    {
+      "horizon": 1,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "voni",
+          "span": {
+            "block_id": "voni",
+            "char_end": 123,
+            "char_start": 114,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "5bcc1c44e70efdb25ee3eb9bb2e7cbafb295494530257e48cedb369a2ccb25d7"
+          },
+          "value": "11.7"
+        },
+        "no_dependencies": {
+          "cite": "voni",
+          "span": {
+            "block_id": "voni",
+            "char_end": 123,
+            "char_start": 114,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "5bcc1c44e70efdb25ee3eb9bb2e7cbafb295494530257e48cedb369a2ccb25d7"
+          },
+          "value": "11.7"
+        },
+        "table": {
+          "cite": "voni",
+          "span": {
+            "block_id": "voni",
+            "char_end": 123,
+            "char_start": 114,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "5bcc1c44e70efdb25ee3eb9bb2e7cbafb295494530257e48cedb369a2ccb25d7"
+          },
+          "value": "11.7"
+        }
+      },
+      "task": "bivu"
+    },
+    {
+      "horizon": 2,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "nuxi",
+          "span": {
+            "block_id": "nuxi",
+            "char_end": 150,
+            "char_start": 143,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "b2e614ed624d8c7ffc69d3fe40567687c9fcb3564531f1e8cb87f2b00b03a1f1"
+          },
+          "value": "18.4"
+        },
+        "no_dependencies": {
+          "cite": "nuxi",
+          "span": {
+            "block_id": "nuxi",
+            "char_end": 150,
+            "char_start": 143,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "b2e614ed624d8c7ffc69d3fe40567687c9fcb3564531f1e8cb87f2b00b03a1f1"
+          },
+          "value": "18.4"
+        },
+        "table": {
+          "cite": "nuxi",
+          "span": {
+            "block_id": "nuxi",
+            "char_end": 150,
+            "char_start": 143,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "b2e614ed624d8c7ffc69d3fe40567687c9fcb3564531f1e8cb87f2b00b03a1f1"
+          },
+          "value": "18.4"
+        }
+      },
+      "task": "lumi"
+    },
+    {
+      "horizon": 2,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "tevo"
+    },
+    {
+      "horizon": 2,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "fenu",
+          "span": {
+            "block_id": "fenu",
+            "char_end": 145,
+            "char_start": 129,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "e0d9fde812de83fc6bf8d7fc6892f35316960e828295328ff300ca87d0c6b67e"
+          },
+          "value": "27.5"
+        },
+        "no_dependencies": {
+          "cite": "fenu",
+          "span": {
+            "block_id": "fenu",
+            "char_end": 145,
+            "char_start": 129,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "e0d9fde812de83fc6bf8d7fc6892f35316960e828295328ff300ca87d0c6b67e"
+          },
+          "value": "27.5"
+        },
+        "table": {
+          "cite": "fenu",
+          "span": {
+            "block_id": "fenu",
+            "char_end": 145,
+            "char_start": 129,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "e0d9fde812de83fc6bf8d7fc6892f35316960e828295328ff300ca87d0c6b67e"
+          },
+          "value": "27.5"
+        }
+      },
+      "task": "piwo"
+    },
+    {
+      "horizon": 2,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "wela",
+          "span": {
+            "block_id": "wela",
+            "char_end": 144,
+            "char_start": 135,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "23f82c5d3e5f54a95e8458231685b0e282e71ed14e560f24a69ba79fe8eafe38"
+          },
+          "value": "54.6"
+        },
+        "no_dependencies": {
+          "cite": "wela",
+          "span": {
+            "block_id": "wela",
+            "char_end": 144,
+            "char_start": 135,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "23f82c5d3e5f54a95e8458231685b0e282e71ed14e560f24a69ba79fe8eafe38"
+          },
+          "value": "54.6"
+        },
+        "table": {
+          "cite": "wela",
+          "span": {
+            "block_id": "wela",
+            "char_end": 144,
+            "char_start": 135,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "23f82c5d3e5f54a95e8458231685b0e282e71ed14e560f24a69ba79fe8eafe38"
+          },
+          "value": "54.6"
+        }
+      },
+      "task": "ivoz"
+    },
+    {
+      "horizon": 2,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "zelu"
+    },
+    {
+      "horizon": 3,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "cuzi"
+    },
+    {
+      "horizon": 3,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "lypo",
+          "span": {
+            "block_id": "lypo",
+            "char_end": 148,
+            "char_start": 140,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "49a947dcf02e0fd5d6de8676e52cea3833ed40a3923636fb0e889bcdfb570d57"
+          },
+          "value": "3.82"
+        },
+        "no_dependencies": {
+          "cite": "lypo",
+          "span": {
+            "block_id": "lypo",
+            "char_end": 148,
+            "char_start": 140,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "49a947dcf02e0fd5d6de8676e52cea3833ed40a3923636fb0e889bcdfb570d57"
+          },
+          "value": "3.82"
+        },
+        "table": {
+          "cite": "lypo",
+          "span": {
+            "block_id": "lypo",
+            "char_end": 148,
+            "char_start": 140,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "49a947dcf02e0fd5d6de8676e52cea3833ed40a3923636fb0e889bcdfb570d57"
+          },
+          "value": "3.82"
+        }
+      },
+      "task": "ogvi"
+    },
+    {
+      "horizon": 3,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "tumo",
+          "span": {
+            "block_id": "tumo",
+            "char_end": 163,
+            "char_start": 155,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "0b9c22fd7003f21642ea385b17c58f530f8b16cb6e90775720adf23327b2329d"
+          },
+          "value": "8.63"
+        },
+        "no_dependencies": {
+          "cite": "tumo",
+          "span": {
+            "block_id": "tumo",
+            "char_end": 163,
+            "char_start": 155,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "0b9c22fd7003f21642ea385b17c58f530f8b16cb6e90775720adf23327b2329d"
+          },
+          "value": "8.63"
+        },
+        "table": {
+          "cite": "tumo",
+          "span": {
+            "block_id": "tumo",
+            "char_end": 163,
+            "char_start": 155,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "0b9c22fd7003f21642ea385b17c58f530f8b16cb6e90775720adf23327b2329d"
+          },
+          "value": "8.63"
+        }
+      },
+      "task": "onru"
+    },
+    {
+      "horizon": 3,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "tozi"
+    },
+    {
+      "horizon": 3,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "mobi"
+    },
+    {
+      "horizon": 3,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "daki",
+          "span": {
+            "block_id": "daki",
+            "char_end": 126,
+            "char_start": 110,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "2f1fb0b651cb4063d646cb12b8d9501d7f267db46fbb29659c714cc0972948f9"
+          },
+          "value": "35.9"
+        },
+        "no_dependencies": {
+          "cite": "daki",
+          "span": {
+            "block_id": "daki",
+            "char_end": 126,
+            "char_start": 110,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "2f1fb0b651cb4063d646cb12b8d9501d7f267db46fbb29659c714cc0972948f9"
+          },
+          "value": "35.9"
+        },
+        "table": {
+          "cite": "daki",
+          "span": {
+            "block_id": "daki",
+            "char_end": 126,
+            "char_start": 110,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "2f1fb0b651cb4063d646cb12b8d9501d7f267db46fbb29659c714cc0972948f9"
+          },
+          "value": "35.9"
+        }
+      },
+      "task": "iphu"
+    },
+    {
+      "horizon": 4,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "dovu",
+          "span": {
+            "block_id": "dovu",
+            "char_end": 171,
+            "char_start": 164,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "ed45de38614f4fd80fab7fe9c5c0f93e82334e6323ec18692641dde4939657a7"
+          },
+          "value": "23.8"
+        },
+        "no_dependencies": {
+          "cite": "dovu",
+          "span": {
+            "block_id": "dovu",
+            "char_end": 171,
+            "char_start": 164,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "ed45de38614f4fd80fab7fe9c5c0f93e82334e6323ec18692641dde4939657a7"
+          },
+          "value": "23.8"
+        },
+        "table": {
+          "cite": "dovu",
+          "span": {
+            "block_id": "dovu",
+            "char_end": 171,
+            "char_start": 164,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "ed45de38614f4fd80fab7fe9c5c0f93e82334e6323ec18692641dde4939657a7"
+          },
+          "value": "23.8"
+        }
+      },
+      "task": "vexa"
+    },
+    {
+      "horizon": 4,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": "palu",
+          "span": {
+            "block_id": "palu",
+            "char_end": 148,
+            "char_start": 141,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "6a8ec4188178d905b1a690c65c72176454c7baa6b428154d035bab13e11777d9"
+          },
+          "value": "71.3"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "pivo"
+    },
+    {
+      "horizon": 4,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "wemi",
+          "span": {
+            "block_id": "wemi",
+            "char_end": 140,
+            "char_start": 133,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "88c8d8d853166246a8d68e841c80f995f742381cc49f5ceb01576763c77db4e6"
+          },
+          "value": "12.6"
+        },
+        "no_dependencies": {
+          "cite": "wemi",
+          "span": {
+            "block_id": "wemi",
+            "char_end": 140,
+            "char_start": 133,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "88c8d8d853166246a8d68e841c80f995f742381cc49f5ceb01576763c77db4e6"
+          },
+          "value": "12.6"
+        },
+        "table": {
+          "cite": "wemi",
+          "span": {
+            "block_id": "wemi",
+            "char_end": 140,
+            "char_start": 133,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "88c8d8d853166246a8d68e841c80f995f742381cc49f5ceb01576763c77db4e6"
+          },
+          "value": "12.6"
+        }
+      },
+      "task": "ganu"
+    },
+    {
+      "horizon": 4,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "huki",
+          "span": {
+            "block_id": "huki",
+            "char_end": 155,
+            "char_start": 147,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "d1ec9abc56cbf538e73d4a70b9b6cb4ff90d6a2e471a5553457a5441a40acc3b"
+          },
+          "value": "4.39"
+        },
+        "no_dependencies": {
+          "cite": "huki",
+          "span": {
+            "block_id": "huki",
+            "char_end": 155,
+            "char_start": 147,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "d1ec9abc56cbf538e73d4a70b9b6cb4ff90d6a2e471a5553457a5441a40acc3b"
+          },
+          "value": "4.39"
+        },
+        "table": {
+          "cite": "huki",
+          "span": {
+            "block_id": "huki",
+            "char_end": 155,
+            "char_start": 147,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "d1ec9abc56cbf538e73d4a70b9b6cb4ff90d6a2e471a5553457a5441a40acc3b"
+          },
+          "value": "4.39"
+        }
+      },
+      "task": "naro"
+    },
+    {
+      "horizon": 4,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": "javi",
+          "span": {
+            "block_id": "javi",
+            "char_end": 181,
+            "char_start": 173,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "d21a3e3393e9abf7d71c2f3c3b0c2294dbfd13dc651ef3b44526febe916c1e0d"
+          },
+          "value": "5.14"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "melu"
+    },
+    {
+      "horizon": 4,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "bexa",
+          "span": {
+            "block_id": "bexa",
+            "char_end": 146,
+            "char_start": 138,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "87942fbf5109e4689145aced8ed38f195a807de0b860aa8e903c8b4be250acd4"
+          },
+          "value": "2.47"
+        },
+        "no_dependencies": {
+          "cite": "bexa",
+          "span": {
+            "block_id": "bexa",
+            "char_end": 146,
+            "char_start": 138,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "87942fbf5109e4689145aced8ed38f195a807de0b860aa8e903c8b4be250acd4"
+          },
+          "value": "2.47"
+        },
+        "table": {
+          "cite": "bexa",
+          "span": {
+            "block_id": "bexa",
+            "char_end": 146,
+            "char_start": 138,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "87942fbf5109e4689145aced8ed38f195a807de0b860aa8e903c8b4be250acd4"
+          },
+          "value": "2.47"
+        }
+      },
+      "task": "ahua"
+    },
+    {
+      "horizon": 4,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "quva",
+          "span": {
+            "block_id": "quva",
+            "char_end": 146,
+            "char_start": 137,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "864cbfd75f770e82d7a9b879d537f24a4aa3fb225bb050fa809d2f5865321893"
+          },
+          "value": "13.2"
+        },
+        "no_dependencies": {
+          "cite": "quva",
+          "span": {
+            "block_id": "quva",
+            "char_end": 146,
+            "char_start": 137,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "864cbfd75f770e82d7a9b879d537f24a4aa3fb225bb050fa809d2f5865321893"
+          },
+          "value": "13.2"
+        },
+        "table": {
+          "cite": "quva",
+          "span": {
+            "block_id": "quva",
+            "char_end": 146,
+            "char_start": 137,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "864cbfd75f770e82d7a9b879d537f24a4aa3fb225bb050fa809d2f5865321893"
+          },
+          "value": "13.2"
+        }
+      },
+      "task": "orli"
+    },
+    {
+      "horizon": 4,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": "zoru",
+          "span": {
+            "block_id": "zoru",
+            "char_end": 140,
+            "char_start": 131,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "5a143d691d0e1e0ec71c279e59e314ed467131d062c8dd8c58a2f79a0b5e9822"
+          },
+          "value": "19.6"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "moru"
+    },
+    {
+      "horizon": 4,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "gilu",
+          "span": {
+            "block_id": "gilu",
+            "char_end": 123,
+            "char_start": 114,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "eb0f07a4a4e4afc3b476baa3eec1ecd9116a926c63ae883b210df3fa71d851ac"
+          },
+          "value": "10.3"
+        },
+        "no_dependencies": {
+          "cite": "gilu",
+          "span": {
+            "block_id": "gilu",
+            "char_end": 123,
+            "char_start": 114,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "eb0f07a4a4e4afc3b476baa3eec1ecd9116a926c63ae883b210df3fa71d851ac"
+          },
+          "value": "10.3"
+        },
+        "table": {
+          "cite": "gilu",
+          "span": {
+            "block_id": "gilu",
+            "char_end": 123,
+            "char_start": 114,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "eb0f07a4a4e4afc3b476baa3eec1ecd9116a926c63ae883b210df3fa71d851ac"
+          },
+          "value": "10.3"
+        }
+      },
+      "task": "iavu"
+    },
+    {
+      "horizon": 4,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "pexo",
+          "span": {
+            "block_id": "pexo",
+            "char_end": 159,
+            "char_start": 143,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "0a6a383e6c4f53399d5b0ca91e0f4c41180f5534930796c5e1a316f7cfc93fd4"
+          },
+          "value": "24.1"
+        },
+        "no_dependencies": {
+          "cite": "pexo",
+          "span": {
+            "block_id": "pexo",
+            "char_end": 159,
+            "char_start": 143,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "0a6a383e6c4f53399d5b0ca91e0f4c41180f5534930796c5e1a316f7cfc93fd4"
+          },
+          "value": "24.1"
+        },
+        "table": {
+          "cite": "pexo",
+          "span": {
+            "block_id": "pexo",
+            "char_end": 159,
+            "char_start": 143,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "0a6a383e6c4f53399d5b0ca91e0f4c41180f5534930796c5e1a316f7cfc93fd4"
+          },
+          "value": "24.1"
+        }
+      },
+      "task": "emvi"
+    },
+    {
+      "horizon": 4,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": "sivu",
+          "span": {
+            "block_id": "sivu",
+            "char_end": 161,
+            "char_start": 145,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "29e6ec02dd42bf532d29bf07cd9d6b4ae852a966dee9d0725bb82ce0cd3198f9"
+          },
+          "value": "31.6"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "ezka"
+    },
+    {
+      "horizon": 4,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "yano",
+          "span": {
+            "block_id": "yano",
+            "char_end": 143,
+            "char_start": 127,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "89bf4dff58cfb2dd8a73aee82f9aa49567a1f5fb63bee38544880f5d69802c28"
+          },
+          "value": "21.4"
+        },
+        "no_dependencies": {
+          "cite": "yano",
+          "span": {
+            "block_id": "yano",
+            "char_end": 143,
+            "char_start": 127,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "89bf4dff58cfb2dd8a73aee82f9aa49567a1f5fb63bee38544880f5d69802c28"
+          },
+          "value": "21.4"
+        },
+        "table": {
+          "cite": "yano",
+          "span": {
+            "block_id": "yano",
+            "char_end": 143,
+            "char_start": 127,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "89bf4dff58cfb2dd8a73aee82f9aa49567a1f5fb63bee38544880f5d69802c28"
+          },
+          "value": "21.4"
+        }
+      },
+      "task": "vugi"
+    },
+    {
+      "horizon": 4,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "hazu",
+          "span": {
+            "block_id": "hazu",
+            "char_end": 153,
+            "char_start": 144,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "b735f487d26a5d88ffc4e6695adc8cc9d7cd6c5c5591f20544094ba5b35e14eb"
+          },
+          "value": "58.9"
+        },
+        "no_dependencies": {
+          "cite": "hazu",
+          "span": {
+            "block_id": "hazu",
+            "char_end": 153,
+            "char_start": 144,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "b735f487d26a5d88ffc4e6695adc8cc9d7cd6c5c5591f20544094ba5b35e14eb"
+          },
+          "value": "58.9"
+        },
+        "table": {
+          "cite": "hazu",
+          "span": {
+            "block_id": "hazu",
+            "char_end": 153,
+            "char_start": 144,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "b735f487d26a5d88ffc4e6695adc8cc9d7cd6c5c5591f20544094ba5b35e14eb"
+          },
+          "value": "58.9"
+        }
+      },
+      "task": "unba"
+    },
+    {
+      "horizon": 4,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": "juve",
+          "span": {
+            "block_id": "juve",
+            "char_end": 136,
+            "char_start": 126,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "044a855a38de44fa7323b7db5b438b8bbbd3c7fb8764ac3bab0678c9e975b448"
+          },
+          "value": "126.4"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "asfi"
+    },
+    {
+      "horizon": 4,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "tegi",
+          "span": {
+            "block_id": "tegi",
+            "char_end": 162,
+            "char_start": 153,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "0333dd827850cc994efba9a98dcbdc3e86db4ad6fb8658609acd4d36fef40fff"
+          },
+          "value": "51.7"
+        },
+        "no_dependencies": {
+          "cite": "tegi",
+          "span": {
+            "block_id": "tegi",
+            "char_end": 162,
+            "char_start": 153,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "0333dd827850cc994efba9a98dcbdc3e86db4ad6fb8658609acd4d36fef40fff"
+          },
+          "value": "51.7"
+        },
+        "table": {
+          "cite": "tegi",
+          "span": {
+            "block_id": "tegi",
+            "char_end": 162,
+            "char_start": 153,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "0333dd827850cc994efba9a98dcbdc3e86db4ad6fb8658609acd4d36fef40fff"
+          },
+          "value": "51.7"
+        }
+      },
+      "task": "acuq"
+    },
+    {
+      "horizon": 6,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "faro",
+          "span": {
+            "block_id": "faro",
+            "char_end": 192,
+            "char_start": 185,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "ec8f37dcc2b6fafb66169802b33a2127979c2569684ea6b5d071497b61308f1e"
+          },
+          "value": "66.1"
+        },
+        "no_dependencies": {
+          "cite": "faro",
+          "span": {
+            "block_id": "faro",
+            "char_end": 192,
+            "char_start": 185,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "ec8f37dcc2b6fafb66169802b33a2127979c2569684ea6b5d071497b61308f1e"
+          },
+          "value": "66.1"
+        },
+        "table": {
+          "cite": "faro",
+          "span": {
+            "block_id": "faro",
+            "char_end": 192,
+            "char_start": 185,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "ec8f37dcc2b6fafb66169802b33a2127979c2569684ea6b5d071497b61308f1e"
+          },
+          "value": "66.1"
+        }
+      },
+      "task": "efra"
+    },
+    {
+      "horizon": 6,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "lezu",
+          "span": {
+            "block_id": "lezu",
+            "char_end": 128,
+            "char_start": 119,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "c8320f3d29072726177b3894dfa0a1dca2b97cbd8b99992ece1c8c4f9293ca02"
+          },
+          "value": "16.8"
+        },
+        "no_dependencies": {
+          "cite": "lezu",
+          "span": {
+            "block_id": "lezu",
+            "char_end": 128,
+            "char_start": 119,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "c8320f3d29072726177b3894dfa0a1dca2b97cbd8b99992ece1c8c4f9293ca02"
+          },
+          "value": "16.8"
+        },
+        "table": {
+          "cite": "lezu",
+          "span": {
+            "block_id": "lezu",
+            "char_end": 128,
+            "char_start": 119,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "c8320f3d29072726177b3894dfa0a1dca2b97cbd8b99992ece1c8c4f9293ca02"
+          },
+          "value": "16.8"
+        }
+      },
+      "task": "epdi"
+    },
+    {
+      "horizon": 6,
+      "mode": "curated",
+      "outputs": {
+        "kvcs": {
+          "cite": "xaru",
+          "span": {
+            "block_id": "xaru",
+            "char_end": 113,
+            "char_start": 103,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "fe2416397b698a2e7a7b9cef5ba766348d6af5b9fa8013992883a646acfbbedf"
+          },
+          "value": "131.8"
+        },
+        "no_dependencies": {
+          "cite": "xaru",
+          "span": {
+            "block_id": "xaru",
+            "char_end": 113,
+            "char_start": 103,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "fe2416397b698a2e7a7b9cef5ba766348d6af5b9fa8013992883a646acfbbedf"
+          },
+          "value": "131.8"
+        },
+        "table": {
+          "cite": "xaru",
+          "span": {
+            "block_id": "xaru",
+            "char_end": 113,
+            "char_start": 103,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "fe2416397b698a2e7a7b9cef5ba766348d6af5b9fa8013992883a646acfbbedf"
+          },
+          "value": "131.8"
+        }
+      },
+      "task": "ryna"
+    },
+    {
+      "horizon": 1,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "voni",
+          "span": {
+            "block_id": "voni",
+            "char_end": 123,
+            "char_start": 114,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "5bcc1c44e70efdb25ee3eb9bb2e7cbafb295494530257e48cedb369a2ccb25d7"
+          },
+          "value": "11.7"
+        },
+        "no_dependencies": {
+          "cite": "voni",
+          "span": {
+            "block_id": "voni",
+            "char_end": 123,
+            "char_start": 114,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "5bcc1c44e70efdb25ee3eb9bb2e7cbafb295494530257e48cedb369a2ccb25d7"
+          },
+          "value": "11.7"
+        },
+        "table": {
+          "cite": "voni",
+          "span": {
+            "block_id": "voni",
+            "char_end": 123,
+            "char_start": 114,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "5bcc1c44e70efdb25ee3eb9bb2e7cbafb295494530257e48cedb369a2ccb25d7"
+          },
+          "value": "11.7"
+        }
+      },
+      "task": "bivu"
+    },
+    {
+      "horizon": 2,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "nuxi",
+          "span": {
+            "block_id": "nuxi",
+            "char_end": 150,
+            "char_start": 143,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "b2e614ed624d8c7ffc69d3fe40567687c9fcb3564531f1e8cb87f2b00b03a1f1"
+          },
+          "value": "18.4"
+        },
+        "no_dependencies": {
+          "cite": "nuxi",
+          "span": {
+            "block_id": "nuxi",
+            "char_end": 150,
+            "char_start": 143,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "b2e614ed624d8c7ffc69d3fe40567687c9fcb3564531f1e8cb87f2b00b03a1f1"
+          },
+          "value": "18.4"
+        },
+        "table": {
+          "cite": "nuxi",
+          "span": {
+            "block_id": "nuxi",
+            "char_end": 150,
+            "char_start": 143,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "b2e614ed624d8c7ffc69d3fe40567687c9fcb3564531f1e8cb87f2b00b03a1f1"
+          },
+          "value": "18.4"
+        }
+      },
+      "task": "lumi"
+    },
+    {
+      "horizon": 2,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "tevo"
+    },
+    {
+      "horizon": 2,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "fenu",
+          "span": {
+            "block_id": "fenu",
+            "char_end": 145,
+            "char_start": 129,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "e0d9fde812de83fc6bf8d7fc6892f35316960e828295328ff300ca87d0c6b67e"
+          },
+          "value": "27.5"
+        },
+        "no_dependencies": {
+          "cite": "fenu",
+          "span": {
+            "block_id": "fenu",
+            "char_end": 145,
+            "char_start": 129,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "e0d9fde812de83fc6bf8d7fc6892f35316960e828295328ff300ca87d0c6b67e"
+          },
+          "value": "27.5"
+        },
+        "table": {
+          "cite": "fenu",
+          "span": {
+            "block_id": "fenu",
+            "char_end": 145,
+            "char_start": 129,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "e0d9fde812de83fc6bf8d7fc6892f35316960e828295328ff300ca87d0c6b67e"
+          },
+          "value": "27.5"
+        }
+      },
+      "task": "piwo"
+    },
+    {
+      "horizon": 2,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "wela",
+          "span": {
+            "block_id": "wela",
+            "char_end": 144,
+            "char_start": 135,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "23f82c5d3e5f54a95e8458231685b0e282e71ed14e560f24a69ba79fe8eafe38"
+          },
+          "value": "54.6"
+        },
+        "no_dependencies": {
+          "cite": "wela",
+          "span": {
+            "block_id": "wela",
+            "char_end": 144,
+            "char_start": 135,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "23f82c5d3e5f54a95e8458231685b0e282e71ed14e560f24a69ba79fe8eafe38"
+          },
+          "value": "54.6"
+        },
+        "table": {
+          "cite": "wela",
+          "span": {
+            "block_id": "wela",
+            "char_end": 144,
+            "char_start": 135,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "23f82c5d3e5f54a95e8458231685b0e282e71ed14e560f24a69ba79fe8eafe38"
+          },
+          "value": "54.6"
+        }
+      },
+      "task": "ivoz"
+    },
+    {
+      "horizon": 2,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "zelu"
+    },
+    {
+      "horizon": 3,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "cuzi"
+    },
+    {
+      "horizon": 3,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "lypo",
+          "span": {
+            "block_id": "lypo",
+            "char_end": 148,
+            "char_start": 140,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "49a947dcf02e0fd5d6de8676e52cea3833ed40a3923636fb0e889bcdfb570d57"
+          },
+          "value": "3.82"
+        },
+        "no_dependencies": {
+          "cite": "lypo",
+          "span": {
+            "block_id": "lypo",
+            "char_end": 148,
+            "char_start": 140,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "49a947dcf02e0fd5d6de8676e52cea3833ed40a3923636fb0e889bcdfb570d57"
+          },
+          "value": "3.82"
+        },
+        "table": {
+          "cite": "lypo",
+          "span": {
+            "block_id": "lypo",
+            "char_end": 148,
+            "char_start": 140,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "49a947dcf02e0fd5d6de8676e52cea3833ed40a3923636fb0e889bcdfb570d57"
+          },
+          "value": "3.82"
+        }
+      },
+      "task": "ogvi"
+    },
+    {
+      "horizon": 3,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "tumo",
+          "span": {
+            "block_id": "tumo",
+            "char_end": 163,
+            "char_start": 155,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "0b9c22fd7003f21642ea385b17c58f530f8b16cb6e90775720adf23327b2329d"
+          },
+          "value": "8.63"
+        },
+        "no_dependencies": {
+          "cite": "tumo",
+          "span": {
+            "block_id": "tumo",
+            "char_end": 163,
+            "char_start": 155,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "0b9c22fd7003f21642ea385b17c58f530f8b16cb6e90775720adf23327b2329d"
+          },
+          "value": "8.63"
+        },
+        "table": {
+          "cite": "tumo",
+          "span": {
+            "block_id": "tumo",
+            "char_end": 163,
+            "char_start": 155,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "0b9c22fd7003f21642ea385b17c58f530f8b16cb6e90775720adf23327b2329d"
+          },
+          "value": "8.63"
+        }
+      },
+      "task": "onru"
+    },
+    {
+      "horizon": 3,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "tozi"
+    },
+    {
+      "horizon": 3,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "mobi"
+    },
+    {
+      "horizon": 3,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "daki",
+          "span": {
+            "block_id": "daki",
+            "char_end": 126,
+            "char_start": 110,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "2f1fb0b651cb4063d646cb12b8d9501d7f267db46fbb29659c714cc0972948f9"
+          },
+          "value": "35.9"
+        },
+        "no_dependencies": {
+          "cite": "daki",
+          "span": {
+            "block_id": "daki",
+            "char_end": 126,
+            "char_start": 110,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "2f1fb0b651cb4063d646cb12b8d9501d7f267db46fbb29659c714cc0972948f9"
+          },
+          "value": "35.9"
+        },
+        "table": {
+          "cite": "daki",
+          "span": {
+            "block_id": "daki",
+            "char_end": 126,
+            "char_start": 110,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "2f1fb0b651cb4063d646cb12b8d9501d7f267db46fbb29659c714cc0972948f9"
+          },
+          "value": "35.9"
+        }
+      },
+      "task": "iphu"
+    },
+    {
+      "horizon": 4,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "dovu",
+          "span": {
+            "block_id": "dovu",
+            "char_end": 171,
+            "char_start": 164,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "ed45de38614f4fd80fab7fe9c5c0f93e82334e6323ec18692641dde4939657a7"
+          },
+          "value": "23.8"
+        },
+        "no_dependencies": {
+          "cite": "dovu",
+          "span": {
+            "block_id": "dovu",
+            "char_end": 171,
+            "char_start": 164,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "ed45de38614f4fd80fab7fe9c5c0f93e82334e6323ec18692641dde4939657a7"
+          },
+          "value": "23.8"
+        },
+        "table": {
+          "cite": "dovu",
+          "span": {
+            "block_id": "dovu",
+            "char_end": 171,
+            "char_start": 164,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "ed45de38614f4fd80fab7fe9c5c0f93e82334e6323ec18692641dde4939657a7"
+          },
+          "value": "23.8"
+        }
+      },
+      "task": "vexa"
+    },
+    {
+      "horizon": 4,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": "palu",
+          "span": {
+            "block_id": "palu",
+            "char_end": 148,
+            "char_start": 141,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "6a8ec4188178d905b1a690c65c72176454c7baa6b428154d035bab13e11777d9"
+          },
+          "value": "71.3"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "pivo"
+    },
+    {
+      "horizon": 4,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "wemi",
+          "span": {
+            "block_id": "wemi",
+            "char_end": 140,
+            "char_start": 133,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "88c8d8d853166246a8d68e841c80f995f742381cc49f5ceb01576763c77db4e6"
+          },
+          "value": "12.6"
+        },
+        "no_dependencies": {
+          "cite": "wemi",
+          "span": {
+            "block_id": "wemi",
+            "char_end": 140,
+            "char_start": 133,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "88c8d8d853166246a8d68e841c80f995f742381cc49f5ceb01576763c77db4e6"
+          },
+          "value": "12.6"
+        },
+        "table": {
+          "cite": "wemi",
+          "span": {
+            "block_id": "wemi",
+            "char_end": 140,
+            "char_start": 133,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "88c8d8d853166246a8d68e841c80f995f742381cc49f5ceb01576763c77db4e6"
+          },
+          "value": "12.6"
+        }
+      },
+      "task": "ganu"
+    },
+    {
+      "horizon": 4,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "naro"
+    },
+    {
+      "horizon": 4,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "melu"
+    },
+    {
+      "horizon": 4,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "bexa",
+          "span": {
+            "block_id": "bexa",
+            "char_end": 146,
+            "char_start": 138,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "87942fbf5109e4689145aced8ed38f195a807de0b860aa8e903c8b4be250acd4"
+          },
+          "value": "2.47"
+        },
+        "no_dependencies": {
+          "cite": "bexa",
+          "span": {
+            "block_id": "bexa",
+            "char_end": 146,
+            "char_start": 138,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "87942fbf5109e4689145aced8ed38f195a807de0b860aa8e903c8b4be250acd4"
+          },
+          "value": "2.47"
+        },
+        "table": {
+          "cite": "bexa",
+          "span": {
+            "block_id": "bexa",
+            "char_end": 146,
+            "char_start": 138,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "87942fbf5109e4689145aced8ed38f195a807de0b860aa8e903c8b4be250acd4"
+          },
+          "value": "2.47"
+        }
+      },
+      "task": "ahua"
+    },
+    {
+      "horizon": 4,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "orli"
+    },
+    {
+      "horizon": 4,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "moru"
+    },
+    {
+      "horizon": 4,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "gilu",
+          "span": {
+            "block_id": "gilu",
+            "char_end": 123,
+            "char_start": 114,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "eb0f07a4a4e4afc3b476baa3eec1ecd9116a926c63ae883b210df3fa71d851ac"
+          },
+          "value": "10.3"
+        },
+        "no_dependencies": {
+          "cite": "gilu",
+          "span": {
+            "block_id": "gilu",
+            "char_end": 123,
+            "char_start": 114,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "eb0f07a4a4e4afc3b476baa3eec1ecd9116a926c63ae883b210df3fa71d851ac"
+          },
+          "value": "10.3"
+        },
+        "table": {
+          "cite": "gilu",
+          "span": {
+            "block_id": "gilu",
+            "char_end": 123,
+            "char_start": 114,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "eb0f07a4a4e4afc3b476baa3eec1ecd9116a926c63ae883b210df3fa71d851ac"
+          },
+          "value": "10.3"
+        }
+      },
+      "task": "iavu"
+    },
+    {
+      "horizon": 4,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "emvi"
+    },
+    {
+      "horizon": 4,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "ezka"
+    },
+    {
+      "horizon": 4,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "yano",
+          "span": {
+            "block_id": "yano",
+            "char_end": 143,
+            "char_start": 127,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "89bf4dff58cfb2dd8a73aee82f9aa49567a1f5fb63bee38544880f5d69802c28"
+          },
+          "value": "21.4"
+        },
+        "no_dependencies": {
+          "cite": "yano",
+          "span": {
+            "block_id": "yano",
+            "char_end": 143,
+            "char_start": 127,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "89bf4dff58cfb2dd8a73aee82f9aa49567a1f5fb63bee38544880f5d69802c28"
+          },
+          "value": "21.4"
+        },
+        "table": {
+          "cite": "yano",
+          "span": {
+            "block_id": "yano",
+            "char_end": 143,
+            "char_start": 127,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "89bf4dff58cfb2dd8a73aee82f9aa49567a1f5fb63bee38544880f5d69802c28"
+          },
+          "value": "21.4"
+        }
+      },
+      "task": "vugi"
+    },
+    {
+      "horizon": 4,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "unba"
+    },
+    {
+      "horizon": 4,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        },
+        "no_dependencies": {
+          "cite": "juve",
+          "span": {
+            "block_id": "juve",
+            "char_end": 136,
+            "char_start": 126,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "044a855a38de44fa7323b7db5b438b8bbbd3c7fb8764ac3bab0678c9e975b448"
+          },
+          "value": "126.4"
+        },
+        "table": {
+          "cite": null,
+          "reason": "absent",
+          "value": "ABSTAIN"
+        }
+      },
+      "task": "asfi"
+    },
+    {
+      "horizon": 4,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "tegi",
+          "span": {
+            "block_id": "tegi",
+            "char_end": 162,
+            "char_start": 153,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "0333dd827850cc994efba9a98dcbdc3e86db4ad6fb8658609acd4d36fef40fff"
+          },
+          "value": "51.7"
+        },
+        "no_dependencies": {
+          "cite": "tegi",
+          "span": {
+            "block_id": "tegi",
+            "char_end": 162,
+            "char_start": 153,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "0333dd827850cc994efba9a98dcbdc3e86db4ad6fb8658609acd4d36fef40fff"
+          },
+          "value": "51.7"
+        },
+        "table": {
+          "cite": "tegi",
+          "span": {
+            "block_id": "tegi",
+            "char_end": 162,
+            "char_start": 153,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "0333dd827850cc994efba9a98dcbdc3e86db4ad6fb8658609acd4d36fef40fff"
+          },
+          "value": "51.7"
+        }
+      },
+      "task": "acuq"
+    },
+    {
+      "horizon": 6,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "faro",
+          "span": {
+            "block_id": "faro",
+            "char_end": 192,
+            "char_start": 185,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "ec8f37dcc2b6fafb66169802b33a2127979c2569684ea6b5d071497b61308f1e"
+          },
+          "value": "66.1"
+        },
+        "no_dependencies": {
+          "cite": "faro",
+          "span": {
+            "block_id": "faro",
+            "char_end": 192,
+            "char_start": 185,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "ec8f37dcc2b6fafb66169802b33a2127979c2569684ea6b5d071497b61308f1e"
+          },
+          "value": "66.1"
+        },
+        "table": {
+          "cite": "faro",
+          "span": {
+            "block_id": "faro",
+            "char_end": 192,
+            "char_start": 185,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "ec8f37dcc2b6fafb66169802b33a2127979c2569684ea6b5d071497b61308f1e"
+          },
+          "value": "66.1"
+        }
+      },
+      "task": "efra"
+    },
+    {
+      "horizon": 6,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "lezu",
+          "span": {
+            "block_id": "lezu",
+            "char_end": 128,
+            "char_start": 119,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "c8320f3d29072726177b3894dfa0a1dca2b97cbd8b99992ece1c8c4f9293ca02"
+          },
+          "value": "16.8"
+        },
+        "no_dependencies": {
+          "cite": "lezu",
+          "span": {
+            "block_id": "lezu",
+            "char_end": 128,
+            "char_start": 119,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "c8320f3d29072726177b3894dfa0a1dca2b97cbd8b99992ece1c8c4f9293ca02"
+          },
+          "value": "16.8"
+        },
+        "table": {
+          "cite": "lezu",
+          "span": {
+            "block_id": "lezu",
+            "char_end": 128,
+            "char_start": 119,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "c8320f3d29072726177b3894dfa0a1dca2b97cbd8b99992ece1c8c4f9293ca02"
+          },
+          "value": "16.8"
+        }
+      },
+      "task": "epdi"
+    },
+    {
+      "horizon": 6,
+      "mode": "text_rules",
+      "outputs": {
+        "kvcs": {
+          "cite": "xaru",
+          "span": {
+            "block_id": "xaru",
+            "char_end": 113,
+            "char_start": 103,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "fe2416397b698a2e7a7b9cef5ba766348d6af5b9fa8013992883a646acfbbedf"
+          },
+          "value": "131.8"
+        },
+        "no_dependencies": {
+          "cite": "xaru",
+          "span": {
+            "block_id": "xaru",
+            "char_end": 113,
+            "char_start": 103,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "fe2416397b698a2e7a7b9cef5ba766348d6af5b9fa8013992883a646acfbbedf"
+          },
+          "value": "131.8"
+        },
+        "table": {
+          "cite": "xaru",
+          "span": {
+            "block_id": "xaru",
+            "char_end": 113,
+            "char_start": 103,
+            "doc_id": "round2-notebook",
+            "quote_sha256": "fe2416397b698a2e7a7b9cef5ba766348d6af5b9fa8013992883a646acfbbedf"
+          },
+          "value": "131.8"
+        }
+      },
+      "task": "ryna"
+    }
+  ]
+}

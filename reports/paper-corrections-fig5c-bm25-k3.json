@@ -1,0 +1,191 @@
+{
+  "fixture_sha256": "2b5c0078aeed18ac9544be9ac5122b618f937bdcb0979ecf07df4f857aba2fc2",
+  "review": {
+    "gold": [
+      "note-category",
+      "note-literal",
+      "note-rollup"
+    ],
+    "kvcs_variants": {
+      "clean": {
+        "candidate_matched": {
+          "false_positives": [],
+          "missed": [
+            "note-category",
+            "note-rollup"
+          ],
+          "precision": 1.0,
+          "predicted": [
+            "note-literal"
+          ],
+          "recall": 0.3333333333333333
+        },
+        "false_positives": [],
+        "graph_additions": [
+          "note-category",
+          "note-rollup"
+        ],
+        "missed": [],
+        "outside_retrieval": [
+          "note-category",
+          "note-rollup"
+        ],
+        "precision": 1.0,
+        "predicted": [
+          "note-category",
+          "note-literal",
+          "note-rollup"
+        ],
+        "recall": 1.0
+      },
+      "missing": {
+        "candidate_matched": {
+          "false_positives": [],
+          "missed": [
+            "note-category",
+            "note-rollup"
+          ],
+          "precision": 1.0,
+          "predicted": [
+            "note-literal"
+          ],
+          "recall": 0.3333333333333333
+        },
+        "false_positives": [],
+        "graph_additions": [],
+        "missed": [
+          "note-category",
+          "note-rollup"
+        ],
+        "outside_retrieval": [],
+        "precision": 1.0,
+        "predicted": [
+          "note-literal"
+        ],
+        "recall": 0.3333333333333333
+      },
+      "noisy": {
+        "candidate_matched": {
+          "false_positives": [
+            "note-background"
+          ],
+          "missed": [
+            "note-category",
+            "note-rollup"
+          ],
+          "precision": 0.5,
+          "predicted": [
+            "note-background",
+            "note-literal"
+          ],
+          "recall": 0.3333333333333333
+        },
+        "false_positives": [
+          "note-background"
+        ],
+        "graph_additions": [
+          "note-background",
+          "note-category",
+          "note-rollup"
+        ],
+        "missed": [],
+        "outside_retrieval": [
+          "note-category",
+          "note-rollup"
+        ],
+        "precision": 0.75,
+        "predicted": [
+          "note-background",
+          "note-category",
+          "note-literal",
+          "note-rollup"
+        ],
+        "recall": 1.0
+      },
+      "none": {
+        "candidate_matched": {
+          "false_positives": [],
+          "missed": [
+            "note-category",
+            "note-rollup"
+          ],
+          "precision": 1.0,
+          "predicted": [
+            "note-literal"
+          ],
+          "recall": 0.3333333333333333
+        },
+        "false_positives": [],
+        "graph_additions": [],
+        "missed": [
+          "note-category",
+          "note-rollup"
+        ],
+        "outside_retrieval": [],
+        "precision": 1.0,
+        "predicted": [
+          "note-literal"
+        ],
+        "recall": 0.3333333333333333
+      }
+    },
+    "retrieved": [
+      "note-literal",
+      "note-background",
+      "note-coefficient"
+    ],
+    "version_filtered_bm25": {
+      "false_positives": [],
+      "missed": [
+        "note-category",
+        "note-rollup"
+      ],
+      "precision": 1.0,
+      "predicted": [
+        "note-literal"
+      ],
+      "recall": 0.3333333333333333
+    }
+  },
+  "shared_evidence": {
+    "attribution_accuracy": 1.0,
+    "cases": [
+      {
+        "attribution_correct": true,
+        "evidence_id": "fig5c-original-p",
+        "horizon": 3,
+        "id": "before-threshold",
+        "value_correct": true,
+        "wrong_version": false
+      },
+      {
+        "attribution_correct": true,
+        "evidence_id": "fig5c-corrected-p",
+        "horizon": 4,
+        "id": "after-threshold",
+        "value_correct": true,
+        "wrong_version": false
+      },
+      {
+        "attribution_correct": true,
+        "evidence_id": "fig5c-r",
+        "horizon": 3,
+        "id": "before-coefficient",
+        "value_correct": true,
+        "wrong_version": false
+      },
+      {
+        "attribution_correct": true,
+        "evidence_id": "fig5c-r",
+        "horizon": 4,
+        "id": "after-coefficient",
+        "value_correct": true,
+        "wrong_version": false
+      }
+    ],
+    "coverage": 1.0,
+    "value_accuracy": 1.0,
+    "wrong_version_rate": 0.0
+  },
+  "top_k": 3
+}

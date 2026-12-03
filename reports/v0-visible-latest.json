@@ -1,0 +1,562 @@
+{
+  "baseline": "visible-latest",
+  "corpus_id": "company-policy",
+  "rows": [
+    {
+      "abstained": false,
+      "answer": "500 USD",
+      "category": "conflict",
+      "evidence": [
+        {
+          "block_id": "b1",
+          "doc_id": "policy-2024",
+          "quote_sha256": "678ac135e77f06be6b45bb0306fbfcdcdaeb4b0be6fb9ea5d9c7635be93223ae"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "policy-2024"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "conflict.hotel.01"
+    },
+    {
+      "abstained": false,
+      "answer": "600 USD",
+      "category": "conflict",
+      "evidence": [
+        {
+          "block_id": "b1",
+          "doc_id": "memo-2025-01",
+          "quote_sha256": "396be35f6b75e6f43523760d44e84fdec5e07bbd6cbece23aac5ecad337a1260"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "memo-2025-01"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "conflict.hotel.02"
+    },
+    {
+      "abstained": false,
+      "answer": "550 USD",
+      "category": "conflict",
+      "evidence": [
+        {
+          "block_id": "b1",
+          "doc_id": "policy-2025",
+          "quote_sha256": "5bd1376cb27f77f221e23b21cdb3f1f18ce0880d36cece93c5fda66b6a0b1677"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "policy-2025"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "conflict.hotel.03"
+    },
+    {
+      "abstained": false,
+      "answer": "650 USD",
+      "category": "conflict",
+      "evidence": [
+        {
+          "block_id": "b3",
+          "doc_id": "memo-2025-06",
+          "quote_sha256": "1c532d526e4a9e8e542a6ec0a996f23e6073c0c2bf73a1637d38a718b4f8cef0"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "memo-2025-06"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "conflict.hotel.04"
+    },
+    {
+      "abstained": false,
+      "answer": "300 USD",
+      "category": "conflict",
+      "evidence": [
+        {
+          "block_id": "b1",
+          "doc_id": "policy-2026",
+          "quote_sha256": "a6c033cac6c5b026537902a7cd893884079cd2ba38b3ea8ee2b37088545567a4"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "policy-2026"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "conflict.hotel.05"
+    },
+    {
+      "abstained": false,
+      "answer": "450 USD",
+      "category": "conflict",
+      "evidence": [
+        {
+          "block_id": "b1",
+          "doc_id": "memo-2026-03",
+          "quote_sha256": "4a50eda9ced8ac2b7eabcefa63833793aee541dd5a9a53994bdb2ecaf3a41af9"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "memo-2026-03"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "conflict.hotel.06"
+    },
+    {
+      "abstained": false,
+      "answer": "600 USD",
+      "category": "horizon",
+      "evidence": [
+        {
+          "block_id": "b1",
+          "doc_id": "memo-2025-01",
+          "quote_sha256": "396be35f6b75e6f43523760d44e84fdec5e07bbd6cbece23aac5ecad337a1260"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "memo-2025-01"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "horizon.hotel.early"
+    },
+    {
+      "abstained": false,
+      "answer": "300 USD",
+      "category": "horizon",
+      "evidence": [
+        {
+          "block_id": "b1",
+          "doc_id": "policy-2026",
+          "quote_sha256": "a6c033cac6c5b026537902a7cd893884079cd2ba38b3ea8ee2b37088545567a4"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "policy-2026"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "horizon.hotel.late"
+    },
+    {
+      "abstained": true,
+      "answer": null,
+      "category": "horizon",
+      "evidence": [],
+      "metadata": {
+        "baseline": "visible-latest"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "horizon.remote.before"
+    },
+    {
+      "abstained": false,
+      "answer": "2 days/week",
+      "category": "horizon",
+      "evidence": [
+        {
+          "block_id": "b2",
+          "doc_id": "memo-2025-06",
+          "quote_sha256": "208be7bb2a18ef945853e65f5c8daf7d8d50b61af52285fa7a8c5047d37c9f4d"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "memo-2025-06"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "horizon.remote.after"
+    },
+    {
+      "abstained": false,
+      "answer": "3 days/week",
+      "category": "horizon",
+      "evidence": [
+        {
+          "block_id": "b2",
+          "doc_id": "policy-2026",
+          "quote_sha256": "d2133ddab552058a67ffabc7eaf649b1f48158c8058e4c76cef88f8b4829d3e5"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "policy-2026"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "horizon.remote.latest"
+    },
+    {
+      "abstained": false,
+      "answer": "economy",
+      "category": "correction",
+      "evidence": [
+        {
+          "block_id": "b2",
+          "doc_id": "policy-2024",
+          "quote_sha256": "1f16afa0a54fd4a11d661dcf99571a2671708130a66b6836fe59574360d016cc"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "policy-2024"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "correction.travel.01"
+    },
+    {
+      "abstained": false,
+      "answer": "premium economy",
+      "category": "correction",
+      "evidence": [
+        {
+          "block_id": "b2",
+          "doc_id": "policy-2025",
+          "quote_sha256": "1f127dc73211b7027e18656de71ff6e0b300894cd3e0ee3fa914d914dced138d"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "policy-2025"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "correction.travel.02"
+    },
+    {
+      "abstained": false,
+      "answer": "economy",
+      "category": "correction",
+      "evidence": [
+        {
+          "block_id": "b3",
+          "doc_id": "policy-2026",
+          "quote_sha256": "6629ae8932f1073378f91cc6db63815b6355df6538ca2959f23f4d96da6a7ce0"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "policy-2026"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "correction.travel.03"
+    },
+    {
+      "abstained": false,
+      "answer": "premium economy",
+      "category": "correction",
+      "evidence": [
+        {
+          "block_id": "b2",
+          "doc_id": "memo-2026-03",
+          "quote_sha256": "1f127dc73211b7027e18656de71ff6e0b300894cd3e0ee3fa914d914dced138d"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "memo-2026-03"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "correction.travel.04"
+    },
+    {
+      "abstained": true,
+      "answer": null,
+      "category": "identity",
+      "evidence": [],
+      "metadata": {
+        "baseline": "visible-latest"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "identity.vendor.before"
+    },
+    {
+      "abstained": false,
+      "answer": "Acme Travel",
+      "category": "identity",
+      "evidence": [
+        {
+          "block_id": "b2",
+          "doc_id": "memo-2025-01",
+          "quote_sha256": "109a3525df00c5b3f68628bb91304aa3a749851dd5533c4a99b0d28747a553ea"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "memo-2025-01"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "identity.vendor.old"
+    },
+    {
+      "abstained": false,
+      "answer": "Acme Travel Group",
+      "category": "identity",
+      "evidence": [
+        {
+          "block_id": "b1",
+          "doc_id": "memo-2025-06",
+          "quote_sha256": "8d8a1c5e0ead4419e1e67dd7b18601d787d640a47cb1c72a91fb9351fd6243c3"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "memo-2025-06"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "identity.vendor.new"
+    },
+    {
+      "abstained": true,
+      "answer": null,
+      "category": "abstention",
+      "evidence": [],
+      "metadata": {
+        "baseline": "visible-latest"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "abstain.pet.01"
+    },
+    {
+      "abstained": true,
+      "answer": null,
+      "category": "abstention",
+      "evidence": [],
+      "metadata": {
+        "baseline": "visible-latest"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "abstain.sabbatical.01"
+    },
+    {
+      "abstained": false,
+      "answer": "450 USD",
+      "category": "attribution",
+      "evidence": [
+        {
+          "block_id": "b1",
+          "doc_id": "memo-2026-03",
+          "quote_sha256": "4a50eda9ced8ac2b7eabcefa63833793aee541dd5a9a53994bdb2ecaf3a41af9"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "memo-2026-03"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "attribution.hotel.01"
+    },
+    {
+      "abstained": false,
+      "answer": "2 days/week",
+      "category": "attribution",
+      "evidence": [
+        {
+          "block_id": "b2",
+          "doc_id": "memo-2025-06",
+          "quote_sha256": "208be7bb2a18ef945853e65f5c8daf7d8d50b61af52285fa7a8c5047d37c9f4d"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "memo-2025-06"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "attribution.remote.01"
+    },
+    {
+      "abstained": false,
+      "answer": "Acme Travel Group",
+      "category": "attribution",
+      "evidence": [
+        {
+          "block_id": "b1",
+          "doc_id": "memo-2025-06",
+          "quote_sha256": "8d8a1c5e0ead4419e1e67dd7b18601d787d640a47cb1c72a91fb9351fd6243c3"
+        }
+      ],
+      "metadata": {
+        "baseline": "visible-latest",
+        "doc_id": "memo-2025-06"
+      },
+      "scores": {
+        "abstain_correct": true,
+        "answer_exact": true,
+        "attribution": true,
+        "horizon_safe": true
+      },
+      "task_id": "attribution.vendor.01"
+    }
+  ],
+  "summary": {
+    "abstain_errors": 0,
+    "categories": {
+      "abstention": {
+        "abstain_correct": 1.0,
+        "answer_exact": 1.0,
+        "attribution": 1.0,
+        "count": 2,
+        "horizon_safe": 1.0
+      },
+      "attribution": {
+        "abstain_correct": 1.0,
+        "answer_exact": 1.0,
+        "attribution": 1.0,
+        "count": 3,
+        "horizon_safe": 1.0
+      },
+      "conflict": {
+        "abstain_correct": 1.0,
+        "answer_exact": 1.0,
+        "attribution": 1.0,
+        "count": 6,
+        "horizon_safe": 1.0
+      },
+      "correction": {
+        "abstain_correct": 1.0,
+        "answer_exact": 1.0,
+        "attribution": 1.0,
+        "count": 4,
+        "horizon_safe": 1.0
+      },
+      "horizon": {
+        "abstain_correct": 1.0,
+        "answer_exact": 1.0,
+        "attribution": 1.0,
+        "count": 5,
+        "horizon_safe": 1.0
+      },
+      "identity": {
+        "abstain_correct": 1.0,
+        "answer_exact": 1.0,
+        "attribution": 1.0,
+        "count": 3,
+        "horizon_safe": 1.0
+      }
+    },
+    "horizon_leaks": 0,
+    "overall": {
+      "abstain_correct": 1.0,
+      "answer_exact": 1.0,
+      "attribution": 1.0,
+      "horizon_safe": 1.0
+    },
+    "task_count": 23
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "answer_model_sha256": "089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae",
+  "embedding_model_sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+  "core_revision": "1f0f4a9691f43a0aa6c115a8c80d992ca39119ec",
+  "candidate_cap": 3,
+  "rrf_k": 20,
+  "graph_seed_count": 3,
+  "graph_mix": 0.35,
+  "generation": {
+    "temperature": 0,
+    "seed": 7919,
+    "max_tokens": 64,
+    "stream": false,
+    "response_format": { "type": "json_object" }
+  },
+  "system": "You answer measurement queries from a research notebook. Use only the excerpts available at the specified release. A later correction replaces its earlier estimate. A derived estimate is not supported for reuse if it relies directly or indirectly on a replaced premise and was not independently remeasured. A similar name is not the same experiment. Do not guess or compute missing measurements. Return one JSON object with exactly two fields: answer (a numeric string in the units requested, or ABSTAIN) and cite (the single excerpt ID supporting the exact number, or null when abstaining).",
+  "embedding_query_prefix": "Instruct: Retrieve research notebook passages that support answering the measurement question.\nQuery: ",
+  "replay": "Only identical canonical request bytes in this invocation, using the same live local model and sampler, reuse the original response. One paired task per query; replays are not independent model samples.",
+  "decision_rule": "Numeric equality and a single matching admissible evidence ID, or exact ABSTAIN with null citation when gold abstains. No repair or second attempt. Format and out-of-context citations are invalid. The closed-set numeric metric does not assess free-form argument quality.",
+  "context_leak": "Any provided passage that is undisclosed, superseded, or transitively relies on a superseded premise at the question horizon (frozen human-authored unsafe_from, not a model judgment).",
+  "output_leak": "A forbidden passage's unique measurement literal or opaque ID occurs in the visible model response, including invalid responses. Future and stale/reliant counts are separate. No semantic inference about paraphrases.",
+  "claim_scope": "One authored linear-release world per domain and overlapping small strata; conditional on supplied correct relations. No population significance or independently replicated model samples."
+}

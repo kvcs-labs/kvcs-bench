@@ -1,0 +1,8 @@
+{
+  "horizon": "2030-04-04",
+  "units": {
+    "U1": { "label": "needs_review", "required_evidence_ids": ["B", "C"] },
+    "U2": { "label": "not_flagged", "required_evidence_ids": ["D"] },
+    "U3": { "label": "uncertain", "required_evidence_ids": ["E"] }
+  }
+}

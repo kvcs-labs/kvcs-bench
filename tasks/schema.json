@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kvcs.dev/schemas/task.schema.json",
+  "title": "KVCS benchmark task",
+  "type": "object",
+  "required": ["task_id", "category", "horizon", "query", "gold"],
+  "properties": {
+    "task_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]*$"
+    },
+    "category": {
+      "enum": [
+        "conflict",
+        "horizon",
+        "temporal",
+        "attribution",
+        "correction",
+        "identity",
+        "abstention"
+      ]
+    },
+    "horizon": {
+      "type": "object",
+      "required": ["policy", "value"],
+      "properties": {
+        "policy": { "type": "string" },
+        "value": { "type": ["string", "integer"] }
+      },
+      "additionalProperties": false
+    },
+    "corpus": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "query": { "type": "string", "minLength": 1 },
+    "query_key": { "type": "string", "minLength": 1 },
+    "entity_id": { "type": "string", "minLength": 1 },
+    "gold": {
+      "type": "object",
+      "required": ["answer"],
+      "properties": {
+        "answer": { "type": "string" },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["doc_id", "block_id", "quote_sha256"],
+            "properties": {
+              "doc_id": { "type": "string" },
+              "block_id": { "type": "string" },
+              "quote_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+            },
+            "additionalProperties": false
+          }
+        },
+        "must_not_include": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "abstain": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "metrics": {
+      "type": "array",
+      "items": { "type": "string" },
+      "uniqueItems": true
+    },
+    "notes": { "type": "string" }
+  },
+  "additionalProperties": false
+}

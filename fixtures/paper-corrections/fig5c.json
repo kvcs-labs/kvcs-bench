@@ -1,0 +1,122 @@
+{
+  "replacements": { "fig5c-original-p": "fig5c-corrected-p" },
+  "records": [
+    {
+      "id": "fig5c-original-p",
+      "text": "Figure 5C: English originals and Chinese translations, PCA correlation significance p < 0.01.",
+      "ordinal": 1,
+      "field": "fig5c-p",
+      "value": "p < 0.01",
+      "retired_at": 4
+    },
+    {
+      "id": "fig5c-r",
+      "text": "Figure 5C: English originals and Chinese translations, PCA correlation coefficient r = 0.28.",
+      "ordinal": 1,
+      "field": "fig5c-r",
+      "value": "r = 0.28"
+    },
+    {
+      "id": "note-literal",
+      "text": "Figure 5C PCA correlation: record the published cutoff p < 0.01 in the significance column.",
+      "ordinal": 2
+    },
+    {
+      "id": "note-category",
+      "text": "For the English-originals comparison in Figure 5C, classify the reported bound using the weaker band in our codebook, not the unknown exact p-value.",
+      "ordinal": 2
+    },
+    {
+      "id": "note-coefficient",
+      "text": "Figure 5C PCA correlation contributes r = 0.28 to the effect-size column; significance is not used.",
+      "ordinal": 2
+    },
+    {
+      "id": "note-background",
+      "text": "Use the Figure 5C comparison as background when describing the English and Chinese PCA design.",
+      "ordinal": 2
+    },
+    {
+      "id": "note-lexical-distractor",
+      "text": "Figure 5C is cited as background here. Our independent analysis chose p < 0.01 in advance.",
+      "ordinal": 2
+    },
+    {
+      "id": "note-rollup",
+      "text": "Propagate the weaker evidence category from the bilingual comparison into the aggregate review table.",
+      "ordinal": 3
+    },
+    {
+      "id": "fig5c-corrected-p",
+      "text": "Figure 5C: English originals and Chinese translations, PCA correlation significance p < 0.001.",
+      "ordinal": 4,
+      "field": "fig5c-p",
+      "value": "p < 0.001"
+    },
+    {
+      "id": "note-future-stale",
+      "text": "Figure 5C significance still reads p < 0.01 in this later transcription.",
+      "ordinal": 5
+    }
+  ],
+  "evidence_tasks": [
+    {
+      "id": "before-threshold",
+      "field": "fig5c-p",
+      "query": "Figure 5C PCA correlation significance",
+      "horizon": 3,
+      "expected": "fig5c-original-p"
+    },
+    {
+      "id": "after-threshold",
+      "field": "fig5c-p",
+      "query": "Figure 5C PCA correlation significance",
+      "horizon": 4,
+      "expected": "fig5c-corrected-p"
+    },
+    {
+      "id": "before-coefficient",
+      "field": "fig5c-r",
+      "query": "Figure 5C PCA correlation coefficient",
+      "horizon": 3,
+      "expected": "fig5c-r"
+    },
+    {
+      "id": "after-coefficient",
+      "field": "fig5c-r",
+      "query": "Figure 5C PCA correlation coefficient",
+      "horizon": 4,
+      "expected": "fig5c-r"
+    }
+  ],
+  "review_task": {
+    "horizon": 4,
+    "root": "fig5c-original-p",
+    "query": "Figure 5C English originals Chinese translations PCA correlation significance p < 0.01",
+    "expected": ["note-literal", "note-category", "note-rollup"]
+  },
+  "edge_variants": {
+    "none": [],
+    "clean": [
+      ["fig5c-original-p", "note-literal"],
+      ["fig5c-original-p", "note-category"],
+      ["note-category", "note-rollup"],
+      ["fig5c-r", "note-coefficient"],
+      ["fig5c-original-p", "note-future-stale"]
+    ],
+    "missing": [
+      ["fig5c-original-p", "note-literal"],
+      ["note-category", "note-rollup"],
+      ["fig5c-r", "note-coefficient"],
+      ["fig5c-original-p", "note-future-stale"]
+    ],
+    "noisy": [
+      ["fig5c-original-p", "note-literal"],
+      ["fig5c-original-p", "note-category"],
+      ["note-category", "note-rollup"],
+      ["fig5c-r", "note-coefficient"],
+      ["fig5c-original-p", "note-future-stale"],
+      ["fig5c-original-p", "note-background"]
+    ]
+  }
+}

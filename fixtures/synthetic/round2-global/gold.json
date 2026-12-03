@@ -1,0 +1,103 @@
+{
+  "ceramics": {
+    "early": ["wet_blister", "iron_speckle"],
+    "current": ["wet_blister", "iron_speckle", "thick_rim_crack"],
+    "themes": {
+      "wet_blister": {
+        "anchors": ["A17", "A54"],
+        "all": ["damp|water|moist|steam|wet|drying|undried", "blister|bubbl"]
+      },
+      "iron_speckle": {
+        "anchors": ["A06", "A39"],
+        "all": ["iron|ferrous", "spot|stain|freckl|speck|discolor|discolour"]
+      },
+      "thick_rim_crack": {
+        "anchors": ["A23", "A68"],
+        "all": [
+          "rim|edge|lip",
+          "thick|pool|heavy|accumul|excess|bead",
+          "crack|craz|fractur"
+        ]
+      }
+    }
+  },
+  "ferry": {
+    "early": ["advance_direction", "pass_berth_match"],
+    "current": [
+      "advance_direction",
+      "pass_berth_match",
+      "continuous_floor_mark"
+    ],
+    "themes": {
+      "advance_direction": {
+        "anchors": ["B29", "B53"],
+        "all": [
+          "arrow|directional sign",
+          "before|ahead|upstream|advanc|prior|earl|approach"
+        ]
+      },
+      "pass_berth_match": {
+        "anchors": ["B04", "B86"],
+        "all": [
+          "ticket|pass\\b|passes\\b",
+          "symbol|pictogram|icon",
+          "dock|berth|gate|marker|sign|match|correspond"
+        ]
+      },
+      "continuous_floor_mark": {
+        "anchors": ["B44", "B35"],
+        "all": [
+          "floor|ground",
+          "line|stripe|path|mark|trail",
+          "continuous|uninterrupted|unbroken|solid"
+        ]
+      }
+    }
+  },
+  "transit": {
+    "early": ["thermal_clock_drift", "integration_blur"],
+    "current": ["thermal_clock_drift", "integration_blur", "shutter_lag"],
+    "themes": {
+      "thermal_clock_drift": {
+        "anchors": ["C46", "C31"],
+        "all": ["clock|oscillator|quartz", "warm|temperature|thermal|heat"]
+      },
+      "integration_blur": {
+        "anchors": ["C72", "C58"],
+        "all": [
+          "exposure|integration",
+          "blur|smear|trail|motion|centroid|elongat"
+        ]
+      },
+      "shutter_lag": {
+        "anchors": ["C13", "C67"],
+        "all": ["shutter", "delay|lag|latency|late|offset"]
+      }
+    }
+  },
+  "rooms": {
+    "early": ["ceiling_felt", "curtain_folds"],
+    "current": ["ceiling_felt", "curtain_folds", "panel_cavity", "floor_rug"],
+    "themes": {
+      "ceiling_felt": {
+        "anchors": ["D64", "D92"],
+        "all": ["felt", "ceiling|overhead|suspend|hanging|hung"]
+      },
+      "curtain_folds": {
+        "anchors": ["D38", "D25"],
+        "all": ["curtain|drape|cloth|fabric", "fold|pleat|gather"]
+      },
+      "panel_cavity": {
+        "anchors": ["D01", "D43"],
+        "all": [
+          "panel",
+          "air gap|gap|cavity|spacer|spaced|away|clear of|offset|standoff"
+        ]
+      },
+      "floor_rug": {
+        "anchors": ["D87", "D19"],
+        "all": ["rug|carpet", "floor|wool|thick|chair|cover|laid|adding|add "]
+      }
+    }
+  }
+}

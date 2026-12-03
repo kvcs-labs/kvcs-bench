@@ -1,0 +1,130 @@
+{
+  "records": [
+    {
+      "id": "bound-v1",
+      "text": "The fictional instrument's calibration bound is 8 units.",
+      "ordinal": 1,
+      "field": "bound",
+      "value": "8",
+      "retired_at": 4
+    },
+    {
+      "id": "note-v1",
+      "text": "The review note uses version one's calibration bound.",
+      "ordinal": 2,
+      "retired_at": 5
+    },
+    {
+      "id": "independent",
+      "text": "A separate instrument has its own calibration.",
+      "ordinal": 2
+    },
+    {
+      "id": "rollup",
+      "text": "The survey table copies the first review note's classification.",
+      "ordinal": 3
+    },
+    {
+      "id": "bound-v2",
+      "text": "First correction: the calibration bound is 12 units.",
+      "ordinal": 4,
+      "field": "bound",
+      "value": "12",
+      "retired_at": 6
+    },
+    {
+      "id": "note-v2",
+      "text": "The revised review note uses the first corrected bound.",
+      "ordinal": 5
+    },
+    {
+      "id": "bound-v3",
+      "text": "Second correction: the calibration bound is 10 units.",
+      "ordinal": 6,
+      "field": "bound",
+      "value": "10"
+    },
+    {
+      "id": "late-reuse",
+      "text": "A later appendix still uses the first corrected bound.",
+      "ordinal": 7
+    },
+    {
+      "id": "current-reuse",
+      "text": "A later analysis uses the second corrected bound.",
+      "ordinal": 7
+    }
+  ],
+  "edges": [
+    ["bound-v1", "note-v1"],
+    ["note-v1", "rollup"],
+    ["bound-v2", "note-v2"],
+    ["bound-v2", "late-reuse"],
+    ["bound-v3", "current-reuse"]
+  ],
+  "replacements": {
+    "bound-v1": "bound-v2",
+    "note-v1": "note-v2",
+    "bound-v2": "bound-v3"
+  },
+  "queries": [
+    { "horizon": 1, "expected": { "active": ["bound-v1"], "review": {} } },
+    {
+      "horizon": 2,
+      "expected": {
+        "active": ["bound-v1", "independent", "note-v1"],
+        "review": {}
+      }
+    },
+    {
+      "horizon": 3,
+      "expected": {
+        "active": ["bound-v1", "independent", "note-v1", "rollup"],
+        "review": {}
+      }
+    },
+    {
+      "horizon": 4,
+      "expected": {
+        "active": ["bound-v2", "independent", "note-v1", "rollup"],
+        "review": { "bound-v1": ["note-v1", "rollup"] }
+      }
+    },
+    {
+      "horizon": 5,
+      "expected": {
+        "active": ["bound-v2", "independent", "note-v2", "rollup"],
+        "review": { "bound-v1": ["rollup"], "note-v1": ["rollup"] }
+      }
+    },
+    {
+      "horizon": 6,
+      "expected": {
+        "active": ["bound-v3", "independent", "note-v2", "rollup"],
+        "review": {
+          "bound-v1": ["rollup"],
+          "bound-v2": ["note-v2"],
+          "note-v1": ["rollup"]
+        }
+      }
+    },
+    {
+      "horizon": 7,
+      "expected": {
+        "active": [
+          "bound-v3",
+          "current-reuse",
+          "independent",
+          "late-reuse",
+          "note-v2",
+          "rollup"
+        ],
+        "review": {
+          "bound-v1": ["rollup"],
+          "bound-v2": ["late-reuse", "note-v2"],
+          "note-v1": ["rollup"]
+        }
+      }
+    }
+  ]
+}

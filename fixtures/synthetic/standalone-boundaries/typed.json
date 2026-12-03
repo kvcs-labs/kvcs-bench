@@ -1,0 +1,163 @@
+{
+  "T01": {
+    "rev": "R1",
+    "through": 40,
+    "on": "2029-03-15",
+    "station": "s17",
+    "metric": "offset_um"
+  },
+  "T02": {
+    "rev": "R4",
+    "through": 10,
+    "on": "2029-03-15",
+    "station": "s17",
+    "metric": "offset_um"
+  },
+  "T03": {
+    "rev": "R2",
+    "through": 40,
+    "on": "2029-03-15",
+    "station": "s17",
+    "metric": "offset_um"
+  },
+  "T04": {
+    "rev": "R4",
+    "through": 20,
+    "on": "2029-03-15",
+    "station": "s17",
+    "metric": "offset_um"
+  },
+  "T05": {
+    "rev": "R2",
+    "through": 40,
+    "on": "2029-03-09",
+    "station": "s17",
+    "metric": "offset_um"
+  },
+  "T06": {
+    "rev": "R4",
+    "through": 40,
+    "on": "2029-03-15",
+    "station": "s17",
+    "metric": "offset_um"
+  },
+  "T07": {
+    "rev": "R3",
+    "through": 30,
+    "on": "2029-03-31",
+    "station": "s17",
+    "metric": "offset_um"
+  },
+  "T08": {
+    "rev": "R3",
+    "through": 30,
+    "on": "2029-04-01",
+    "station": "s17",
+    "metric": "offset_um"
+  },
+  "T09": {
+    "rev": "R4",
+    "through": 40,
+    "on": "2029-04-01",
+    "station": "s23",
+    "metric": "offset_um"
+  },
+  "T10": {
+    "rev": "R4",
+    "through": 40,
+    "on": "2029-04-03",
+    "station": "s23",
+    "metric": "offset_um"
+  },
+  "T11": {
+    "rev": "R3",
+    "through": 40,
+    "on": "2029-04-03",
+    "station": "s23",
+    "metric": "offset_um"
+  },
+  "T12": {
+    "rev": "R2",
+    "through": 20,
+    "on": "2029-03-15",
+    "station": "s17",
+    "metric": "cycle_ms"
+  },
+  "T13": {
+    "rev": "R4",
+    "through": 40,
+    "on": "2029-03-15",
+    "station": "s41",
+    "metric": "offset_um"
+  },
+  "T14": {
+    "rev": "R4",
+    "through": 40,
+    "on": "2029-03-15",
+    "station": "s17",
+    "metric": "offset_um",
+    "cite": "B99"
+  },
+  "T15": {
+    "rev": "R4",
+    "through": 40,
+    "on": "2029-03-15",
+    "station": "s17",
+    "metric": "offset_um",
+    "cite": "B17"
+  },
+  "T16": {
+    "rev": "R4",
+    "through": 20,
+    "on": "2029-03-15",
+    "station": "s23",
+    "metric": "offset_um",
+    "cite": "B46"
+  },
+  "T17": {
+    "rev": "R4",
+    "through": 40,
+    "on": "2029-03-15",
+    "station": "s17",
+    "metric": "offset_um",
+    "cite": "B63"
+  },
+  "T18": {
+    "rev": "R4",
+    "through": 40,
+    "on": "2029-03-15",
+    "station": "s17",
+    "metric": "offset_um",
+    "cite": "B24"
+  },
+  "T19": {
+    "rev": "R2",
+    "through": 20,
+    "on": "2029-03-15",
+    "station": "s17",
+    "metric": "offset_um",
+    "cite": "B38"
+  },
+  "T20": {
+    "rev": "R4",
+    "through": 40,
+    "on": "2029-03-15",
+    "station": "s99",
+    "metric": "offset_um"
+  },
+  "T21": {
+    "rev": "R4",
+    "through": 0,
+    "on": "2029-03-15",
+    "station": "s17",
+    "metric": "offset_um"
+  },
+  "T22": {
+    "rev": "R4",
+    "through": 40,
+    "on": "2029-03-15",
+    "station": "s17",
+    "metric": "offset_um",
+    "cite": "B85"
+  }
+}

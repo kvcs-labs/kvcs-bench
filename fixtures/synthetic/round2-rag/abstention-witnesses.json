@@ -1,0 +1,12 @@
+{
+  "pivo": { "premise_chain": ["nuxi", "rebo", "palu"], "replacement": "dovu" },
+  "melu": { "premise_chain": ["lypo", "javi"], "replacement": "huki" },
+  "moru": { "premise_chain": ["voni", "meka", "zoru"], "replacement": "quva" },
+  "ezka": { "premise_chain": ["fenu", "sivu"], "replacement": "pexo" },
+  "asfi": { "premise_chain": ["wela", "roki", "juve"], "replacement": "hazu" },
+  "cuzi": { "first_measurement": "kesi" },
+  "tevo": { "first_measurement": "ceno" },
+  "tozi": { "first_measurement": "rima" },
+  "mobi": { "first_measurement": "cavi" },
+  "zelu": { "first_measurement": "bufo" }
+}

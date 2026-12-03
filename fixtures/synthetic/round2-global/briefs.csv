@@ -1,0 +1,49 @@
+program,paper,title,published,anchor,text
+ceramics,c1,Return stock from the quay,2023-02-13,A17,Glaze blisters appeared on recycled tiles loaded while the clay was still damp. Drying the bodies overnight removed the bubbles.
+ceramics,c1,Return stock from the quay,2023-02-13,A82,One tile stuck to a shelf where the kiln wash had worn through. The glaze looked normal on its upper face.
+ceramics,c2,Trial at the inland kiln,2023-05-22,A54,Water left in the unfired body escaped as steam and raised blisters in the finish. The dry control stayed flat.
+ceramics,c2,Trial at the inland kiln,2023-05-22,A06,Orange freckles traced to bits of iron in the reclaimed feed. Picking the metal out stopped the staining.
+ceramics,c3,Screen fractions from three bins,2024-02-08,A39,The orange spots had iron grains at their centers. Sieving out those grains cleared the glaze on the next batch.
+ceramics,c3,Screen fractions from three bins,2024-02-08,A75,A change in firing time left faint bands on one batch. Its operator did not repeat the run.
+ceramics,c4,Edges of a shallow mold,2024-08-12,A23,Glaze collected in a thick rim on the mold lip. Only this heavy edge coating cracked as the tiles cooled.
+ceramics,c4,Edges of a shallow mold,2024-08-12,A91,A transport crate chipped several corners after firing. The damage was absent in photographs taken at unloading.
+ceramics,c5,Returns from the harbor workshop,2025-03-05,A68,The finish was crazed at the edge where a thick bead of glaze had pooled. A thin rim stayed intact.
+ceramics,c5,Returns from the harbor workshop,2025-03-05,A42,Short dark scratches came from a metal sorting rake after cooling. The scratches disappeared when the rake was padded.
+ceramics,c6,Surface inspection at Low Gate,2025-09-17,A15,The recycled tiles developed small pinholes where burnt paper fibers pierced the wet coating. The fiber-free controls lacked holes.
+ceramics,c6,Surface inspection at Low Gate,2025-09-17,A88,The inspector noted shallow chips from a dropped measuring gauge. These were isolated handling marks and not firing defects.
+ferry,f1,The outer concourse,2023-01-19,B29,Placing arrows before the branch instead of at it reduced wrong turns. Walkers saw the direction before choosing a corridor.
+ferry,f1,The outer concourse,2023-01-19,B71,Travelers stopped less often to read the timetable after its type was enlarged. Their choice of corridor did not change.
+ferry,f2,A morning at South Slip,2023-09-07,B04,Passengers made fewer wrong turns when the ticket and the berth sign showed the same pictogram. Matching words alone did less.
+ferry,f2,A morning at South Slip,2023-09-07,B53,Moving the directional arrow upstream of the fork reduced misrouting. The arrow formerly stood on the far wall beyond the split.
+ferry,f3,Island interchange trial,2024-03-26,B86,Printing the gate symbol on boarding passes helped passengers find the corresponding dock marker. Wrong turns fell during the trial.
+ferry,f3,Island interchange trial,2024-03-26,B12,Route questions increased when both ticket windows opened. Staff counted questions but did not track where these travelers went.
+ferry,f4,The painted approach,2024-10-09,B44,A continuous stripe painted along the floor guided passengers to the correct slip. Without the line more walkers chose the other ramp.
+ferry,f4,The painted approach,2024-10-09,B97,Adding a bench changed where people waited without changing the number who took the wrong passage.
+ferry,f5,Embankment transfer notebook,2025-04-02,B35,Passengers following an uninterrupted floor line made fewer wrong turns between the stairs and the pier. A broken line offered little help.
+ferry,f5,Embankment transfer notebook,2025-04-02,B79,A bell at boarding time reduced missed departures. It was inaudible in the corridor where travelers chose a berth.
+ferry,f6,The temporary landing,2025-11-13,B08,Wrong turns fell when a guide called out the berth at the entrance. The volunteer post was staffed for one crossing.
+ferry,f6,The temporary landing,2025-11-13,B62,Moving a kiosk restored the view of the harbor. The survey asked about the view and did not record routing errors.
+transit,t1,First light from Alder ridge,2023-04-05,C46,Transit times drifted during the first hour as the quartz clock warmed. Keeping the oscillator at constant temperature removed the bias.
+transit,t1,First light from Alder ridge,2023-04-05,C09,A gust shook the mount for one exposure. The tracking log shows that frame was discarded before timing was estimated.
+transit,t2,A moving spot on the north plate,2023-10-16,C72,Long exposures smeared the star image along its track and displaced the measured transit time. Short integrations agreed with the reference.
+transit,t2,A moving spot on the north plate,2023-10-16,C31,The unheated timing oscillator changed rate as its case warmed. Reference pulses recorded the same drift as the stellar transits.
+transit,t3,Tests at Mirror Barn,2024-06-14,C58,The crossing-time estimate shifted when a long integration blurred the moving star. Shortening the exposure removed the centroid displacement.
+transit,t3,Tests at Mirror Barn,2024-06-14,C84,A catalog typo changed the target name in the log. Reprocessing with the correct spelling left the time estimates unchanged.
+transit,t4,Photogate notebook,2024-11-22,C13,The shutter opened late after its command. This lag biased the recorded transit times until the exposure timestamps were corrected.
+transit,t4,Photogate notebook,2024-11-22,C95,A faint object dropped below detection on cloudy nights. The team reported missing estimates rather than biased times.
+transit,t5,The east hut chronograph,2025-05-19,C67,Transit timing retained an offset equal to the shutter delay between the trigger and actual opening. A measured delay correction removed it.
+transit,t5,The east hut chronograph,2025-05-19,C27,A replacement cable lowered readout noise. The team saw no systematic shift in measured crossing times.
+transit,t6,The meridian cart,2025-08-28,C03,The baseplate tilted during a run and shifted the apparent crossing time. Tightening the wheel locks fixed this site's offset.
+transit,t6,The meridian cart,2025-08-28,C89,The observing schedule changed to avoid a bright lamp. No timing comparison was made for this scheduling change.
+rooms,r1,Speech tests in the old hall,2023-03-09,D64,Hanging felt overhead shortened speech echoes. The bare ceiling reflected a strong delayed copy of each spoken word.
+rooms,r1,Speech tests in the old hall,2023-03-09,D11,Repainting the floor altered the light in the room. The paint samples had indistinguishable echo measurements.
+rooms,r2,Readings in the annex,2023-11-21,D38,Deeply pleated curtains reduced the speech echo compared with the same cloth stretched flat. Both trials used the same wall.
+rooms,r2,Readings in the annex,2023-11-21,D92,Suspending felt below the ceiling reduced the audible echo during a spoken passage. Wall finishes remained unchanged between readings.
+rooms,r3,The upstairs reading room,2024-04-18,D25,Voice echoes faded sooner with the drape gathered into folds than with a flat hanging. The difference persisted with the seats empty.
+rooms,r3,The upstairs reading room,2024-04-18,D77,The room with a soft door latch had fewer interruptions. The latch change did not affect the decay of test speech.
+rooms,r4,Remounting the practice panels,2024-09-30,D01,Leaving an air gap behind the wall panels reduced the speech echo more than mounting them flush. The panels themselves were identical.
+rooms,r4,Remounting the practice panels,2024-09-30,D56,The listener preferred a lamp with a quiet ballast. Changing the lamp did not alter the echo measurements.
+rooms,r5,Readings at Finch studio,2025-02-24,D43,Spacers held the acoustic panels clear of the wall. The cavity behind them shortened the voice echo compared with flush panels.
+rooms,r5,Readings at Finch studio,2025-02-24,D87,Adding a thick rug under the chairs reduced the speech echo. Its effect was measured with the chairs absent as well.
+rooms,r6,The basement seminar,2025-10-07,D19,The speech echo was shorter after a wool rug covered the bare floor between reader and audience. No wall treatment was added.
+rooms,r6,The basement seminar,2025-10-07,D73,Moving seats improved the sightline for the back row. Listeners recorded the same echo duration before and after the move.

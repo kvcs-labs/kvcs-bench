@@ -1,0 +1,24 @@
+KVCS Benchmark (kvcs-bench)
+Copyright 2026 The KVCS Authors
+
+Benchmark harness and evaluation code are licensed under the Apache License,
+Version 2.0 (see LICENSE).
+
+Synthetic benchmark fixtures and tasks under fixtures/ are dedicated to the
+public domain under CC0 1.0 Universal (CC0-1.0).
+
+Note on cryptographic freeze preservation:
+Eight archived experiment scripts and helpers (`src/kvcs_bench/round2_rag.py`,
+`src/kvcs_bench/embeddings.py`, `src/kvcs_bench/paper_corrections.py`,
+`src/kvcs_bench/standalone_paired.py`, `fixtures/synthetic/round2-rag/audit.py`,
+`fixtures/synthetic/round2-rag/repair.py`,
+`fixtures/synthetic/standalone-paired/score.py`, and
+`harness/local-decision-server.sh`) retain their original header bytes solely to
+preserve SHA-256 verification against committed `freeze.json` /
+`repair-freeze.json` / `round2-rag-pins.json` experiment manifests. They are
+licensed under LICENSE (Apache-2.0 for code; CC0-1.0 for fixtures/).
+
+Note on public kernel revision pin:
+Historical archived reports built against the pre-release private kernel commit
+`1f0f4a9691f43a0aa6c115a8c80d992ca39119ec` correspond to the sanitized public
+`kvcs` release root `60a5a94c15b3d4a683a6bec527ef20cc77444bfb`.

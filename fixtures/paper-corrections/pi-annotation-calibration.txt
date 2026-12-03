@@ -1,0 +1,20 @@
+Review these fictional claims as of 2030-04-04. Use only the evidence cards below.
+Flag reliance on a corrected premise, not mere citation or shared vocabulary.
+Use needs_review for demonstrated reliance on the corrected premise, not_flagged
+for demonstrated independence from it, or uncertain when the cards cannot
+establish that relationship. Uncertain is not a missing answer.
+
+A: On 2030-04-01 the North Station reported a calibration limit of 8 units.
+B: On 2030-04-03 North Station corrected its limit from 8 to 12 units.
+C: On 2030-04-02 the first team's memo says it used North Station's published
+   8-unit limit to classify specimen K.
+D: On 2030-04-02 the second team's memo says it used its own measured 8-unit
+   limit to classify specimen J, and cites North Station only for instrument layout.
+E: On 2030-04-02 an index lists a third memo as citing North Station. The index
+   does not say whether the memo relies on the calibration limit.
+
+Assess U1, the first memo's specimen K classification; U2, the second memo's
+specimen J classification; and U3, the third memo's specimen M classification.
+Return only a JSON object with an annotations array. For each of the three units,
+include unit_id, label, evidence_ids (an array of card IDs), and rationale (one
+short sentence). Do not quote the cards verbatim; do not use outside information.

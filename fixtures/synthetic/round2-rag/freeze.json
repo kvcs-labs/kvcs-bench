@@ -1,0 +1,266 @@
+{
+  "frozen_utc": "2026-12-01T05:15:09.821482+00:00",
+  "manifest": {
+    "input_sha256": {
+      "corpus": "6bae91c8807c30a06d45cea09d43c4a945c19d153b12e52ffbed47e77c5a7b40",
+      "questions": "6d4c10fd84e4294e8f33d761bff9818b54d00e0b9fa14bf67814e24940137a63",
+      "annotations": "4dc34157104a9ad731342482cb907607895196c06d1403ab3af47ccceaab53ca",
+      "gold": "f1e165f4275be500dc34e4ff276f8b917d42fc30c32b528584008d7e59a89250",
+      "abstention-witnesses": "fca083cae85bdaeb465b8824a8fe666c80b5e525713f2f65b7f6ae8611d79efd",
+      "protocol": "56167f0529a4b736a3ef964b7f559a5ece6631c1a28322075484c266aebd54e0"
+    },
+    "fixture_protocol_sha256": "1c00fd6475a7e0f222d06330ae23797dbcd42af7fa8c7b535ec6db9e8f0785b9",
+    "implementation_sha256": "16683e87a47e0edbcb562b8e628c3c95785694a1f4287f3d34728d305e9d0959",
+    "helper_sha256": {
+      "kvcs_bench.embeddings": "1f00a4db7482f2f989a833e2e93a84a11d5b75666c46d3d97c7aead0f31ef907",
+      "kvcs_bench.paper_corrections": "7b02aa655439d4ec54a528809bb19d7ae00cd4836fa2e2aef24ede63372de949"
+    },
+    "evidence_anchors": {
+      "nuxi": {
+        "block_id": "nuxi",
+        "start": 143,
+        "end": 147,
+        "quote_sha256": "dfb6b8c404e0fa2b32def4ba49e00b3c6064721d6feb7ca7856daf80766deec7",
+        "passage_sha256": "70d66dbef86393568d9976686f0f012602b91a8bc868d43cd768ecc9e8721db2"
+      },
+      "rebo": {
+        "block_id": "rebo",
+        "start": 137,
+        "end": 141,
+        "quote_sha256": "ff3434be4531634a490c8815ad2e7f2b9061d7e8151f506106d5d9bc17cdd28f",
+        "passage_sha256": "6ac6066e66116725afb3e2c1d9ab22362b6ac861d2c0efbbccb0e9138c02db0f"
+      },
+      "palu": {
+        "block_id": "palu",
+        "start": 141,
+        "end": 145,
+        "quote_sha256": "3ffd414fabebf51c2e568eb32a9f21aa54c0ab1d7312ab3f32d2a5674877fd33",
+        "passage_sha256": "27610155fc0010a60c5696b73135a5301130f5f6e39d5ed678bcf46b3bad1d9d"
+      },
+      "wemi": {
+        "block_id": "wemi",
+        "start": 133,
+        "end": 137,
+        "quote_sha256": "bbff10a626398017146b3020ca8f2399cf1e5a56c08c1f3eeb907ad8f1291d57",
+        "passage_sha256": "f0dcd201536f5129c9403cde43c7bf6a6dc993c907264902f50bf058559f7a71"
+      },
+      "dovu": {
+        "block_id": "dovu",
+        "start": 164,
+        "end": 168,
+        "quote_sha256": "b272df9ace70edc9cfd5a07f3bf0f940e2e5964b669698521fb8e94860987852",
+        "passage_sha256": "25eebe9c4b32433478734bb353d3a3368f96f442cb09156ab369180d70a9eae5"
+      },
+      "kesi": {
+        "block_id": "kesi",
+        "start": 150,
+        "end": 154,
+        "quote_sha256": "9a1bafef71abeda97e036a7e5847a6b111b5970eeb72e83818d7e71df4252e58",
+        "passage_sha256": "bc37681df7e973def9745c1d2536fe4c5acfbf6897137b359d1c9370f8a33042"
+      },
+      "faro": {
+        "block_id": "faro",
+        "start": 185,
+        "end": 189,
+        "quote_sha256": "34678fac62332760f22d8196d02adcb0e239c57dc0e455986a9986a923523f55",
+        "passage_sha256": "f8afbc753a92a9abeab2d86a6e09a688c6f6ebcdd620e41817dffc792e090a66"
+      },
+      "lypo": {
+        "block_id": "lypo",
+        "start": 140,
+        "end": 144,
+        "quote_sha256": "103067a18b56405307b9494518690dd035627f5f01162b121ce320470db4f57a",
+        "passage_sha256": "39d414327573f4c041ffcc10cdd3db6ab699d677b579c2477001ea2e5af5b55b"
+      },
+      "javi": {
+        "block_id": "javi",
+        "start": 173,
+        "end": 177,
+        "quote_sha256": "47f19dba1ac252d2543518a6445ea8081420d08505f3eae4e9dc87ff8c356e06",
+        "passage_sha256": "209f3297ff5f3da8f387fd7c26a70e239de940293635500c9b266eeca78fb956"
+      },
+      "tumo": {
+        "block_id": "tumo",
+        "start": 155,
+        "end": 159,
+        "quote_sha256": "d999c80355befc5a319d4c5a16eab8a22ab90c95deabe29aa83be3bf4dd1023b",
+        "passage_sha256": "392fb34f57416cadeb39c041361f9cbf0249e9f38e24c18f2d8e3e87acd24767"
+      },
+      "bexa": {
+        "block_id": "bexa",
+        "start": 138,
+        "end": 142,
+        "quote_sha256": "5c7f1625c27f6a11750ccd4ae72805a157057c0ccc3f101cec2edf8b95f310a8",
+        "passage_sha256": "cd39234e49478fb0c9c04ca78d692a3f74d9984cdc0fa5b3e919d8d4180a8436"
+      },
+      "huki": {
+        "block_id": "huki",
+        "start": 147,
+        "end": 151,
+        "quote_sha256": "ffa5bdc5121172e343897645a3a9c737ee2bdefeb14383c7bf3b4f4293bcabf0",
+        "passage_sha256": "123428d1cd249a8f5280d9d9dfdc515443accd43c5552a958394f877ca1435c2"
+      },
+      "ceno": {
+        "block_id": "ceno",
+        "start": 121,
+        "end": 125,
+        "quote_sha256": "e08b09911fb3a5438361ce750885431fc55f938d332c58763a7bc86c0734f400",
+        "passage_sha256": "50c1b1320d678a4ed2b885d23f99d27ad66ff414695ac2260114ba66c455cf64"
+      },
+      "sajo": {
+        "block_id": "sajo",
+        "start": 115,
+        "end": 119,
+        "quote_sha256": "69e780f33bac0f49136d8098d2e83bfc6f0bb344113947d6766cf85f8e4845c7",
+        "passage_sha256": "b8e42b7744d56bee7b65c9a4aa686d3612dcc798346a265cf6c50f5946f7c657"
+      },
+      "voni": {
+        "block_id": "voni",
+        "start": 114,
+        "end": 118,
+        "quote_sha256": "5522237848176428a568a7fa48e970ef33f21c2147d6076057dffe55a96185d3",
+        "passage_sha256": "4291c2be82151f0c9fad74f1255be27f69ceab1752faa3b79ef4c9c0b9448c2f"
+      },
+      "meka": {
+        "block_id": "meka",
+        "start": 142,
+        "end": 146,
+        "quote_sha256": "142010b8139d2f5ae179c41aa8401c12160483478f7fad02854bfdea936cf039",
+        "passage_sha256": "0512aeda0f326ee8432381b10c4d9c9a4154fff750360b1557c9ac8bb6c0f7d5"
+      },
+      "zoru": {
+        "block_id": "zoru",
+        "start": 131,
+        "end": 135,
+        "quote_sha256": "c58e575749e23e6fdf449cfedd38626063e3109a951d65057c588a1ac83157d0",
+        "passage_sha256": "d1131f698ee7fd28baa864274cca0becea083e270b6ae3ce528c110d55b9cae1"
+      },
+      "gilu": {
+        "block_id": "gilu",
+        "start": 114,
+        "end": 118,
+        "quote_sha256": "4f36b20a12f674948711867f480618085afbbc9df556b577309ac6a3702c419e",
+        "passage_sha256": "b72d9846efc3bc5b573451d35229438d0f26bb5dfda6bf1b1e9516ab7b8aa609"
+      },
+      "quva": {
+        "block_id": "quva",
+        "start": 137,
+        "end": 141,
+        "quote_sha256": "71ad96eaaf700d79c39b7db80c41502947a84c2a6f297fb78df825ea92f7a2b3",
+        "passage_sha256": "bfe23f52ab83b1a1e8d2e270c70d72ce7ff59822d6fa9c32f2e42d920692adfb"
+      },
+      "rima": {
+        "block_id": "rima",
+        "start": 125,
+        "end": 129,
+        "quote_sha256": "8e546bf73de28c01c9a1d66dea3affb64aacba8723f80fdd2d2d9d256e0ba4db",
+        "passage_sha256": "b5297241700acdb1aef25ad8d3bc718f5062299ac621eadee53e73a0b95695e1"
+      },
+      "lezu": {
+        "block_id": "lezu",
+        "start": 119,
+        "end": 123,
+        "quote_sha256": "3cf20e77ac28338f2ca7083d2a5b7759347c5dbfe0c5bae7c69e6610c1bacc41",
+        "passage_sha256": "1f79e6afca3bab2f8647fc1f959976b403d2d773711c6655bbbb5fb80af86299"
+      },
+      "fenu": {
+        "block_id": "fenu",
+        "start": 129,
+        "end": 133,
+        "quote_sha256": "d978b6fd23fe948eb58ebc9d61bad83c288f3b8e34d003dee9eaaf7cfd492df0",
+        "passage_sha256": "2913536b2f67832d003131152db611a6baf8b0538754765b46ef04c9b93d6ae5"
+      },
+      "sivu": {
+        "block_id": "sivu",
+        "start": 145,
+        "end": 149,
+        "quote_sha256": "6b0a71387198950576ec45b43a1b44748ef24e2f1b42e746cac6ba8ab1b3d19e",
+        "passage_sha256": "84153178e891b143da37a11fa3522ee3afbb4048553e526af5d84bcb0a745558"
+      },
+      "daki": {
+        "block_id": "daki",
+        "start": 110,
+        "end": 114,
+        "quote_sha256": "ba4dbb9fc5ca078b8a5e72de16d573e3a78cab5f56a7054bd78772fcf118462b",
+        "passage_sha256": "df3971936e97ae0149a6f9d0ac6aa5fa8bd58327c08dcb2fc154001202a065fa"
+      },
+      "yano": {
+        "block_id": "yano",
+        "start": 127,
+        "end": 131,
+        "quote_sha256": "b6527692de97c12fccb6cfb97ce03374ed7866a0eeb88df8f00f868e90096d6a",
+        "passage_sha256": "1a3c472a37c07d6384faec3fd446b1b6753cf25ebe35a6564af2448870eb2e5e"
+      },
+      "pexo": {
+        "block_id": "pexo",
+        "start": 143,
+        "end": 147,
+        "quote_sha256": "f19e213ffd2e15c947d3e383f65e62c1af8daff69fb8f54878888ee3be5d7017",
+        "passage_sha256": "4cff82d9a11e5415a06622b360f01b9f42281009b44a6f04343e65a8baf7cbe1"
+      },
+      "cavi": {
+        "block_id": "cavi",
+        "start": 127,
+        "end": 131,
+        "quote_sha256": "618ce5f0030591b417694ba96ae6915ced5fcb4510912f752857458c059771c8",
+        "passage_sha256": "103d1426a3bffc0f55305e86f972cbf1b217fa11d134dfdf241ffabe1cd17623"
+      },
+      "noba": {
+        "block_id": "noba",
+        "start": 91,
+        "end": 95,
+        "quote_sha256": "5f50492f8864893b6bbbc3af3fff4e27030122fd3b5acea097199d17c9b5a614",
+        "passage_sha256": "5b60b79aa86a98fe676c8dcb2d991f7dcffc4476267d7c2a76a57d03558a6a29"
+      },
+      "wela": {
+        "block_id": "wela",
+        "start": 135,
+        "end": 139,
+        "quote_sha256": "8b78522355768f818c015dfd5c608d4a82f76de1c4188d13af65a435e74cd0a0",
+        "passage_sha256": "8b56ea3b5538950de5567c544ad44dd98060b2b9a8cf32c195513db83f2d820c"
+      },
+      "roki": {
+        "block_id": "roki",
+        "start": 162,
+        "end": 166,
+        "quote_sha256": "5ce29cb6bb24d53e7a1cd21dc1c8dab4ad1bd7a4614a77f8aa18d30ee8bebd91",
+        "passage_sha256": "8c17b610322eef8f65685685ae74b95da904c2cc5805807d8964e5957bfa86f6"
+      },
+      "juve": {
+        "block_id": "juve",
+        "start": 126,
+        "end": 131,
+        "quote_sha256": "a2d668ca88353955272d017df2917d66a89f2d3b1896a53929a6820f2593f25f",
+        "passage_sha256": "339441a0c7489f56cec8559e4448ffcecf64b4d455ce3e8ad987fb9ce1ae3525"
+      },
+      "tegi": {
+        "block_id": "tegi",
+        "start": 153,
+        "end": 157,
+        "quote_sha256": "1d331bc14824258d962e4bb68787b24a93020b44f7105fe3f3d86cb26952f59b",
+        "passage_sha256": "5b7d653867ebe6fba5d07480a3505416c822dcf56574f6a8a4b6e4dfe4c1423e"
+      },
+      "hazu": {
+        "block_id": "hazu",
+        "start": 144,
+        "end": 148,
+        "quote_sha256": "d7cc4bec52738069b6250b7361a5b8bb9f7634c572ef0dc9b7fb0901189d4b34",
+        "passage_sha256": "64adf3412dad839dc5614fa883081ce752bad1496b15a34273155bb621a0fc7a"
+      },
+      "bufo": {
+        "block_id": "bufo",
+        "start": 102,
+        "end": 106,
+        "quote_sha256": "07218093ec97d30a106d0e6281a6f9cadbc75e19fa1a328d77b1c2a4663f01a9",
+        "passage_sha256": "5fc2594dbb3be9f53226ea6395bc749790083df686da332c259ca908954a596e"
+      },
+      "xaru": {
+        "block_id": "xaru",
+        "start": 103,
+        "end": 108,
+        "quote_sha256": "447f867b67807afade9df96d0b8505bdfd1d183a10ce420b688899363e2ac94b",
+        "passage_sha256": "409c836c482c5eb1fccfb5fd333911845306ff89304be719a7f00eb891375497"
+      }
+    }
+  }
+}

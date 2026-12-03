@@ -1,0 +1,17 @@
+{
+  "work_id": "synthetic-mystery-stress",
+  "edition_key": "synth-mystery-ed1",
+  "doc_id": "novel:synthetic-manor",
+  "blocks": {
+    "ch1:p1": "At midnight the Masked Visitor slipped quietly into the oak library.",
+    "ch2:p1": "Later in the conservatory, the Masked Visitor claimed an ironclad alibi.",
+    "ch2:diary": "Inside the locked cedar diary, the heir wrote that only one brass key remained.",
+    "ch3:p1": "Investigator Grey reasoned in three steps from the conservatory alibi to clear the visitor.",
+    "ch3:indep": "Separately, the gardener confirmed the cellar gate latch was rusted shut.",
+    "ch4:p1": "Under moonlight, the second Masked Visitor stepped forward as Twin B.",
+    "ch5:p1": "The conservatory clock proved broken, falsifying Twin B's alibi completely.",
+    "ch6:p1": "Inspecting the brass lock revealed fresh oil. At the very end, Twin B confessed to forging the note."
+  },
+  "ch6_early_end": 44,
+  "ch6_late_start": 45
+}

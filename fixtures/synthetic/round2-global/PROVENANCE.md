@@ -1,0 +1,9 @@
+# Round-two global synthesis fixture
+
+All text, sites, observations, dates, passage identifiers and titles in this directory were composed for this experiment. These are fictional research briefs, not excerpts, real study results, or real-world recommendations. No external corpus, H01 material, user data, or prior RAG dataset was used.
+
+`briefs.csv` is the model-facing collection. Each paper comprises two independently addressable passages with a shared paper ID, title and release date. The 24 papers are divided among four research programs: ceramic surface defects, ferry wayfinding, stellar transit timing and room acoustics. Within each program the two questions use the same wording at two cutoffs. Source anchors identify exact CSV `text` fields, pinned by per-passage SHA-256. IDs do not encode support, sequence, or answers; their letter prefix identifies the program, which is already the declared collection scope.
+
+`questions.json` supplies wording and publication cutoffs. Recurrence means that two distinct papers independently describe the same specific positive result or causal mechanism. A second adjacent observation in the same paper does not count; a distractor, null result or single-paper finding does not qualify. Themes only become eligible once both supporting papers are public. This fixture tests accumulation, not correction or retraction.
+
+`gold.json` was hand-authored before inference. It declares each exhaustive horizon-specific tag set, the two supporting passage IDs per theme, and deterministic text-match expressions. The generator never sees this file, a candidate theme list, or the graph's proposed edges. `freeze.json` pins the original gold, data, source, message hashes, settings and quoted passage hashes; the runner refuses a mismatch. Reproducing the run does not require regenerating the freeze.

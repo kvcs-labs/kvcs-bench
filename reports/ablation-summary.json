@@ -1,0 +1,97 @@
+{
+  "results": {
+    "destructive_split": {
+      "checks": {
+        "char_cutoff": true,
+        "disclosure_horizon": true,
+        "non_destructive_split": false,
+        "scope_and_publication_gate": true,
+        "tms_transitive_impact": true,
+        "valid_time_as_of": true
+      },
+      "passed": 5,
+      "total": 6
+    },
+    "full_kvcs": {
+      "checks": {
+        "char_cutoff": true,
+        "disclosure_horizon": true,
+        "non_destructive_split": true,
+        "scope_and_publication_gate": true,
+        "tms_transitive_impact": true,
+        "valid_time_as_of": true
+      },
+      "passed": 6,
+      "total": 6
+    },
+    "no_char_cutoff": {
+      "checks": {
+        "char_cutoff": false,
+        "disclosure_horizon": true,
+        "non_destructive_split": true,
+        "scope_and_publication_gate": true,
+        "tms_transitive_impact": true,
+        "valid_time_as_of": true
+      },
+      "passed": 5,
+      "total": 6
+    },
+    "no_disclosure_horizon": {
+      "checks": {
+        "char_cutoff": false,
+        "disclosure_horizon": false,
+        "non_destructive_split": true,
+        "scope_and_publication_gate": true,
+        "tms_transitive_impact": true,
+        "valid_time_as_of": true
+      },
+      "passed": 4,
+      "total": 6
+    },
+    "no_scopes_no_doctor": {
+      "checks": {
+        "char_cutoff": true,
+        "disclosure_horizon": true,
+        "non_destructive_split": true,
+        "scope_and_publication_gate": false,
+        "tms_transitive_impact": true,
+        "valid_time_as_of": true
+      },
+      "passed": 5,
+      "total": 6
+    },
+    "no_tms_justifications": {
+      "checks": {
+        "char_cutoff": true,
+        "disclosure_horizon": true,
+        "non_destructive_split": true,
+        "scope_and_publication_gate": true,
+        "tms_transitive_impact": false,
+        "valid_time_as_of": true
+      },
+      "passed": 5,
+      "total": 6
+    },
+    "no_valid_time": {
+      "checks": {
+        "char_cutoff": true,
+        "disclosure_horizon": true,
+        "non_destructive_split": true,
+        "scope_and_publication_gate": true,
+        "tms_transitive_impact": true,
+        "valid_time_as_of": false
+      },
+      "passed": 5,
+      "total": 6
+    }
+  },
+  "variants": [
+    "full_kvcs",
+    "no_disclosure_horizon",
+    "no_char_cutoff",
+    "no_valid_time",
+    "no_tms_justifications",
+    "destructive_split",
+    "no_scopes_no_doctor"
+  ]
+}

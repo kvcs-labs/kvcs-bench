@@ -1,0 +1,458 @@
+{
+  "fixture_sha256": "22b312f53b0fc0616e7b8cb8aea3b91f08a3461af8b157a97cfb8af34c5b2810",
+  "retrieval": {
+    "backend": "llama.cpp",
+    "config": {
+      "batch_size": 2048,
+      "ctx_size": 2048,
+      "gpu_layers": "all",
+      "offline": true,
+      "pooling": "last",
+      "runtime_normalization": "none",
+      "timeout_seconds": 120,
+      "ubatch_size": 2048
+    },
+    "dimensions": 1024,
+    "executable": "llama-embedding",
+    "input_text": "verbatim",
+    "model": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+    "model_sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "ranker": "embedding",
+    "runtime_version": "version: 1.0.0 (build 12359, commit b1b770d)\nbuilt with GNU 16.2.0 for Linux x86_64",
+    "similarity": "l2_cosine",
+    "tie_break": "record_id"
+  },
+  "review": {
+    "gold": [
+      "relike-abstract-comparison",
+      "relike-intro-comparison",
+      "relike-iv2-exclusion",
+      "relike-vi-comparison"
+    ],
+    "kvcs_variants": {
+      "clean": {
+        "candidate_matched": {
+          "false_positives": [],
+          "missed": [
+            "relike-abstract-comparison",
+            "relike-vi-comparison"
+          ],
+          "precision": 1.0,
+          "predicted": [
+            "relike-intro-comparison",
+            "relike-iv2-exclusion"
+          ],
+          "recall": 0.5
+        },
+        "false_positives": [],
+        "graph_additions": [
+          "relike-abstract-comparison",
+          "relike-vi-comparison"
+        ],
+        "missed": [],
+        "outside_retrieval": [
+          "relike-abstract-comparison",
+          "relike-vi-comparison"
+        ],
+        "precision": 1.0,
+        "predicted": [
+          "relike-abstract-comparison",
+          "relike-intro-comparison",
+          "relike-iv2-exclusion",
+          "relike-vi-comparison"
+        ],
+        "recall": 1.0
+      },
+      "missing": {
+        "candidate_matched": {
+          "false_positives": [],
+          "missed": [
+            "relike-abstract-comparison",
+            "relike-vi-comparison"
+          ],
+          "precision": 1.0,
+          "predicted": [
+            "relike-intro-comparison",
+            "relike-iv2-exclusion"
+          ],
+          "recall": 0.5
+        },
+        "false_positives": [],
+        "graph_additions": [
+          "relike-vi-comparison"
+        ],
+        "missed": [
+          "relike-abstract-comparison"
+        ],
+        "outside_retrieval": [
+          "relike-vi-comparison"
+        ],
+        "precision": 1.0,
+        "predicted": [
+          "relike-intro-comparison",
+          "relike-iv2-exclusion",
+          "relike-vi-comparison"
+        ],
+        "recall": 0.75
+      },
+      "noisy": {
+        "candidate_matched": {
+          "false_positives": [
+            "relike-v2-own-pca"
+          ],
+          "missed": [
+            "relike-abstract-comparison",
+            "relike-vi-comparison"
+          ],
+          "precision": 0.6666666666666666,
+          "predicted": [
+            "relike-intro-comparison",
+            "relike-iv2-exclusion",
+            "relike-v2-own-pca"
+          ],
+          "recall": 0.5
+        },
+        "false_positives": [
+          "relike-v2-own-pca"
+        ],
+        "graph_additions": [
+          "relike-abstract-comparison",
+          "relike-v2-own-pca",
+          "relike-vi-comparison"
+        ],
+        "missed": [],
+        "outside_retrieval": [
+          "relike-abstract-comparison",
+          "relike-vi-comparison"
+        ],
+        "precision": 0.8,
+        "predicted": [
+          "relike-abstract-comparison",
+          "relike-intro-comparison",
+          "relike-iv2-exclusion",
+          "relike-v2-own-pca",
+          "relike-vi-comparison"
+        ],
+        "recall": 1.0
+      },
+      "none": {
+        "candidate_matched": {
+          "false_positives": [],
+          "missed": [
+            "relike-abstract-comparison",
+            "relike-vi-comparison"
+          ],
+          "precision": 1.0,
+          "predicted": [
+            "relike-intro-comparison",
+            "relike-iv2-exclusion"
+          ],
+          "recall": 0.5
+        },
+        "false_positives": [],
+        "graph_additions": [],
+        "missed": [
+          "relike-abstract-comparison",
+          "relike-vi-comparison"
+        ],
+        "outside_retrieval": [],
+        "precision": 1.0,
+        "predicted": [
+          "relike-intro-comparison",
+          "relike-iv2-exclusion"
+        ],
+        "recall": 0.5
+      }
+    },
+    "plain_graph_variants": {
+      "clean": {
+        "candidate_matched": {
+          "false_positives": [],
+          "missed": [
+            "relike-abstract-comparison",
+            "relike-vi-comparison"
+          ],
+          "precision": 1.0,
+          "predicted": [
+            "relike-intro-comparison",
+            "relike-iv2-exclusion"
+          ],
+          "recall": 0.5
+        },
+        "false_positives": [],
+        "graph_additions": [
+          "relike-abstract-comparison",
+          "relike-vi-comparison"
+        ],
+        "impact_parity": {
+          "exact_match": true,
+          "kvcs_affected_assertion_ids": [
+            "relike-abstract-comparison",
+            "relike-intro-comparison",
+            "relike-iv2-exclusion",
+            "relike-vi-comparison"
+          ],
+          "kvcs_only": [],
+          "kvcs_review_impact_ids": [
+            "relike-abstract-comparison",
+            "relike-intro-comparison",
+            "relike-iv2-exclusion",
+            "relike-vi-comparison"
+          ],
+          "plain_graph_affected_assertion_ids": [
+            "relike-abstract-comparison",
+            "relike-intro-comparison",
+            "relike-iv2-exclusion",
+            "relike-vi-comparison"
+          ],
+          "plain_graph_only": [],
+          "plain_graph_review_impact_ids": [
+            "relike-abstract-comparison",
+            "relike-intro-comparison",
+            "relike-iv2-exclusion",
+            "relike-vi-comparison"
+          ]
+        },
+        "missed": [],
+        "outside_retrieval": [
+          "relike-abstract-comparison",
+          "relike-vi-comparison"
+        ],
+        "precision": 1.0,
+        "predicted": [
+          "relike-abstract-comparison",
+          "relike-intro-comparison",
+          "relike-iv2-exclusion",
+          "relike-vi-comparison"
+        ],
+        "recall": 1.0
+      },
+      "missing": {
+        "candidate_matched": {
+          "false_positives": [],
+          "missed": [
+            "relike-abstract-comparison",
+            "relike-vi-comparison"
+          ],
+          "precision": 1.0,
+          "predicted": [
+            "relike-intro-comparison",
+            "relike-iv2-exclusion"
+          ],
+          "recall": 0.5
+        },
+        "false_positives": [],
+        "graph_additions": [
+          "relike-vi-comparison"
+        ],
+        "impact_parity": {
+          "exact_match": true,
+          "kvcs_affected_assertion_ids": [
+            "relike-intro-comparison",
+            "relike-iv2-exclusion",
+            "relike-vi-comparison"
+          ],
+          "kvcs_only": [],
+          "kvcs_review_impact_ids": [
+            "relike-intro-comparison",
+            "relike-iv2-exclusion",
+            "relike-vi-comparison"
+          ],
+          "plain_graph_affected_assertion_ids": [
+            "relike-intro-comparison",
+            "relike-iv2-exclusion",
+            "relike-vi-comparison"
+          ],
+          "plain_graph_only": [],
+          "plain_graph_review_impact_ids": [
+            "relike-intro-comparison",
+            "relike-iv2-exclusion",
+            "relike-vi-comparison"
+          ]
+        },
+        "missed": [
+          "relike-abstract-comparison"
+        ],
+        "outside_retrieval": [
+          "relike-vi-comparison"
+        ],
+        "precision": 1.0,
+        "predicted": [
+          "relike-intro-comparison",
+          "relike-iv2-exclusion",
+          "relike-vi-comparison"
+        ],
+        "recall": 0.75
+      },
+      "noisy": {
+        "candidate_matched": {
+          "false_positives": [
+            "relike-v2-own-pca"
+          ],
+          "missed": [
+            "relike-abstract-comparison",
+            "relike-vi-comparison"
+          ],
+          "precision": 0.6666666666666666,
+          "predicted": [
+            "relike-intro-comparison",
+            "relike-iv2-exclusion",
+            "relike-v2-own-pca"
+          ],
+          "recall": 0.5
+        },
+        "false_positives": [
+          "relike-v2-own-pca"
+        ],
+        "graph_additions": [
+          "relike-abstract-comparison",
+          "relike-v2-own-pca",
+          "relike-vi-comparison"
+        ],
+        "impact_parity": {
+          "exact_match": true,
+          "kvcs_affected_assertion_ids": [
+            "relike-abstract-comparison",
+            "relike-intro-comparison",
+            "relike-iv2-exclusion",
+            "relike-v2-own-pca",
+            "relike-vi-comparison"
+          ],
+          "kvcs_only": [],
+          "kvcs_review_impact_ids": [
+            "relike-abstract-comparison",
+            "relike-intro-comparison",
+            "relike-iv2-exclusion",
+            "relike-v2-own-pca",
+            "relike-vi-comparison"
+          ],
+          "plain_graph_affected_assertion_ids": [
+            "relike-abstract-comparison",
+            "relike-intro-comparison",
+            "relike-iv2-exclusion",
+            "relike-v2-own-pca",
+            "relike-vi-comparison"
+          ],
+          "plain_graph_only": [],
+          "plain_graph_review_impact_ids": [
+            "relike-abstract-comparison",
+            "relike-intro-comparison",
+            "relike-iv2-exclusion",
+            "relike-v2-own-pca",
+            "relike-vi-comparison"
+          ]
+        },
+        "missed": [],
+        "outside_retrieval": [
+          "relike-abstract-comparison",
+          "relike-vi-comparison"
+        ],
+        "precision": 0.8,
+        "predicted": [
+          "relike-abstract-comparison",
+          "relike-intro-comparison",
+          "relike-iv2-exclusion",
+          "relike-v2-own-pca",
+          "relike-vi-comparison"
+        ],
+        "recall": 1.0
+      },
+      "none": {
+        "candidate_matched": {
+          "false_positives": [],
+          "missed": [
+            "relike-abstract-comparison",
+            "relike-vi-comparison"
+          ],
+          "precision": 1.0,
+          "predicted": [
+            "relike-intro-comparison",
+            "relike-iv2-exclusion"
+          ],
+          "recall": 0.5
+        },
+        "false_positives": [],
+        "graph_additions": [],
+        "impact_parity": {
+          "exact_match": true,
+          "kvcs_affected_assertion_ids": [],
+          "kvcs_only": [],
+          "kvcs_review_impact_ids": [],
+          "plain_graph_affected_assertion_ids": [],
+          "plain_graph_only": [],
+          "plain_graph_review_impact_ids": []
+        },
+        "missed": [
+          "relike-abstract-comparison",
+          "relike-vi-comparison"
+        ],
+        "outside_retrieval": [],
+        "precision": 1.0,
+        "predicted": [
+          "relike-intro-comparison",
+          "relike-iv2-exclusion"
+        ],
+        "recall": 0.5
+      }
+    },
+    "retrieved": [
+      "relike-v2-own-pca",
+      "relike-intro-comparison",
+      "relike-iv2-exclusion"
+    ],
+    "version_filtered_embedding": {
+      "false_positives": [],
+      "missed": [
+        "relike-abstract-comparison",
+        "relike-vi-comparison"
+      ],
+      "precision": 1.0,
+      "predicted": [
+        "relike-intro-comparison",
+        "relike-iv2-exclusion"
+      ],
+      "recall": 0.5
+    }
+  },
+  "shared_evidence": {
+    "attribution_accuracy": 1.0,
+    "cases": [
+      {
+        "attribution_correct": true,
+        "evidence_id": "planck-87b-original",
+        "horizon": 2,
+        "id": "87b-before",
+        "value_correct": true,
+        "wrong_version": false
+      },
+      {
+        "attribution_correct": true,
+        "evidence_id": "planck-87b-corrected",
+        "horizon": 3,
+        "id": "87b-after",
+        "value_correct": true,
+        "wrong_version": false
+      },
+      {
+        "attribution_correct": true,
+        "evidence_id": "planck-87a-original",
+        "horizon": 2,
+        "id": "87a-before",
+        "value_correct": true,
+        "wrong_version": false
+      },
+      {
+        "attribution_correct": true,
+        "evidence_id": "planck-87a-corrected",
+        "horizon": 3,
+        "id": "87a-after",
+        "value_correct": true,
+        "wrong_version": false
+      }
+    ],
+    "coverage": 1.0,
+    "value_accuracy": 1.0,
+    "wrong_version_rate": 0.0
+  },
+  "top_k": 3
+}

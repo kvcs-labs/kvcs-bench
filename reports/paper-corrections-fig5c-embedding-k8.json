@@ -1,0 +1,233 @@
+{
+  "fixture_sha256": "2b5c0078aeed18ac9544be9ac5122b618f937bdcb0979ecf07df4f857aba2fc2",
+  "retrieval": {
+    "backend": "llama.cpp",
+    "config": {
+      "batch_size": 2048,
+      "ctx_size": 2048,
+      "gpu_layers": "all",
+      "offline": true,
+      "pooling": "last",
+      "runtime_normalization": "none",
+      "timeout_seconds": 120,
+      "ubatch_size": 2048
+    },
+    "dimensions": 1024,
+    "executable": "llama-embedding",
+    "input_text": "verbatim",
+    "model": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+    "model_sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "ranker": "embedding",
+    "runtime_version": "version: 1.0.0 (build 12359, commit b1b770d)\nbuilt with GNU 16.2.0 for Linux x86_64",
+    "similarity": "l2_cosine",
+    "tie_break": "record_id"
+  },
+  "review": {
+    "gold": [
+      "note-category",
+      "note-literal",
+      "note-rollup"
+    ],
+    "kvcs_variants": {
+      "clean": {
+        "candidate_matched": {
+          "false_positives": [
+            "note-lexical-distractor"
+          ],
+          "missed": [],
+          "precision": 0.75,
+          "predicted": [
+            "note-category",
+            "note-lexical-distractor",
+            "note-literal",
+            "note-rollup"
+          ],
+          "recall": 1.0
+        },
+        "false_positives": [
+          "note-lexical-distractor"
+        ],
+        "graph_additions": [
+          "note-category",
+          "note-rollup"
+        ],
+        "missed": [],
+        "outside_retrieval": [],
+        "precision": 0.75,
+        "predicted": [
+          "note-category",
+          "note-lexical-distractor",
+          "note-literal",
+          "note-rollup"
+        ],
+        "recall": 1.0
+      },
+      "missing": {
+        "candidate_matched": {
+          "false_positives": [
+            "note-lexical-distractor"
+          ],
+          "missed": [
+            "note-category",
+            "note-rollup"
+          ],
+          "precision": 0.5,
+          "predicted": [
+            "note-lexical-distractor",
+            "note-literal"
+          ],
+          "recall": 0.3333333333333333
+        },
+        "false_positives": [
+          "note-lexical-distractor"
+        ],
+        "graph_additions": [],
+        "missed": [
+          "note-category",
+          "note-rollup"
+        ],
+        "outside_retrieval": [],
+        "precision": 0.5,
+        "predicted": [
+          "note-lexical-distractor",
+          "note-literal"
+        ],
+        "recall": 0.3333333333333333
+      },
+      "noisy": {
+        "candidate_matched": {
+          "false_positives": [
+            "note-background",
+            "note-lexical-distractor"
+          ],
+          "missed": [],
+          "precision": 0.6,
+          "predicted": [
+            "note-background",
+            "note-category",
+            "note-lexical-distractor",
+            "note-literal",
+            "note-rollup"
+          ],
+          "recall": 1.0
+        },
+        "false_positives": [
+          "note-background",
+          "note-lexical-distractor"
+        ],
+        "graph_additions": [
+          "note-background",
+          "note-category",
+          "note-rollup"
+        ],
+        "missed": [],
+        "outside_retrieval": [],
+        "precision": 0.6,
+        "predicted": [
+          "note-background",
+          "note-category",
+          "note-lexical-distractor",
+          "note-literal",
+          "note-rollup"
+        ],
+        "recall": 1.0
+      },
+      "none": {
+        "candidate_matched": {
+          "false_positives": [
+            "note-lexical-distractor"
+          ],
+          "missed": [
+            "note-category",
+            "note-rollup"
+          ],
+          "precision": 0.5,
+          "predicted": [
+            "note-lexical-distractor",
+            "note-literal"
+          ],
+          "recall": 0.3333333333333333
+        },
+        "false_positives": [
+          "note-lexical-distractor"
+        ],
+        "graph_additions": [],
+        "missed": [
+          "note-category",
+          "note-rollup"
+        ],
+        "outside_retrieval": [],
+        "precision": 0.5,
+        "predicted": [
+          "note-lexical-distractor",
+          "note-literal"
+        ],
+        "recall": 0.3333333333333333
+      }
+    },
+    "retrieved": [
+      "note-literal",
+      "note-background",
+      "note-coefficient",
+      "note-lexical-distractor",
+      "note-category",
+      "note-rollup"
+    ],
+    "version_filtered_embedding": {
+      "false_positives": [
+        "note-lexical-distractor"
+      ],
+      "missed": [
+        "note-category",
+        "note-rollup"
+      ],
+      "precision": 0.5,
+      "predicted": [
+        "note-lexical-distractor",
+        "note-literal"
+      ],
+      "recall": 0.3333333333333333
+    }
+  },
+  "shared_evidence": {
+    "attribution_accuracy": 1.0,
+    "cases": [
+      {
+        "attribution_correct": true,
+        "evidence_id": "fig5c-original-p",
+        "horizon": 3,
+        "id": "before-threshold",
+        "value_correct": true,
+        "wrong_version": false
+      },
+      {
+        "attribution_correct": true,
+        "evidence_id": "fig5c-corrected-p",
+        "horizon": 4,
+        "id": "after-threshold",
+        "value_correct": true,
+        "wrong_version": false
+      },
+      {
+        "attribution_correct": true,
+        "evidence_id": "fig5c-r",
+        "horizon": 3,
+        "id": "before-coefficient",
+        "value_correct": true,
+        "wrong_version": false
+      },
+      {
+        "attribution_correct": true,
+        "evidence_id": "fig5c-r",
+        "horizon": 4,
+        "id": "after-coefficient",
+        "value_correct": true,
+        "wrong_version": false
+      }
+    ],
+    "coverage": 1.0,
+    "value_accuracy": 1.0,
+    "wrong_version_rate": 0.0
+  },
+  "top_k": 8
+}

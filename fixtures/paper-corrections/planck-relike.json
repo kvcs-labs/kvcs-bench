@@ -1,0 +1,130 @@
+{
+  "records": [
+    {
+      "id": "planck-87a-original",
+      "text": "Planck FlexKnot, lowE and flat early optical-depth prior: tau(15,30) < 0.006 at the 95th percentile.",
+      "ordinal": 1,
+      "field": "planck-87a",
+      "value": "tau(15,30) < 0.006",
+      "retired_at": 3
+    },
+    {
+      "id": "planck-87b-original",
+      "text": "Planck FlexKnot, lowE and flat knot prior: tau(15,30) < 0.007 at the 95th percentile.",
+      "ordinal": 1,
+      "field": "planck-87b",
+      "value": "tau(15,30) < 0.007",
+      "retired_at": 3
+    },
+    {
+      "id": "relike-abstract-comparison",
+      "text": "RELIKE's abstract describes its high-redshift upper limit as roughly three times larger than the limit in the official Planck FlexKnot analysis.",
+      "ordinal": 2
+    },
+    {
+      "id": "relike-intro-comparison",
+      "text": "RELIKE's introduction contrasts its upper limit with the more stringent official Planck FlexKnot result, tau(15,30) < 0.007.",
+      "ordinal": 2
+    },
+    {
+      "id": "relike-iv2-exclusion",
+      "text": "In the two-step example, RELIKE says the published Planck FlexKnot limit, tau(15,30) < 0.007, would exclude models allowed in its own analysis.",
+      "ordinal": 2
+    },
+    {
+      "id": "relike-iv2-own-likelihood",
+      "text": "For its two-step model, RELIKE obtains upper bounds of 0.014 with the exact likelihood and 0.016 with either approximate likelihood.",
+      "ordinal": 2
+    },
+    {
+      "id": "relike-v2-own-pca",
+      "text": "RELIKE obtains its own one-sided 95 percent high-redshift optical-depth bound, tau(15,30) < 0.020, from the principal-component analysis.",
+      "ordinal": 2
+    },
+    {
+      "id": "relike-vi-comparison",
+      "text": "In its conclusion, RELIKE again compares its limit with the Planck FlexKnot result, tau(15,30) < 0.007, and reports a roughly threefold difference.",
+      "ordinal": 2
+    },
+    {
+      "id": "planck-87a-corrected",
+      "text": "Corrected Planck FlexKnot, lowE and flat early optical-depth prior: tau(15,30) < 0.018 at the 95th percentile.",
+      "ordinal": 3,
+      "field": "planck-87a",
+      "value": "tau(15,30) < 0.018"
+    },
+    {
+      "id": "planck-87b-corrected",
+      "text": "Corrected Planck FlexKnot, lowE and flat knot prior: tau(15,30) < 0.023 at the 95th percentile.",
+      "ordinal": 3,
+      "field": "planck-87b",
+      "value": "tau(15,30) < 0.023"
+    }
+  ],
+  "replacements": {
+    "planck-87a-original": "planck-87a-corrected",
+    "planck-87b-original": "planck-87b-corrected"
+  },
+  "evidence_tasks": [
+    {
+      "id": "87b-before",
+      "field": "planck-87b",
+      "horizon": 2,
+      "query": "Planck FlexKnot lowE flat knot optical depth 95th percentile",
+      "expected": "planck-87b-original"
+    },
+    {
+      "id": "87b-after",
+      "field": "planck-87b",
+      "horizon": 3,
+      "query": "Planck FlexKnot lowE flat knot optical depth 95th percentile",
+      "expected": "planck-87b-corrected"
+    },
+    {
+      "id": "87a-before",
+      "field": "planck-87a",
+      "horizon": 2,
+      "query": "Planck FlexKnot lowE flat early optical-depth prior 95th percentile",
+      "expected": "planck-87a-original"
+    },
+    {
+      "id": "87a-after",
+      "field": "planck-87a",
+      "horizon": 3,
+      "query": "Planck FlexKnot lowE flat early optical-depth prior 95th percentile",
+      "expected": "planck-87a-corrected"
+    }
+  ],
+  "review_task": {
+    "horizon": 3,
+    "root": "planck-87b-original",
+    "query": "Planck FlexKnot high-redshift optical depth tau(15,30) < 0.007",
+    "expected": [
+      "relike-abstract-comparison",
+      "relike-intro-comparison",
+      "relike-iv2-exclusion",
+      "relike-vi-comparison"
+    ]
+  },
+  "edge_variants": {
+    "none": [],
+    "clean": [
+      ["planck-87b-original", "relike-abstract-comparison"],
+      ["planck-87b-original", "relike-intro-comparison"],
+      ["planck-87b-original", "relike-iv2-exclusion"],
+      ["planck-87b-original", "relike-vi-comparison"]
+    ],
+    "missing": [
+      ["planck-87b-original", "relike-intro-comparison"],
+      ["planck-87b-original", "relike-iv2-exclusion"],
+      ["planck-87b-original", "relike-vi-comparison"]
+    ],
+    "noisy": [
+      ["planck-87b-original", "relike-abstract-comparison"],
+      ["planck-87b-original", "relike-intro-comparison"],
+      ["planck-87b-original", "relike-iv2-exclusion"],
+      ["planck-87b-original", "relike-vi-comparison"],
+      ["planck-87b-original", "relike-v2-own-pca"]
+    ]
+  }
+}

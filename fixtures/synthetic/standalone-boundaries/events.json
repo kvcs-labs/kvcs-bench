@@ -1,0 +1,89 @@
+{
+  "document": "dial-register",
+  "stations": [
+    {
+      "key": "s17",
+      "name": "Copper West",
+      "site": "Copper Hall",
+      "landmark": "lime kiln"
+    },
+    {
+      "key": "s23",
+      "name": "Copper East",
+      "site": "Copper Hall",
+      "landmark": "rope loft"
+    },
+    {
+      "key": "s41",
+      "name": "Slate North",
+      "site": "Slate Hall",
+      "landmark": "rain cistern"
+    }
+  ],
+  "releases": [
+    {
+      "rev": "R1",
+      "notice": 10,
+      "notes": [
+        {
+          "id": "B17",
+          "text": "Copper West: offset 14 um from March 1, 2029.",
+          "observations": [["a1", "s17", "offset_um", 14, "2029-03-01", null]]
+        },
+        {
+          "id": "B52",
+          "text": "Copper East: offset 11 um from March 1 up to but excluding April 1, 2029.",
+          "observations": [
+            ["a2", "s23", "offset_um", 11, "2029-03-01", "2029-04-01"]
+          ]
+        }
+      ]
+    },
+    {
+      "rev": "R2",
+      "notice": 20,
+      "notes": [
+        {
+          "id": "B38",
+          "text": "A second Copper West offset reading is 19 um, effective March 10, 2029.",
+          "observations": [["a3", "s17", "offset_um", 19, "2029-03-10", null]]
+        },
+        {
+          "id": "B63",
+          "text": "Copper West cycle time is 31 ms from March 1, 2029.",
+          "observations": [["a4", "s17", "cycle_ms", 31, "2029-03-01", null]]
+        }
+      ]
+    },
+    {
+      "rev": "R3",
+      "notice": 30,
+      "notes": [
+        {
+          "id": "B24",
+          "text": "After recalibration, both previous Copper West offset readings are withdrawn. Corrected offset: 16 um from March 1 up to but excluding April 1, 2029.",
+          "retire": ["a1", "a3"],
+          "observations": [
+            ["a5", "s17", "offset_um", 16, "2029-03-01", "2029-04-01"]
+          ]
+        },
+        {
+          "id": "B85",
+          "text": "Copper West offset switches to 23 um from April 1, 2029.",
+          "observations": [["a6", "s17", "offset_um", 23, "2029-04-01", null]]
+        }
+      ]
+    },
+    {
+      "rev": "R4",
+      "notice": 40,
+      "notes": [
+        {
+          "id": "B46",
+          "text": "Copper East offset is 13 um from April 3, 2029.",
+          "observations": [["a7", "s23", "offset_um", 13, "2029-04-03", null]]
+        }
+      ]
+    }
+  ]
+}

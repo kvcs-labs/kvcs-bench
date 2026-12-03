@@ -1,0 +1,93 @@
+{
+  "case": "synthetic-workshop-v1",
+  "origin": "Original synthetic cards and developmental gold; no real paper or expert adjudication.",
+  "premise": "e7b2145",
+  "notice": "eb20a75",
+  "horizons": [4, 5],
+  "candidates": ["e5ae048", "eb34a90", "e049c23", "e39ac64"],
+  "records": [
+    {
+      "id": "e049c23",
+      "ordinal": 3,
+      "text": "Violet sheet, entry 12. The posted allowance is 40 units; the field giving its origin is blank."
+    },
+    {
+      "id": "e7b2145",
+      "ordinal": 1,
+      "retired_at": 4,
+      "field": "sable",
+      "value": "40",
+      "text": "Sable workshop ledger, entry 7. The published allowance is 40 units."
+    },
+    {
+      "id": "e5ae048",
+      "ordinal": 3,
+      "text": "Green sheet, entry 2. Its allowance of 40 units was measured on the sheet author's own jig, without importing a ledger value."
+    },
+    {
+      "id": "e736e81",
+      "ordinal": 5,
+      "text": "Indigo sheet, entry 9. The allowance is calculated solely from a new local measurement of 44 units; the ledger supplies no input."
+    },
+    {
+      "id": "eb34a90",
+      "ordinal": 3,
+      "text": "Orange sheet, entry 3. Transfer the allowance from transfer slip R into the final invoice."
+    },
+    {
+      "id": "e1d8592",
+      "ordinal": 1,
+      "text": "Ochre workshop ledger, entry 7. The published allowance is 40 units."
+    },
+    {
+      "id": "e39ac64",
+      "ordinal": 3,
+      "retired_at": 5,
+      "text": "Indigo sheet, entry 9. The allowance is the figure supplied by Sable workshop ledger entry 7."
+    },
+    {
+      "id": "eb20a75",
+      "ordinal": 4,
+      "field": "sable",
+      "value": "48",
+      "text": "Amendment to Sable workshop ledger entry 7: the published allowance should read 48 units in place of 40."
+    },
+    {
+      "id": "e902cf3",
+      "ordinal": 2,
+      "text": "Transfer slip R lists 40 units from workshop ledger entry 7. The workshop name was omitted on the slip."
+    }
+  ],
+  "edges": [
+    ["e7b2145", "e902cf3"],
+    ["e902cf3", "eb34a90"],
+    ["e7b2145", "e39ac64"]
+  ],
+  "replacements": { "e7b2145": "eb20a75", "e39ac64": "e736e81" },
+  "gold": {
+    "4": {
+      "e5ae048": { "label": "unaffected", "required": ["e5ae048"] },
+      "eb34a90": {
+        "label": "needs_review",
+        "requires_paths": true,
+        "required": ["eb34a90", "e902cf3", "e7b2145", "eb20a75"]
+      },
+      "e049c23": { "label": "insufficient_evidence", "required": ["e049c23"] },
+      "e39ac64": { "label": "needs_review", "required": ["e39ac64", "eb20a75"] }
+    },
+    "5": {
+      "e5ae048": { "label": "unaffected", "required": ["e5ae048"] },
+      "eb34a90": {
+        "label": "needs_review",
+        "requires_paths": true,
+        "required": ["eb34a90", "e902cf3", "e7b2145", "eb20a75"]
+      },
+      "e049c23": { "label": "insufficient_evidence", "required": ["e049c23"] },
+      "e39ac64": {
+        "label": "unaffected",
+        "required": ["e39ac64", "e736e81"],
+        "requires_history": true
+      }
+    }
+  }
+}

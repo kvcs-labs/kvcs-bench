@@ -1,0 +1,135 @@
+{
+  "sites": {
+    "Mica Sound": [
+      "Reed Frame",
+      "Kelp Gauge",
+      "Drift Window",
+      "Reed Cage",
+      "Bent Line"
+    ],
+    "Tawny Kiln": [
+      "Ochre Tile",
+      "Sable Strip",
+      "Narrow Vault",
+      "Ochre Slab",
+      "Glass Collar"
+    ],
+    "Juniper Shelf": [
+      "Hazel Drum",
+      "Alder Sheet",
+      "Cedar Lens",
+      "Hazel Dish",
+      "Ash Column"
+    ],
+    "Vesper Loft": [
+      "Iris Rail",
+      "Amber Tray",
+      "Copper Screen",
+      "Iris Rod",
+      "Tide Mirror"
+    ],
+    "Flint Yard": [
+      "Raven Spool",
+      "Sage Braid",
+      "Marsh Ribbon",
+      "Raven Reel",
+      "Dye Strand"
+    ]
+  },
+  "measurement_aliases": {
+    "channel delay": ["channel delay"],
+    "gate width": ["gate width"],
+    "peak spacing": ["peak spacing"],
+    "round-trip delay": ["round trip delay"],
+    "contact resistance": ["contact resistance"],
+    "insulation resistance": ["insulation resistance"],
+    "panel resistance": ["panel resistance"],
+    "radial resistance": ["radial resistance"],
+    "dye-front speed": [
+      "dye front speed",
+      "dye front advanced",
+      "dye front travel"
+    ],
+    "infiltration speed": ["infiltration speed"],
+    "wetting-front speed": [
+      "wetting front speed",
+      "direct timing of the wetting front"
+    ],
+    "capillary rise speed": ["capillary rise speed"],
+    "focal drift": ["focal drift"],
+    "compensation rate": ["compensation rate"],
+    "image walk": ["image walk"],
+    "lateral creep": ["lateral creep"],
+    "linear mass": ["linear mass"],
+    "braid mass": ["braid mass"],
+    "coating pickup": ["coating pickup"]
+  },
+  "units": ["ms", "K/W", "mm/h", "um per hour", "mg/m"],
+  "condition_aliases": {
+    "median": ["median"],
+    "float": ["float"],
+    "sheltered": ["sheltered"],
+    "independent instrument": [
+      "independently clocked",
+      "independent drift window counter",
+      "standalone flash counter",
+      "own flash clock",
+      "independent run"
+    ],
+    "deep mooring": ["deep mica sound mooring"],
+    "room temperature": ["room temperature"],
+    "flat shoe": ["flat shoe", "flat copper shoe"],
+    "inversion": ["inversion"],
+    "guarded press": ["guarded press"],
+    "detached": ["detached"],
+    "two-panel wall": ["two panel mock wall"],
+    "packed core": ["packed", "reference core"],
+    "thin lens": ["thinner"],
+    "two-face camera": ["two face camera", "camera at both faces"],
+    "buried pair": ["buried pair", "buried optical pair"],
+    "transparent lens": ["transparent cedar lens"],
+    "dot target": ["dot target"],
+    "objective": ["objective"],
+    "motor settings": ["motor settings"],
+    "interferometer": ["interferometer"],
+    "compensation files": ["compensation files"],
+    "prediction": ["predicted", "predict", "transferred"],
+    "direct timing": ["direct timing", "directly timed"],
+    "design bill": ["bill"],
+    "baseline": ["baseline"],
+    "uncoated": ["uncoated"],
+    "drawing test": ["drawing test", "drawing a test length"],
+    "nominal": ["nominal"],
+    "individually tared": ["independently tared", "weighed that exact carrier"],
+    "finished ribbon": ["finished marsh ribbon"],
+    "weighed cut": ["weighed cut length", "weighed a cut length"],
+    "observed": ["observed linear mass"]
+  },
+  "replacement_cues": [
+    "replacement",
+    "corrected",
+    "this replaces",
+    "in place of",
+    "replaces the"
+  ],
+  "dependency_cues": [
+    "converts",
+    "passed by",
+    "boundary condition",
+    "transferred",
+    "assigns its moving boundary from",
+    "mapped",
+    "using",
+    "averaged",
+    "imports",
+    "uses the"
+  ],
+  "independence_cues": [
+    "standalone",
+    "independent",
+    "instead of",
+    "no component",
+    "without relying",
+    "never reads"
+  ]
+}

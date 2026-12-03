@@ -1,0 +1,9 @@
+{
+  "horizons": { "early": "2024-12-31", "current": "2025-12-31" },
+  "questions": {
+    "ceramics": "Across the recycled-tile firing trials, which distinct mechanisms repeatedly caused defects in the fired surface? Name the cause and observed defect for each.",
+    "ferry": "Across these ferry terminal trials, which distinct wayfinding changes repeatedly reduced passengers' wrong turns? Name each change precisely.",
+    "transit": "Across the observing program, which distinct mechanisms repeatedly biased the measured times of stellar transits? Name each mechanism precisely.",
+    "rooms": "Across the room acoustics trials, which distinct physical treatments repeatedly reduced speech echoes? Name the actual treatment in each case."
+  }
+}

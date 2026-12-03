@@ -1,0 +1,21 @@
+{
+  "supersedes": [
+    ["nuxi", "dovu"],
+    ["lypo", "huki"],
+    ["voni", "quva"],
+    ["fenu", "pexo"],
+    ["wela", "hazu"]
+  ],
+  "depends": [
+    ["nuxi", "rebo"],
+    ["rebo", "palu"],
+    ["lypo", "javi"],
+    ["javi", "tumo"],
+    ["voni", "meka"],
+    ["meka", "zoru"],
+    ["fenu", "sivu"],
+    ["sivu", "daki"],
+    ["wela", "roki"],
+    ["roki", "juve"]
+  ]
+}

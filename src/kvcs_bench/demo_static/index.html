@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KVCS Explorer</title>
+  <style>
+    :root {
+      --bg: #0f141b;
+      --panel: #171e27;
+      --border: #2a3442;
+      --fg: #e5ebf3;
+      --muted: #8ea0b5;
+      --accent: #4aa3ff;
+      --ok: #38c172;
+      --warn: #f6ad55;
+      --danger: #f56565;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+      background: var(--bg); color: var(--fg); line-height: 1.45;
+    }
+    header {
+      display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between;
+      padding: 0.9rem 1.4rem; border-bottom: 1px solid var(--border); background: var(--panel);
+    }
+    header h1 { margin: 0; font-size: 1.05rem; letter-spacing: 0.02em; }
+    .badge {
+      padding: 0.2rem 0.6rem; border-radius: 999px; font-size: 0.78rem;
+      background: #1f2b38; border: 1px solid var(--border);
+    }
+    .badge.ok { color: var(--ok); border-color: var(--ok); }
+    .badge.bad { color: var(--danger); border-color: var(--danger); }
+    .grid {
+      display: grid; grid-template-columns: 320px 1fr 380px; gap: 1rem; padding: 1rem 1.4rem;
+      min-height: calc(100vh - 60px);
+    }
+    @media (max-width: 1100px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
+      padding: 1rem; display: flex; flex-direction: column; gap: 0.85rem;
+    }
+    .card h2 {
+      margin: 0; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
+    }
+    label { display: block; font-size: 0.82rem; color: var(--muted); margin-bottom: 0.25rem; }
+    input[type="text"], input[type="date"], select {
+      width: 100%; background: var(--bg); color: var(--fg); border: 1px solid var(--border);
+      border-radius: 5px; padding: 0.4rem 0.55rem; font-size: 0.86rem;
+    }
+    input[type="range"] { width: 100%; }
+    button {
+      background: #22354a; color: var(--fg); border: 1px solid var(--accent); border-radius: 5px;
+      padding: 0.4rem 0.75rem; cursor: pointer; font-size: 0.84rem;
+    }
+    button:hover { background: #2d4764; }
+    .row { display: flex; gap: 0.5rem; align-items: center; }
+    .list { display: flex; flex-direction: column; gap: 0.45rem; max-height: 460px; overflow: auto; }
+    .item {
+      border: 1px solid var(--border); border-radius: 6px; padding: 0.55rem 0.7rem;
+      background: #121820; cursor: pointer; font-size: 0.84rem;
+    }
+    .item:hover { border-color: var(--accent); }
+    .item.superseded { border-left: 3px solid var(--danger); opacity: 0.78; }
+    .item.impacted { border-left: 3px solid var(--warn); background: #261d14; }
+    .item.active { border-left: 3px solid var(--ok); }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.78rem; }
+    pre {
+      background: var(--bg); border: 1px solid var(--border); border-radius: 6px;
+      padding: 0.65rem; overflow: auto; max-height: 300px; margin: 0; font-size: 0.76rem;
+    }
+    svg { width: 100%; height: 220px; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; }
+  </style>
+</head>
+<body>
+<header>
+  <div class="row">
+    <h1>KVCS Knowledge Version Control Explorer</h1>
+    <span id="doctorBadge" class="badge">doctor: checking...</span>
+    <span id="hashBadge" class="badge mono">state: -</span>
+  </div>
+  <div class="row">
+    <select id="fixtureSelect">
+      <option value="ablation">ablation (multi-axis demo)</option>
+      <option value="round2-rag">round2-rag (35 passages)</option>
+      <option value="narrative-stress">narrative-stress</option>
+    </select>
+    <input id="customFixture" type="text" placeholder="Optional fixture JSON path..." style="width:220px" />
+    <button id="loadBtn">Load</button>
+  </div>
+</header>
+
+<main class="grid">
+  <section class="card">
+    <h2>Horizon &amp; Valid-Time Controls</h2>
+    <div>
+      <label for="ordSlider">Reveal Ordinal Ceiling: <strong id="ordVal">-</strong></label>
+      <input id="ordSlider" type="range" min="1" max="5" value="5" />
+    </div>
+    <div>
+      <label for="charSlider">Char Cutoff Ceiling: <strong id="charVal">-</strong></label>
+      <input id="charSlider" type="range" min="0" max="1000" value="1000" />
+    </div>
+    <div>
+      <label for="asOfInput">Valid-Time <code>as_of</code> (ISO YYYY-MM-DD, optional)</label>
+      <div class="row">
+        <input id="asOfInput" type="text" placeholder="e.g. 2025-01-15" />
+        <button id="clearAsOf">Clear</button>
+      </div>
+    </div>
+    <div>
+      <label>Visible Scopes (ATMS)</label>
+      <div id="scopeChecks" class="list" style="max-height:140px"></div>
+    </div>
+    <div>
+      <h2>Commit Timeline</h2>
+      <div id="commitList" class="list" style="max-height:200px"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Projected Graph &amp; Assertions</h2>
+    <svg id="graphSvg" viewBox="0 0 640 220"></svg>
+    <div id="entityMentions" class="mono"></div>
+    <div id="assertionList" class="list"></div>
+  </section>
+
+  <section class="card">
+    <h2>Evidence, TMS Impact &amp; Export</h2>
+    <div>
+      <label>Selected Assertion / Evidence Span</label>
+      <pre id="evidencePane">Click an assertion to inspect evidence span &amp; run compute_tms_impact_set().</pre>
+    </div>
+    <div class="row">
+      <button id="exportStateBtn">Export State (Redacted)</button>
+      <button id="exportPackBtn">Export GraphPack v1</button>
+    </div>
+    <pre id="exportPane">Use buttons above to preview zero-quote redacted publication export.</pre>
+  </section>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+let meta = null;
+let impactedIds = new Set();
+let activeAssertion = null;
+
+async function fetchJson(url, opts) {
+  const res = await fetch(url, opts);
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || res.statusText);
+  return data;
+}
+
+function renderGraph(state) {
+  const svg = $("graphSvg");
+  const assertions = state.assertions || [];
+  const w = 640, h = 220;
+  svg.innerHTML = "";
+  const pos = {};
+  const n = Math.max(assertions.length, 1);
+  assertions.forEach((a, i) => {
+    const x = 55 + (i % 4) * 150;
+    const y = 45 + Math.floor(i / 4) * 75;
+    pos[a.assertion_id] = { x, y };
+  });
+  for (const j of (state.justifications || [])) {
+    const src = pos[j.premise_id], dst = pos[j.dependent_id];
+    if (!src || !dst) continue;
+    const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+    line.setAttribute("x1", src.x); line.setAttribute("y1", src.y);
+    line.setAttribute("x2", dst.x); line.setAttribute("y2", dst.y);
+    line.setAttribute("stroke", "#4aa3ff"); line.setAttribute("stroke-width", "1.5");
+    svg.appendChild(line);
+  }
+  assertions.slice(0, 12).forEach((a) => {
+    const p = pos[a.assertion_id];
+    const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+    c.setAttribute("cx", p.x); c.setAttribute("cy", p.y); c.setAttribute("r", 14);
+    const fill = a.epistemic_status === "SUPERSEDED" ? "#9b2c2c"
+      : (impactedIds.has(a.assertion_id) ? "#b7791f" : "#22543d");
+    c.setAttribute("fill", fill);
+    c.setAttribute("stroke", "#cbd5e1");
+    const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
+    t.setAttribute("x", p.x); t.setAttribute("y", p.y + 26);
+    t.setAttribute("text-anchor", "middle");
+    t.setAttribute("fill", "#cbd5e1");
+    t.setAttribute("font-size", "10");
+    t.textContent = a.assertion_id;
+    g.appendChild(c); g.appendChild(t);
+    svg.appendChild(g);
+  });
+}
+
+async function refreshState() {
+  const scopes = Array.from(document.querySelectorAll(".scopeBox:checked")).map((x) => x.value);
+  const params = new URLSearchParams({
+    max_reveal_ordinal: $("ordSlider").value,
+    max_reveal_char: $("charSlider").value,
+  });
+  if ($("asOfInput").value.trim()) params.set("as_of", $("asOfInput").value.trim());
+  if (scopes.length) params.set("scopes", scopes.join(","));
+
+  const [state, doc] = await Promise.all([
+    fetchJson("/api/state?" + params.toString()),
+    fetchJson("/api/doctor"),
+  ]);
+  $("hashBadge").textContent = "state: " + state.state_hash.slice(0, 12);
+  $("doctorBadge").textContent = "doctor: " + (doc.ok ? "PASS" : "FAIL") + " (" + doc.checked_commits + " commits)";
+  $("doctorBadge").className = "badge " + (doc.ok ? "ok" : "bad");
+
+  const entSummary = Object.entries(state.entities || {}).map(([eid, e]) => {
+    const ms = Object.values(state.mentions || {}).filter((m) => m.entity_id === eid).map((m) => m.mention_id.slice(0, 10));
+    return `${eid}(${e.entity_type}, mentions=${ms.length})`;
+  }).join(" | ");
+  $("entityMentions").textContent = "Entities: " + (entSummary || "none");
+
+  renderGraph(state);
+  const list = $("assertionList");
+  list.innerHTML = "";
+  (state.assertions || []).forEach((a) => {
+    const div = document.createElement("div");
+    const cls = a.epistemic_status === "SUPERSEDED" ? "superseded"
+      : (impactedIds.has(a.assertion_id) ? "impacted" : "active");
+    div.className = "item " + cls;
+    div.innerHTML = `<div class="mono"><strong>${a.assertion_id}</strong> [${a.scope_id}] — ${a.epistemic_status}</div>` +
+      `<div>${a.subject_id} · ${a.predicate} → ${a.object_ref}</div>` +
+      (a.effective_from || a.effective_to ? `<div class="mono">valid: [${a.effective_from || "-∞"}, ${a.effective_to || "+∞"})</div>` : "");
+    div.onclick = async () => {
+      activeAssertion = a;
+      const imp = await fetchJson(`/api/impact?premise_id=${encodeURIComponent(a.assertion_id)}&max_reveal_ordinal=${$("ordSlider").value}&max_reveal_char=${$("charSlider").value}`);
+      impactedIds = new Set(imp.affected_assertion_ids || []);
+      $("evidencePane").textContent = JSON.stringify({
+        assertion: a.assertion_id,
+        status: a.epistemic_status,
+        evidence: a.evidence,
+        snippet: a.snippet,
+        tms_impact: imp,
+      }, null, 2);
+      await refreshState();
+    };
+    list.appendChild(div);
+  });
+}
+
+async function initMeta() {
+  meta = await fetchJson("/api/config");
+  if (meta.config && ["ablation", "round2-rag", "narrative-stress"].includes(meta.config.fixture)) {
+    $("fixtureSelect").value = meta.config.fixture;
+  }
+  $("ordSlider").min = meta.min_ordinal;
+  $("ordSlider").max = meta.max_ordinal;
+  $("ordSlider").value = meta.max_ordinal;
+  $("ordVal").textContent = meta.max_ordinal;
+
+  $("charSlider").max = Math.max(meta.max_char_end, 1);
+  $("charSlider").value = meta.max_char_end;
+  $("charVal").textContent = meta.max_char_end;
+
+  $("scopeChecks").innerHTML = "";
+  (meta.scopes || []).forEach((s) => {
+    const lab = document.createElement("label");
+    lab.innerHTML = `<input class="scopeBox" type="checkbox" value="${s.scope_id}" checked /> ${s.scope_id} (${s.scope_kind})`;
+    lab.querySelector("input").onchange = refreshState;
+    $("scopeChecks").appendChild(lab);
+  });
+
+  $("commitList").innerHTML = "";
+  (meta.commits || []).forEach((c) => {
+    const d = document.createElement("div");
+    d.className = "item mono";
+    d.textContent = `ord=${c.reveal_ordinal} char=${c.reveal_char_end} [${c.scope_id}] ${c.message}`;
+    d.onclick = () => {
+      $("ordSlider").value = c.reveal_ordinal;
+      $("ordVal").textContent = c.reveal_ordinal;
+      if (c.reveal_char_end != null) {
+        $("charSlider").value = c.reveal_char_end;
+        $("charVal").textContent = c.reveal_char_end;
+      }
+      refreshState();
+    };
+    $("commitList").appendChild(d);
+  });
+  await refreshState();
+}
+
+$("ordSlider").oninput = () => { $("ordVal").textContent = $("ordSlider").value; refreshState(); };
+$("charSlider").oninput = () => { $("charVal").textContent = $("charSlider").value; refreshState(); };
+$("asOfInput").onchange = refreshState;
+$("clearAsOf").onclick = () => { $("asOfInput").value = ""; refreshState(); };
+
+$("loadBtn").onclick = async () => {
+  impactedIds.clear();
+  const custom = $("customFixture").value.trim();
+  const fixture = custom || $("fixtureSelect").value;
+  await fetchJson("/api/load", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ fixture }),
+  });
+  await initMeta();
+};
+
+async function runExport(fmt) {
+  const params = new URLSearchParams({ format: fmt, max_reveal_ordinal: $("ordSlider").value });
+  if ($("asOfInput").value.trim()) params.set("as_of", $("asOfInput").value.trim());
+  const data = await fetchJson("/api/export?" + params.toString());
+  $("exportPane").textContent = JSON.stringify(data, null, 2);
+}
+$("exportStateBtn").onclick = () => runExport("state");
+$("exportPackBtn").onclick = () => runExport("graphpack");
+
+initMeta().catch((e) => { $("evidencePane").textContent = e.message; });
+</script>
+</body>
+</html>
