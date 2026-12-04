@@ -22,10 +22,21 @@ wheels = [
 
 [[package]]
 name = "kvcs"
-version = "0.0.1"
+version = "0.0.2"
 source = { editable = "../kvcs" }
 
 [package.metadata]
+requires-dist = [
+    { name = "neo4j", marker = "extra == 'all'", specifier = ">=5.27" },
+    { name = "neo4j", marker = "extra == 'neo4j'", specifier = ">=5.27" },
+    { name = "psycopg", extras = ["binary"], marker = "extra == 'all'", specifier = ">=3.2" },
+    { name = "psycopg", extras = ["binary"], marker = "extra == 'postgres'", specifier = ">=3.2" },
+    { name = "pymongo", marker = "extra == 'all'", specifier = ">=4.10" },
+    { name = "pymongo", marker = "extra == 'mongo'", specifier = ">=4.10" },
+    { name = "pymysql", marker = "extra == 'all'", specifier = ">=1.1" },
+    { name = "pymysql", marker = "extra == 'mysql'", specifier = ">=1.1" },
+]
+provides-extras = ["postgres", "mysql", "mongo", "neo4j", "all"]
 
 [package.metadata.requires-dev]
 dev = [
