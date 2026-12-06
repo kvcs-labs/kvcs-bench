@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 358" width="1060" height="358" role="img" aria-labelledby="title desc">
+<title id="title">Agentic RAG and QCCE fast query paths</title><desc id="desc">The benchmarked baseline repeats search and read steps under a step limit. QCCE Fast uses a rule compiler and a bounded evidence view before synthesis.</desc>
+<rect width="1060" height="358" fill="#ffffff"/>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" viewBox="0 0 8 8" refX="7.5" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#56666c"/></marker></defs>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#20292c">
+<text x="26" y="34" font-size="19" text-anchor="start" font-weight="700">(a) Agentic RAG (B2): search over an unversioned corpus</text>
+<rect x="26" y="53" width="183" height="66" rx="4" fill="#ffffff" stroke="#56666c" stroke-width="1.4"/>
+<text x="117.5" y="93.0" font-size="19" text-anchor="middle" font-weight="700">Question</text>
+<rect x="263" y="53" width="236" height="66" rx="4" fill="#e7eef3" stroke="#56666c" stroke-width="1.4"/>
+<text x="381.0" y="82.0" font-size="19" text-anchor="middle" font-weight="700">Search</text>
+<text x="381.0" y="104.0" font-size="17" text-anchor="middle">Global hybrid index</text>
+<rect x="553" y="53" width="242" height="66" rx="4" fill="#f7eedb" stroke="#56666c" stroke-width="1.4"/>
+<text x="674.0" y="82.0" font-size="19" text-anchor="middle" font-weight="700">Read and inspect</text>
+<text x="674.0" y="104.0" font-size="17" text-anchor="middle">Decide whether to retry</text>
+<rect x="849" y="53" width="185" height="66" rx="4" fill="#ffffff" stroke="#56666c" stroke-width="1.4"/>
+<text x="941.5" y="82.0" font-size="19" text-anchor="middle" font-weight="700">Answer</text>
+<text x="941.5" y="104.0" font-size="17" text-anchor="middle">Model synthesis</text>
+<path d="M209 86h54" fill="none" stroke="#56666c" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M499 86h54" fill="none" stroke="#56666c" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M795 86h54" fill="none" stroke="#56666c" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M674 119V146H381V119" fill="none" stroke="#56666c" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<text x="526" y="168" font-size="17" text-anchor="middle">Repeat within the configured step limit</text>
+<path d="M26 184H1034" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="26" y="213" font-size="19" text-anchor="start" font-weight="700">(b) QCCE Fast: select eligible evidence before model synthesis</text>
+<rect x="26" y="232" width="183" height="73" rx="4" fill="#ffffff" stroke="#56666c" stroke-width="1.4"/>
+<text x="117.5" y="275.5" font-size="19" text-anchor="middle" font-weight="700">Question</text>
+<rect x="263" y="232" width="236" height="73" rx="4" fill="#e6eee5" stroke="#56666c" stroke-width="1.4"/>
+<text x="381.0" y="264.5" font-size="19" text-anchor="middle" font-weight="700">Rule compiler</text>
+<text x="381.0" y="286.5" font-size="17" text-anchor="middle">Select query and revision</text>
+<rect x="553" y="232" width="242" height="73" rx="4" fill="#e6eee5" stroke="#56666c" stroke-width="1.4"/>
+<text x="674.0" y="264.5" font-size="19" text-anchor="middle" font-weight="700">Evidence selection</text>
+<text x="674.0" y="286.5" font-size="17" text-anchor="middle">Project and collect citations</text>
+<rect x="849" y="232" width="185" height="73" rx="4" fill="#f7eedb" stroke="#56666c" stroke-width="1.4"/>
+<text x="941.5" y="264.5" font-size="19" text-anchor="middle" font-weight="700">Cited answer</text>
+<text x="941.5" y="286.5" font-size="17" text-anchor="middle">Model synthesis</text>
+<path d="M209 268.5h54" fill="none" stroke="#56666c" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M499 268.5h54" fill="none" stroke="#56666c" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M795 268.5h54" fill="none" stroke="#56666c" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="26" y="337" font-size="17" text-anchor="start">Research pipeline: citation checks may request one additional evidence pass.</text>
+</g>
+</svg>

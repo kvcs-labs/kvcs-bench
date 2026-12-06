@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 498" width="1060" height="498" role="img" aria-labelledby="title desc">
+<title id="title">KVCS research benchmark summary</title><desc id="desc">Matched MemoryAgentBench estimates, query-stage token usage, and the local SQLite append-to-answer comparison. Measurements are for the research implementation, not the Rust package.</desc>
+<rect width="1060" height="498" fill="#ffffff"/>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" viewBox="0 0 8 8" refX="7.5" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#56666c"/></marker></defs>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#20292c">
+<rect x="26" y="14" width="16" height="16" rx="0" fill="#60717c" stroke="none" stroke-width="1.4"/>
+<text x="51" y="28" font-size="17" text-anchor="start">Control (named per panel)</text>
+<rect x="295" y="14" width="16" height="16" rx="0" fill="#386655" stroke="none" stroke-width="1.4"/>
+<text x="320" y="28" font-size="17" text-anchor="start">KVCS research implementation</text>
+<text x="26" y="66" font-size="19" text-anchor="start" font-weight="700">(a) MemoryAgentBench: mean of eight selected scores (%)</text>
+<path d="M275.0 79v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="275.0" y="162" font-size="16" text-anchor="middle">0</text>
+<path d="M442.5 79v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="442.5" y="162" font-size="16" text-anchor="middle">25</text>
+<path d="M610.0 79v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="610.0" y="162" font-size="16" text-anchor="middle">50</text>
+<path d="M777.5 79v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="777.5" y="162" font-size="16" text-anchor="middle">75</text>
+<path d="M945.0 79v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="945.0" y="162" font-size="16" text-anchor="middle">100</text>
+<text x="26" y="103" font-size="17" text-anchor="start">Matched hybrid RAG</text>
+<rect x="275" y="88" width="395.233" height="20" rx="0" fill="#60717c" stroke="none" stroke-width="1.4"/>
+<text x="680.233" y="103" font-size="17" text-anchor="start">58.99</text>
+<text x="26" y="133" font-size="17" text-anchor="start">KVCS research pipeline</text>
+<rect x="275" y="118" width="425.785" height="20" rx="0" fill="#386655" stroke="none" stroke-width="1.4"/>
+<text x="710.7850000000001" y="133" font-size="17" text-anchor="start">63.55</text>
+<text x="26" y="203" font-size="19" text-anchor="start" font-weight="700">(b) QCCE pilot: total query tokens per answer (mean)</text>
+<path d="M275.0 216v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="275.0" y="299" font-size="16" text-anchor="middle">0</text>
+<path d="M386.6666666666667 216v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="386.6666666666667" y="299" font-size="16" text-anchor="middle">300</text>
+<path d="M498.33333333333337 216v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="498.33333333333337" y="299" font-size="16" text-anchor="middle">600</text>
+<path d="M610.0 216v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="610.0" y="299" font-size="16" text-anchor="middle">900</text>
+<path d="M721.6666666666667 216v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="721.6666666666667" y="299" font-size="16" text-anchor="middle">1,200</text>
+<path d="M833.3333333333334 216v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="833.3333333333334" y="299" font-size="16" text-anchor="middle">1,500</text>
+<path d="M945.0 216v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="945.0" y="299" font-size="16" text-anchor="middle">1,800</text>
+<text x="26" y="240" font-size="17" text-anchor="start">Agent + KVCS tools (B3)</text>
+<rect x="275" y="225" width="554.276111111111" height="20" rx="0" fill="#60717c" stroke="none" stroke-width="1.4"/>
+<text x="839.276111111111" y="240" font-size="17" text-anchor="start">1,489.1</text>
+<text x="26" y="270" font-size="17" text-anchor="start">QCCE Fast</text>
+<rect x="275" y="255" width="240.12055555555557" height="20" rx="0" fill="#386655" stroke="none" stroke-width="1.4"/>
+<text x="525.1205555555556" y="270" font-size="17" text-anchor="start">645.1</text>
+<text x="26" y="340" font-size="19" text-anchor="start" font-weight="700">(c) Late edge: append to first complete answer (ms, median)</text>
+<path d="M275.0 353v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="275.0" y="436" font-size="16" text-anchor="middle">0</text>
+<path d="M442.5 353v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="442.5" y="436" font-size="16" text-anchor="middle">10</text>
+<path d="M610.0 353v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="610.0" y="436" font-size="16" text-anchor="middle">20</text>
+<path d="M777.5 353v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="777.5" y="436" font-size="16" text-anchor="middle">30</text>
+<path d="M945.0 353v64" fill="none" stroke="#d5dde0" stroke-width="1.5"/>
+<text x="945.0" y="436" font-size="16" text-anchor="middle">40</text>
+<text x="26" y="377" font-size="17" text-anchor="start">Indexed SQLite table</text>
+<rect x="275" y="362" width="163.4520945" height="20" rx="0" fill="#60717c" stroke="none" stroke-width="1.4"/>
+<text x="448.4520945" y="377" font-size="17" text-anchor="start">9.76</text>
+<text x="26" y="407" font-size="17" text-anchor="start">KVCS Python</text>
+<rect x="275" y="392" width="467.46704" height="20" rx="0" fill="#386655" stroke="none" stroke-width="1.4"/>
+<text x="752.46704" y="407" font-size="17" text-anchor="start">27.91</text>
+<text x="26" y="479" font-size="16" text-anchor="start">(a, b) gpt-4o-mini. (b) Both 75% accurate; excludes indexing. (c) 2,048 assertions; no model calls.</text>
+</g>
+</svg>
