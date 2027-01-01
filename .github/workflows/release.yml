@@ -65,7 +65,7 @@ jobs:
           path: kvcs
           fetch-depth: 0
           token: ${{ secrets.KVCS_REPO_TOKEN || github.token }}
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
           working-directory: kvcs-bench
@@ -92,7 +92,7 @@ jobs:
         with:
           name: kvcs-bench-dist
           path: dist
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
       - name: Publish to PyPI
         env:
           UV_PUBLISH_TOKEN: ${{ secrets.PYPI_API_TOKEN }}
